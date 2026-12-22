@@ -61,8 +61,8 @@ Objectif : passer de deux schémas brouillon et deux PCB vides à un dossier de 
 
 ## Phase 5 — Layout Display (la plus petite possible)
 
-- [ ] P5.1 Mesurer le module d'écran réel (diamètre, nappe, hauteur) et fixer le contour de la carte.
-- [ ] P5.2 Placer module ESP32-S3 (antenne en bord, zone dégagée), TCAN3413, encodeur, connecteur faisceau. Viser 2 couches si possible.
+- [ ] P5.1 [M] Avoir en main l'écran ER-TFT1.28-3 tactile et le PEC09 : vérifier le sens de la nappe, son pli et la hauteur des fiches GH.
+- [x] P5.2 (lot 20) PCB rond Ø 42 mm, 4 couches, 1,0 mm, composants sur une face : placé et routé, contrôles à 0.
 
 ## Phase 6 — Vérification, coût, commande
 

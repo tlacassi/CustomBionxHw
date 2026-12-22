@@ -53,13 +53,15 @@ Ces valeurs remplacent celles de `PHASE2_SCHEMAS.md`.
 | Pièce | Référence | Cartes |
 |---|---|---|
 | Connecteurs pack et moteur | Amass XT60PW-M | Power Control (J2, J3) |
-| Connecteurs JST XH 2, 3, 4 et 6 points | B2B/B3B/B4B/B6B-XH-A | Les deux |
-| Connecteur de l'écran | JST SM13B-GHS-TB (GH 1,25 mm, 13 points) | Display (J220) |
-| Encodeur | Alps EC11E vertical avec poussoir (ou Bourns PEC11R) | Display (SW210) |
+| Connecteurs JST XH 2, 3, 4 et 6 points | B2B/B3B/B4B/B6B-XH-A | Power Control |
+| Écran | BuyDisplay ER-TFT1.28-3, version tactile, enfiché dans J220 | Display |
+| Encodeur | Bourns PEC09-2220F-S0012 | Display (SW210) |
 | Buzzer | TMB12A05 | Power Control |
-| Cavaliers de terminaison | Barrette 2,54 mm 2 points | Les deux |
+| Cavaliers de terminaison | Barrette 2,54 mm 2 points | Power Control (pont de soudure J107 sur le Display) |
 
-Non montés : J1, J4, J5 (Power Control) et J201 (Display), barrettes de mise au point.
+Non montés : J1, J4, J5 (Power Control), barrettes de mise au point, et D101 (Display). J201 du Display est en pastilles nues.
+
+Depuis le lot 20, les connecteurs JST GH et la nappe du Display sont montés par JLC.
 
 ## Pistes pour réduire les frais de pièces Extended
 

@@ -958,6 +958,38 @@ Audit du lot 18 : NO GO à cause des points 49 et 50. Corrigés au lot 19.
 - `DISPLAY_SCHEMA.md` : brochage de J101 mis à jour (6 points, identique à J10).
 - Contrôles : DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0. BOM, schéma et PCB identiques ; les 62 références JLC sont en stock.
 
+### Lot 20 : PCB du Display, Ø 42 mm (2026-12-22)
+
+Ce lot concerne le Display. De Power Control, seule la bibliothèque d'empreintes commune change (4 ajouts). Choix : le plus petit boîtier possible, « petit bouton », environ Ø 46 × 19 mm.
+
+- **Puce** : ESP32-S3FH4R2 (C3013940) à la place du module WROOM-1. Quartz Y101, découplages C230 à C238. Flash 4 Mo au lieu de 8. Pas d'antenne : LNA_IN en l'air.
+- **Écran** : dalle nue ER-TFT1.28-3 tactile, nappe 15 points sur J220 (C51910610), rétroéclairage par Q120, R245 et R246.
+- **Encodeur** : PEC09-2220F-S0012 à la place de l'EC11.
+- **Connecteurs** : JST GH verticaux. La gâchette passe à 4 points pour ne pas être confondue avec le frein. J10 de Power Control ne change pas.
+- **Hors BOM** : BOOT, RESET et UART en pastilles nues, terminaison en pont de soudure. D101 (ESD du CAN) non monté.
+- **GPIO** redistribués pour le routage : table dans `PHASE2_SCHEMAS.md`.
+- **100 nF** : C1525 était à 0 en stock LCSC. Remplacé par C307331 (50 V, même boîtier).
+- **PCB** : rond Ø 42 mm avec méplat, 1,0 mm, 4 couches, composants sur une seule face, vias 0,6/0,3 mm, pistes de 0,2 mm au minimum.
+- **Contrôles** : ERC 0, DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0, aucun via dans une pastille CMS hors plot thermique de U101. Rendus des deux faces relus : noms des broches en face des broches.
+- **Non vérifié** : sens de la nappe sur une vraie dalle [M] ; hauteur des fiches GH avec leurs fils [H] ; courant du rétroéclairage [H] ; charge du quartz, 10 pF selon la fiche LCSC, avec 2 × 18 pF [H]. Le 3,3 V de Power Control est réglé à 3,35 V, un peu au-dessus des 3,3 V recommandés pour l'écran (maximum absolu 4,6 V).
+
+### Lot 20, complément : feuille principale du Display (2026-12-22)
+
+- Les 25 signaux échangés entre les feuilles passent par des broches de feuille, reliées par des fils sur la page principale. Les alimentations restent en symboles globaux, avec leur origine notée sur la page.
+- Feuilles 01, 02, 03, 04 et 06 renommées, textes périmés retirés (phare, 12 V, J106, J7), textes superposés écartés.
+- Les nets prennent le nom de leur feuille, par exemple `/02  Puce ESP32-S3/LCD_BL`. Le PCB a été renommé de la même façon.
+- **Contrôles** : 75 nets avant et après, reliant exactement les mêmes broches ; mêmes composants ; PCB identique hors noms de nets et de feuilles ; ERC 0, DRC 0 (avec et sans recalcul des zones), parité 0.
+
+### Lot 21 : corrections du Display après audit (2026-12-22)
+
+Audit de la v0.3 : NO GO, sans erreur de câblage. Trois corrections :
+
+- **Frein, important.** R224 rappelait `BRAKE_N` sur `DISP_UI_3V3`. Si ce rail tombait seul, l'entrée passait à 0 et le frein était lu comme relâché. R224 est maintenant sur `DISP_3V3`, et passe de 10 à **47 kΩ** (C25792). Contrepartie : environ 70 µA sur le 3,3 V en veille, contact fermé (3,35 V / 48 kΩ, calculé).
+- **Quartz.** Y101 (C90924) n'était pas donné pour le froid : -10 à +70 °C dans la fiche générale, 0 à +85 °C sur la page LCSC. Remplacé par **S3240000101040 (C426988)** : 10 pF, série donnée de -40 à +85 °C, même boîtier 3225 et même brochage (1 et 3 quartz, 2 et 4 masse) [C fiche]. C237 et C238 passent de 18 à **15 pF** (C1548).
+- **USB-C.** Le PCB dépassait la bouche de J109 de 0,55 mm. Méplat ajouté à 20,45 mm du centre, sur 9,5 mm de haut, au ras de la prise. Un via de masse retiré à cet endroit.
+- **Non retenu** : R246 en 22 Ω pour éviter une référence Extended. L'écran serait moins lumineux, ce qui compte en plein jour.
+- **Contrôles** : une seule broche change de net (R224.1) ; ERC 0, DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0, rendu relu.
+
 ## Reste à faire avant commande (état au 2026-12-22)
 
 1. **XT60PW-M réel [M]** : « − » moulé du côté du pan coupé, et pattes entrant dans des fentes de 0,80 × 1,90 mm.

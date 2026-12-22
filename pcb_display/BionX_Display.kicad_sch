@@ -6,29 +6,57 @@
 	(paper "A4")
 	(title_block
 		(title "BionX Display / Architecture")
-		(rev "0.2"))
+		(rev "0.3"))
 	(lib_symbols)
 	(sheet
-		(at 30.48 63.5)
-		(size 99.06 25.4)
+		(at 25.4 45.72)
+		(size 53.34 25.4)
 		(stroke
 			(width 0.254)
 			(type solid))
 		(fill
 			(color 0 0 0 0))
 		(uuid "3dfe71b0-6658-47fa-8965-518934019fb5")
-		(property "Sheetname" "01  USB-C et alimentation"
-			(at 30.48 62.23 0)
+		(property "Sheetname" "01  USB-C de programmation"
+			(at 25.4 44.96 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left bottom)))
 		(property "Sheetfile" "Display_USB.kicad_sch"
-			(at 30.48 90.17 0)
+			(at 25.4 71.72 0)
 			(effects
 				(font
 					(size 1 1))
 				(justify left top)))
+		(pin "DISP_USB_DP" bidirectional
+			(at 78.74 50.8 0)
+			(uuid "09bd4b0e-ad63-57f0-8803-a058492ca180")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "DISP_USB_DM" bidirectional
+			(at 78.74 55.88 0)
+			(uuid "73de83c7-a0df-5d82-a506-bf2e24200153")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "DISP_EN" output
+			(at 78.74 60.96 0)
+			(uuid "f44c0c59-30cc-5ceb-bfd7-573c4c53a72a")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "DISP_BOOT" output
+			(at 78.74 66.04 0)
+			(uuid "c78d77ae-3c20-5eb1-8ddd-a7bcfc12f543")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864"
@@ -37,26 +65,201 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb"
 					(page "11")))))
 	(sheet
-		(at 149.85999999999999 63.5)
-		(size 99.06 25.4)
+		(at 121.92 45.72)
+		(size 53.34 101.6)
 		(stroke
 			(width 0.254)
 			(type solid))
 		(fill
 			(color 0 0 0 0))
 		(uuid "2243dddb-be8a-4693-8aad-5c8073c426a8")
-		(property "Sheetname" "02  Module ESP32-S3"
-			(at 149.85999999999999 62.23 0)
+		(property "Sheetname" "02  Puce ESP32-S3"
+			(at 121.92 44.96 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left bottom)))
 		(property "Sheetfile" "Display_MCU.kicad_sch"
-			(at 149.85999999999999 90.17 0)
+			(at 121.92 147.92 0)
 			(effects
 				(font
 					(size 1 1))
 				(justify left top)))
+		(pin "DISP_USB_DP" bidirectional
+			(at 121.92 50.8 180)
+			(uuid "3224750b-f70e-5ee0-8b73-af4b9f157eb9")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "DISP_USB_DM" bidirectional
+			(at 121.92 55.88 180)
+			(uuid "eb74c735-822b-5245-b21d-91d34402ea86")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "DISP_EN" input
+			(at 121.92 60.96 180)
+			(uuid "a386e54d-0c1e-5697-8c16-c3b0c136d69a")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "DISP_BOOT" input
+			(at 121.92 66.04 180)
+			(uuid "515586bb-bf20-5aa8-b059-447679809229")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "ROT_A" input
+			(at 121.92 91.44 180)
+			(uuid "ceba2050-7ee8-5e35-93d3-3e9c7038764c")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "ROT_B" input
+			(at 121.92 96.52 180)
+			(uuid "8f596e25-de08-5f72-b386-6828711fc73a")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "ROT_CLICK" input
+			(at 121.92 101.6 180)
+			(uuid "ef3e96b0-4ce1-556b-b430-c74e520ea3b7")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "EXT_BUTTON" input
+			(at 121.92 106.68 180)
+			(uuid "56235843-b8bc-5022-b958-d64604a080ec")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "BRAKE_N" input
+			(at 121.92 111.76 180)
+			(uuid "489b6213-42c6-537e-a635-ac195b137cca")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "THROTTLE_ADC" input
+			(at 121.92 137.16 180)
+			(uuid "c52dcd03-b3f9-5caa-ba48-ee736bcd257c")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "DISP_CAN_TX" output
+			(at 175.26 50.8 0)
+			(uuid "21dd105d-c3e1-5b09-b3d8-73ac0a998f0a")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "DISP_CAN_RX" input
+			(at 175.26 55.88 0)
+			(uuid "212b1b09-741d-5c1f-8183-e53d726ed4cf")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "DISP_CAN_STB" output
+			(at 175.26 60.96 0)
+			(uuid "e5ce61c0-c5f5-572a-973d-108246d15361")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "WAKE_SPARE" output
+			(at 175.26 66.04 0)
+			(uuid "43a7d363-0ff4-5681-a3fd-556e06578f7b")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "UI_EN" output
+			(at 175.26 91.44 0)
+			(uuid "4e16cd18-fa32-5016-afee-f3a7c27a6f0a")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "LCD_BL" output
+			(at 175.26 96.52 0)
+			(uuid "72a5cf10-034c-5ce6-9c96-7589beb75f8c")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "LCD_SCK" output
+			(at 175.26 101.6 0)
+			(uuid "216f7c49-16b5-5542-9c19-060ee0ded0af")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "LCD_MOSI" output
+			(at 175.26 106.68 0)
+			(uuid "1b9102d4-a5e7-52ef-ac0e-08bfa648ea88")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "LCD_CS" output
+			(at 175.26 111.76 0)
+			(uuid "777c90c2-7716-5f3c-82f5-41f37c1ee98e")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "LCD_DC" output
+			(at 175.26 116.84 0)
+			(uuid "650c13e8-a119-5cc7-b75d-05b5b2ca76f9")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "LCD_RST" output
+			(at 175.26 121.92 0)
+			(uuid "0dc0f9eb-5785-5f5d-b709-abc029180639")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "TOUCH_SCL" output
+			(at 175.26 127 0)
+			(uuid "c5aad405-6b48-541f-82b5-a9ff466a12c3")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "TOUCH_SDA" bidirectional
+			(at 175.26 132.08 0)
+			(uuid "eb087497-8556-5cd2-bf93-d7268ffc192e")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "TOUCH_INT" input
+			(at 175.26 137.16 0)
+			(uuid "69074ffa-1930-53d6-95de-422d90286f50")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "TOUCH_RST" output
+			(at 175.26 142.24 0)
+			(uuid "c5c894ce-249b-594c-aa88-12df89b43a75")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864"
@@ -65,26 +268,54 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb"
 					(page "12")))))
 	(sheet
-		(at 30.48 99.06)
-		(size 99.06 25.4)
+		(at 218.44 45.72)
+		(size 53.34 25.4)
 		(stroke
 			(width 0.254)
 			(type solid))
 		(fill
 			(color 0 0 0 0))
 		(uuid "ca19299f-2312-4615-968d-151d6d4a36fa")
-		(property "Sheetname" "03  Interface CAN"
-			(at 30.48 97.79 0)
+		(property "Sheetname" "03  CAN et faisceau Power Control"
+			(at 218.44 44.96 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left bottom)))
 		(property "Sheetfile" "Display_CAN.kicad_sch"
-			(at 30.48 125.73 0)
+			(at 218.44 71.72 0)
 			(effects
 				(font
 					(size 1 1))
 				(justify left top)))
+		(pin "DISP_CAN_TX" input
+			(at 218.44 50.8 180)
+			(uuid "e5a67f97-e8bf-5de3-9a78-2717abc472b9")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "DISP_CAN_RX" output
+			(at 218.44 55.88 180)
+			(uuid "8d1d36d2-2f9a-5cf7-b6db-f01db8726aaa")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "DISP_CAN_STB" input
+			(at 218.44 60.96 180)
+			(uuid "a642c102-5f24-5eaa-b364-793beaa9680e")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "WAKE_SPARE" input
+			(at 218.44 66.04 180)
+			(uuid "bf7e24fe-bae0-55b5-9164-dd0f551e8fa5")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864"
@@ -93,26 +324,61 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb"
 					(page "13")))))
 	(sheet
-		(at 149.85999999999999 99.06)
-		(size 99.06 25.4)
+		(at 25.4 86.36)
+		(size 53.34 30.48)
 		(stroke
 			(width 0.254)
 			(type solid))
 		(fill
 			(color 0 0 0 0))
 		(uuid "47ae296c-5c04-4a76-9d58-abeb1d7bc2e5")
-		(property "Sheetname" "04  Boutons, encodeur et entrée limite"
-			(at 149.85999999999999 97.79 0)
+		(property "Sheetname" "04  Encodeur, bouton et frein"
+			(at 25.4 85.6 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left bottom)))
 		(property "Sheetfile" "Display_Inputs.kicad_sch"
-			(at 149.85999999999999 125.73 0)
+			(at 25.4 117.44 0)
 			(effects
 				(font
 					(size 1 1))
 				(justify left top)))
+		(pin "ROT_A" output
+			(at 78.74 91.44 0)
+			(uuid "cf23f9ab-ba1f-566e-be22-af9ac32699d7")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "ROT_B" output
+			(at 78.74 96.52 0)
+			(uuid "753be64f-4a12-5242-8781-941d2b987baa")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "ROT_CLICK" output
+			(at 78.74 101.6 0)
+			(uuid "6ffd32d5-d45b-5fc0-805d-539efd2f0326")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "EXT_BUTTON" output
+			(at 78.74 106.68 0)
+			(uuid "09cefe76-b4a2-5964-9eb9-7b0322bf29b4")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
+		(pin "BRAKE_N" output
+			(at 78.74 111.76 0)
+			(uuid "1b555084-7f96-5558-8ead-e4619eabf1b1")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864"
@@ -121,8 +387,8 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb"
 					(page "14")))))
 	(sheet
-		(at 30.48 134.62)
-		(size 99.06 25.4)
+		(at 218.44 86.36)
+		(size 53.34 60.96)
 		(stroke
 			(width 0.254)
 			(type solid))
@@ -130,17 +396,94 @@
 			(color 0 0 0 0))
 		(uuid "dfe135a1-6b2c-4d8d-b097-80b52e44e0b0")
 		(property "Sheetname" "05  Écran rond tactile"
-			(at 30.48 133.35 0)
+			(at 218.44 85.6 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left bottom)))
 		(property "Sheetfile" "Display_LCD.kicad_sch"
-			(at 30.48 161.29000000000002 0)
+			(at 218.44 147.92 0)
 			(effects
 				(font
 					(size 1 1))
 				(justify left top)))
+		(pin "UI_EN" input
+			(at 218.44 91.44 180)
+			(uuid "31731658-ca5e-53c0-bf1e-e36ccdd1ebf1")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "LCD_BL" input
+			(at 218.44 96.52 180)
+			(uuid "fb4a5fb1-c425-52bd-b54c-9aafef5e3e70")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "LCD_SCK" input
+			(at 218.44 101.6 180)
+			(uuid "9c868787-2722-553c-a31d-c1339d77b97c")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "LCD_MOSI" input
+			(at 218.44 106.68 180)
+			(uuid "1aaf3ef0-88e7-5418-ba7b-37f6a1210706")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "LCD_CS" input
+			(at 218.44 111.76 180)
+			(uuid "64624441-381f-55fd-b46b-92b6dbadda6e")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "LCD_DC" input
+			(at 218.44 116.84 180)
+			(uuid "4d11f8e5-1c04-5625-ad9c-31338f40a57d")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "LCD_RST" input
+			(at 218.44 121.92 180)
+			(uuid "b02ab0de-128e-5ef4-82c8-c534ed167660")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "TOUCH_SCL" input
+			(at 218.44 127 180)
+			(uuid "6f5c9ed3-cb64-53d2-91ce-152088a60241")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "TOUCH_SDA" bidirectional
+			(at 218.44 132.08 180)
+			(uuid "81bd6c31-02e8-5786-a3bb-003c16719db7")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "TOUCH_INT" output
+			(at 218.44 137.16 180)
+			(uuid "3c49b029-bcad-57a1-bbfa-9f7f23bc4a6d")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
+		(pin "TOUCH_RST" input
+			(at 218.44 142.24 180)
+			(uuid "98be1f53-d4e4-5f3b-9516-b4f3e1e0c5ac")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify left)))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864"
@@ -149,26 +492,33 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb"
 					(page "15")))))
 	(sheet
-		(at 149.85999999999999 134.62)
-		(size 99.06 25.4)
+		(at 25.4 132.08)
+		(size 53.34 10.16)
 		(stroke
 			(width 0.254)
 			(type solid))
 		(fill
 			(color 0 0 0 0))
 		(uuid "389c723c-be04-4eac-bdad-9906050ff91a")
-		(property "Sheetname" "06  Phare avant et gâchette"
-			(at 149.85999999999999 133.35 0)
+		(property "Sheetname" "06  Gâchette"
+			(at 25.4 131.32 0)
 			(effects
 				(font
 					(size 1.27 1.27))
 				(justify left bottom)))
 		(property "Sheetfile" "Display_Aux.kicad_sch"
-			(at 149.85999999999999 161.29000000000002 0)
+			(at 25.4 142.84 0)
 			(effects
 				(font
 					(size 1 1))
 				(justify left top)))
+		(pin "THROTTLE_ADC" output
+			(at 78.74 137.16 0)
+			(uuid "135e850a-614e-5c65-b76a-c5ec9c79aa7a")
+			(effects
+				(font
+					(size 1.27 1.27))
+				(justify right)))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864"
@@ -176,27 +526,227 @@
 			(project "bionxHW"
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb"
 					(page "16")))))
-	(text "BIONX / DISPLAY PCB"
-		(at 30.48 29.21 0)
+	(wire
+		(pts
+			(xy 78.74 50.8)
+			(xy 121.92 50.8))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "37103e52-5bda-5969-8b30-cecca56782ec"))
+	(wire
+		(pts
+			(xy 78.74 55.88)
+			(xy 121.92 55.88))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "4c7ad853-62a5-5629-a906-b2552a92a5aa"))
+	(wire
+		(pts
+			(xy 78.74 60.96)
+			(xy 121.92 60.96))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "31f011a5-f9fe-5e74-9640-d88b517ee762"))
+	(wire
+		(pts
+			(xy 78.74 66.04)
+			(xy 121.92 66.04))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fb8715a2-68da-58b7-b22d-3a963fe5c8a5"))
+	(wire
+		(pts
+			(xy 78.74 91.44)
+			(xy 121.92 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "62f20e65-f214-53c0-b7aa-7dbf96076b48"))
+	(wire
+		(pts
+			(xy 78.74 96.52)
+			(xy 121.92 96.52))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "67cb2b60-1e31-5b3a-bb73-118d33e37f90"))
+	(wire
+		(pts
+			(xy 78.74 101.6)
+			(xy 121.92 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "809ad3ac-8603-5da4-9b4b-5f9172acf7c1"))
+	(wire
+		(pts
+			(xy 78.74 106.68)
+			(xy 121.92 106.68))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "1c15e3fe-84b5-5e56-a3d8-c0660a009794"))
+	(wire
+		(pts
+			(xy 78.74 111.76)
+			(xy 121.92 111.76))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2dba75fd-d2b7-50b2-a5c0-81e25664f636"))
+	(wire
+		(pts
+			(xy 78.74 137.16)
+			(xy 121.92 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "69340d4a-6fc7-5cae-b7b7-ac06cce9d3f1"))
+	(wire
+		(pts
+			(xy 175.26 50.8)
+			(xy 218.44 50.8))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "778fb556-77c7-5fe8-a23e-b89920039d4c"))
+	(wire
+		(pts
+			(xy 175.26 55.88)
+			(xy 218.44 55.88))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2f4abf87-d59b-5276-bfb2-171089728173"))
+	(wire
+		(pts
+			(xy 175.26 60.96)
+			(xy 218.44 60.96))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "9fd246aa-7e30-504f-9082-e0cc2a6a19e8"))
+	(wire
+		(pts
+			(xy 175.26 66.04)
+			(xy 218.44 66.04))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "50044234-1d19-519b-8ea3-b4713ad3703a"))
+	(wire
+		(pts
+			(xy 175.26 91.44)
+			(xy 218.44 91.44))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "2889dbdf-0ce0-5a63-9330-b41dc2001e5e"))
+	(wire
+		(pts
+			(xy 175.26 96.52)
+			(xy 218.44 96.52))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "ea8ae085-5905-5b8e-a7c1-612ef26ea985"))
+	(wire
+		(pts
+			(xy 175.26 101.6)
+			(xy 218.44 101.6))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "dac13a34-5207-587c-9e54-4b05319841f4"))
+	(wire
+		(pts
+			(xy 175.26 106.68)
+			(xy 218.44 106.68))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "64236fe3-e7d2-5b06-92fd-0e8faf36deb8"))
+	(wire
+		(pts
+			(xy 175.26 111.76)
+			(xy 218.44 111.76))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "0598db0a-8953-5b22-abfb-bd8f60532867"))
+	(wire
+		(pts
+			(xy 175.26 116.84)
+			(xy 218.44 116.84))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "edaae95b-8285-502d-abd4-0c04816e66f5"))
+	(wire
+		(pts
+			(xy 175.26 121.92)
+			(xy 218.44 121.92))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "02109cb7-85cd-54ae-9f77-7ff6b7a37581"))
+	(wire
+		(pts
+			(xy 175.26 127)
+			(xy 218.44 127))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "fb554675-d2c4-57cd-9580-02f3f932b5ba"))
+	(wire
+		(pts
+			(xy 175.26 132.08)
+			(xy 218.44 132.08))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "962b2498-9940-54b3-97c5-6791043bf99b"))
+	(wire
+		(pts
+			(xy 175.26 137.16)
+			(xy 218.44 137.16))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "17eb3266-77c3-5c5c-96be-78c1c3a76142"))
+	(wire
+		(pts
+			(xy 175.26 142.24)
+			(xy 218.44 142.24))
+		(stroke
+			(width 0)
+			(type default))
+		(uuid "08f1e4fd-ee1f-5e4c-ba42-450da9000955"))
+	(text "BIONX / DISPLAY : LIENS ENTRE LES FEUILLES"
+		(at 25.4 20.32 0)
 		(effects
 			(font
 				(size 2.2 2.2))
-			(justify left bottom))
-		(uuid "779a93fc-a6b5-4f60-9906-062fb6a62bb9"))
-	(text "Module ESP32-S3, CAN, écran rond tactile, commandes et réveil"
-		(at 30.48 39.37 0)
+			(justify left top))
+		(uuid "dcf3c91e-5c95-5c00-aba4-dbfbcd410322"))
+	(text "Chaque fil relie deux feuilles. La flèche donne le sens du signal. Double-clic sur une feuille pour l’ouvrir."
+		(at 25.4 27.94 0)
 		(effects
 			(font
-				(size 1.3 1.3))
-			(justify left bottom))
-		(uuid "86b2061e-f7c2-4270-b1b4-9660d2727eaa"))
-	(text "Alimentation 3,3 V permanente et 12 V commuté depuis Power Control."
-		(at 30.48 48.26 0)
+				(size 1.27 1.27))
+			(justify left top))
+		(uuid "15886b6b-3081-54f7-a9c5-ead8bcab24d2"))
+	(text "ALIMENTATIONS (symboles globaux, non dessinés ici)\nDISP_3V3 : 3,3 V permanent du faisceau (J101, feuille 03), utilisé partout\nDISP_UI_3V3 : 3,3 V coupé en veille par U120 (feuille 05), utilisé par 04 et 05\nTHROTTLE_5V : 5 V commuté du faisceau (J101, feuille 03), utilisé par 06\nDISP_USB_VBUS : reste dans la feuille 01, n’alimente pas la carte\nDISP_GND : masse commune"
+		(at 25.4 157.32 0)
 		(effects
 			(font
-				(size 1.3 1.3))
-			(justify left bottom))
-		(uuid "f71e535d-c96c-4b9e-9582-c64854a4ef45"))
+				(size 1.27 1.27))
+			(justify left top))
+		(uuid "df108709-9394-5336-a0fa-b5238ce7b1d8"))
 	(sheet_instances
 		(path "/"
 			(page "1")))

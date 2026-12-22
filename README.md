@@ -19,7 +19,7 @@ In progress.
 - Power Control: routed (100 × 88.5 mm, 4 layers), **not manufactured yet**.
   Design review done; a few physical checks remain before ordering. See the
   [audit log](docs/AUDIT_PCB_POWER_CONTROL.md) (in French).
-- Display: schematic only.
+- Display: schematic and PCB designed (round, 42 mm), not manufactured yet.
 
 Designed in KiCad 10. Design choices and BOM in [`docs/`](docs/).
 

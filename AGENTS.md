@@ -7,7 +7,7 @@
 Deux cartes ESP32-S3 remplacent l'électronique d'origine d'un vélo BionX (moteur 36 V, pack 10S, 42 V max) :
 
 - **Power Control** (`pcb_power_control/`), près du pack : commutation et précharge du moteur, mesures, 12 V du moteur, lien avec le BMS DALY, feux, buzzer. Seule carte qui parle au moteur.
-- **Display** (`pcb_display/`), au guidon : écran, encodeur, frein, gâchette. Schéma seul, PCB vide.
+- **Display** (`pcb_display/`), au guidon : écran rond tactile, encodeur, frein, gâchette. PCB rond de 42 mm conçu, pas encore fabriqué.
 
 Les deux cartes et le moteur partagent un bus CAN. Le firmware est dans un autre dépôt : [BIONX_console_ESP32](https://github.com/tlacassi/BIONX_console_ESP32).
 
@@ -50,7 +50,7 @@ Les vieux passages ne sont pas réécrits : l'audit est un journal. Une valeur l
 | `docs/BOM.md` | Choix de composants, coûts, pièces à souder à la main | À jour pour les lots récents |
 | `docs/PCB_POWER_CONTROL.md` | Historique du routage | Historique |
 | `docs/POWER_BUDGET.md` | Consommation en veille | En partie périmé (INA228, SN65HVD230) |
-| `docs/DISPLAY_SCHEMA.md` | Connecteurs et réveil du Display | À jour pour les connecteurs |
+| `docs/DISPLAY_SCHEMA.md` | Connecteurs, mécanique et réveil du Display | À jour (lot 20) |
 | `docs/CHOIX_TECHNIQUES.md`, `TODO.md`, `README_KICAD_STARTER.md`, `docs/PROMPT_FABLE.md` | Départ du projet | Périmés, à garder comme historique |
 
 ## Modifier le schéma ou le PCB

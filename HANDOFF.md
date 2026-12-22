@@ -8,7 +8,8 @@ Règles de travail : [AGENTS.md](AGENTS.md). Légende : **[C]** confirmé, **[H]
 |---|---|
 | Power Control, conception | **GO** après le lot 19 : ERC, DRC et parité à 0 |
 | Power Control, fabrication | Fichiers JLC **pas encore générés**, rien n'est commandé |
-| Display | Schéma complet, ERC à 0. **PCB vide** |
+| Display, conception | Schéma v0.3 et PCB rond Ø 42 mm (lots 20 et 21) : ERC, DRC et parité à 0. Sens de la nappe à vérifier sur une vraie dalle |
+| Display, fabrication | Fichiers JLC **pas encore générés**, rien n'est commandé |
 | Firmware | Tourne sur un banc HUZZAH32 + MCP2515. **Pas encore porté** sur ces cartes (ESP32-S3 + TWAI) |
 | Essais sur le vrai matériel | Aucun : la carte n'existe pas encore |
 
@@ -20,7 +21,8 @@ Règles de travail : [AGENTS.md](AGENTS.md). Légende : **[C]** confirmé, **[H]
 4. Vérifier le devis : stock (le LMR36510 est le plus bas, 334 pièces le 2026-12-22), orientation des composants dans l'aperçu.
 5. Souder à la main : J2, J3, J6, J7, J8, J10 à J13, BZ1. Tout est traversant. Les XT60 demandent un fer de 80 W ou plus.
 6. Mise en route : phase 7 de [docs/TODO_PRODUCTION.md](docs/TODO_PRODUCTION.md).
-7. En parallèle : mesures B1 à B7 (même document), portage du firmware, routage du Display.
+7. En parallèle : mesures B1 à B7 (même document), portage du firmware.
+8. **Avant de commander le Display [M]** : avoir en main un écran ER-TFT1.28-3 (version tactile) et un PEC09-2220F-S0012, puis vérifier le sens de la nappe et le boîtier avec une impression 1:1 de la carte.
 
 ## Décisions figées
 
@@ -83,6 +85,24 @@ BMS DALY (J12) ─ optocoupleurs U12/U13 ─ UART de l'ESP32
 
 J6 vers la prise moteur Hirose HR30, d'après le projet BionXtool : 1 → 6, 2 → 2, 3 → 3 et 4, 4 → 1. **[M]** à vérifier au multimètre avant de brancher. La prise de la console a la même forme mais un autre brochage : **ne pas la brancher sur J6**.
 
+### Display (lot 20)
+
+ESP32-S3FH4R2 nu : flash 4 Mo, PSRAM 2 Mo, sans antenne. **Radio à ne pas utiliser.** Pas de réveil par le CAN depuis la veille profonde (GPIO38 n'est pas RTC).
+
+| GPIO | Signal | GPIO | Signal |
+|---:|---|---:|---|
+| 0 | BOOT | 13 / 14 / 15 | Écran RST / MOSI / SCK |
+| 1 | Alimentation UI (`UI_EN`) | 16 / 17 | Écran CS / DC |
+| 2 | WAKE de secours | 18 | Frein |
+| 4 | Gâchette (ADC1) | 19 / 20 | USB D− / D+ |
+| 5 | Clic encodeur (réveil) | 21 | Rétroéclairage (actif haut) |
+| 7 / 11 | Tactile SDA / SCL | 35 | Encodeur B |
+| 8 | Bouton externe (réveil) | 38 / 39 / 42 | CAN RX / TX / STB |
+| 9 | Encodeur A | 43 / 44 | UART0 TX / RX |
+| 10 / 12 | Tactile INT / RST | | |
+
+Connecteurs, vis et cotes : [docs/DISPLAY_SCHEMA.md](docs/DISPLAY_SCHEMA.md). Le câble du Display va de JST XH (J10) à JST GH (J101), broche 1 à broche 1.
+
 ## Ce que le firmware doit garantir
 
 - Sorties de puissance à l'arrêt au démarrage, tant que les conditions ne sont pas validées.
@@ -101,3 +121,4 @@ J6 vers la prise moteur Hirose HR30, d'après le projet BionXtool : 1 → 6, 2 �
 - L'effet d'une coupure de charge du DALY pendant une régénération n'est pas mesuré (B7).
 - Le réveil par CAN n'est pas testé (B4).
 - Deux repères se touchent sur la sérigraphie (C45 et R63) : esthétique.
+- C40 (100 nF, C1525) est à 0 en stock chez LCSC le 2026-12-22. Le stock d'assemblage JLC peut différer : à vérifier au devis. Remplaçant : C307331, 50 V, même boîtier, déjà utilisé sur le Display.

@@ -25,7 +25,7 @@ Légende : **[C]** confirmé (datasheet ou netlist), **[H]** hypothèse, **[M]**
 | 3 | 5 V commuté | Sortie de U6 (78L05), elle-même alimentée par le 12 V de U5 : présent seulement si `ACCESSORY_EN` est actif. Alimente la gâchette. |
 | 4 | CANH | Même bus que le moteur (J6). |
 | 5 | CANL | |
-| 6 | WAKE secours | Actif bas. Display : GPIO40 via 1 kΩ. Power Control : 1 kΩ, rappel 100 kΩ, 100 nF, GPIO1 (RTC). Inutilisé si le test B4 réussit. |
+| 6 | WAKE secours | Actif bas. Display : GPIO2 via 1 kΩ (GPIO40 avant le lot 20). Power Control : 1 kΩ, rappel 100 kΩ, 100 nF, GPIO1 (RTC). Inutilisé si le test B4 réussit. |
 
 ## Power Control
 
@@ -93,26 +93,28 @@ Légende : **[C]** confirmé (datasheet ou netlist), **[H]** hypothèse, **[M]**
 ## Display
 
 - Retirés : phare (J108, Q104, R130, R131), régulateur 5 V (U121, C242), alimentation USB (U109, U110, C128), anciens J101 et J106, connecteur d'encodeur J210.
-- Ajoutés : J101 6 points, R138 (1 kΩ, WAKE), SW210 (encodeur soudé), J220 13 points dans l'ordre du module Waveshare (MISO non relié).
+- Ajoutés : J101 6 points, R138 (1 kΩ, WAKE), SW210 (encodeur soudé), J220 13 points dans l'ordre du module Waveshare (MISO non relié). **Remplacé au lot 20** : écran nu, nappe 15 points.
 - USB-C conservé en **données seules** (USB-Serial-JTAG natif). La carte s'alimente uniquement par le faisceau.
-- Frein (J212) : contact NC vers GND, rappel R224 = 10 kΩ sur le 3,3 V commuté (0 µA en veille, 0,33 mA en service), filtre 1 kΩ / 10 nF. Fil coupé = frein actif.
-- Gâchette (J221) : 5 V du faisceau, diviseur 18 kΩ / 22 kΩ, 100 nF, ADC1 sur GPIO2.
-- J201 (UART de service) marqué non monté.
+- Frein (J212) : contact NC vers GND, rappel R224 = 47 kΩ sur le 3,3 V permanent depuis le lot 21 (environ 70 µA, veille comprise), filtre 1 kΩ / 10 nF. Fil coupé = frein actif.
+- Gâchette (J221) : 5 V du faisceau, diviseur 18 kΩ / 22 kΩ, 100 nF, ADC1 sur GPIO4 (GPIO2 avant le lot 20).
+- J201 (UART de service) : pastilles nues depuis le lot 20.
 
-### GPIO Display
+### GPIO Display (lot 20, puce ESP32-S3FH4R2)
 
 | Fonction | GPIO |
 |---|---:|
-| Frein | 1 |
-| Gâchette (ADC1_CH1) | 2 |
-| CAN TX / RX / STB | 4 / 5 / 6 |
-| Clic encodeur (réveil) / bouton | 7 / 8 |
-| Encodeur A / B | 9 / 10 |
-| LCD SCK / MOSI / CS / DC / RST / BL | 11 / 12 / 13 / 14 / 15 / 16 |
-| Tactile SDA / SCL / INT / RST | 17 / 18 / 21 / 38 |
+| Alimentation UI (TPS22918) | 1 |
+| WAKE secours | 2 |
+| Gâchette (ADC1_CH3) | 4 |
+| Clic encodeur (réveil) / bouton (réveil) | 5 / 8 |
+| Encodeur A / B | 9 / 35 |
+| Tactile SDA / SCL / INT / RST | 7 / 11 / 10 / 12 |
+| LCD MOSI / SCK / CS / DC / RST / BL | 14 / 15 / 16 / 17 / 13 / 21 |
+| Frein | 18 |
 | USB D− / D+ | 19 / 20 |
-| Alimentation UI (TPS22918) | 39 |
-| WAKE secours | 40 |
+| CAN TX / RX / STB | 39 / 38 / 42 |
+| UART0 TX / RX | 43 / 44 |
+| BOOT | 0 |
 
 ## Reste à faire avant le layout
 

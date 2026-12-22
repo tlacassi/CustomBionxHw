@@ -5,9 +5,225 @@
 	(uuid "6206ef72-9528-4dcf-ba38-7cc8edc43c63")
 	(paper "A4")
 	(title_block
-		(title "06  Phare avant et gâchette")
-		(rev "0.2"))
+		(title "06  Gâchette")
+		(rev "0.3"))
 	(lib_symbols
+		(symbol "Connector_Generic:Conn_01x04"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x04_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -973,19 +1189,7 @@
 							(font
 								(size 1.27 1.27))))))
 			(embedded_fonts no)))
-	(text "PHARE AVANT / 12 V"
-		(exclude_from_sim no)
-		(at 33.02 29.21 0)
-		(effects
-			(font
-				(size 1.8 1.8))
-			(justify left bottom))
-		(uuid "fb74c52d-39c6-4daf-ab27-238014ed9c84"))
-	(junction
-		(at 81.28 83.82)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7d793950-d6ad-4071-984d-244c6169efbe"))
+	
 	(text "GÂCHETTE ANALOGIQUE OPTIONNELLE / ALIMENTATION 5 V"
 		(at 30.48 114.3 0)
 		(effects
@@ -1002,22 +1206,24 @@
 		(dnp no)
 		(uuid "afbe9122-ad44-4385-bcf9-159e1ec10a39")
 		(property "Reference" "C243"
-			(at 91.44 137.16 0)
+			(at 93.64 144.85 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "100n / 50V X7R"
-			(at 91.44 139.7 0)
+			(at 93.64 147.25 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 91.44 146.05 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "CC0805KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 91.44 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -1028,7 +1234,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C49678"
+		(property "LCSC" "C307331"
 			(at 91.44 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -1067,7 +1273,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "THROTTLE_5V"
-			(at 91.44 139.24 0)
+			(at 91.44 138.44 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1088,6 +1294,11 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb/389c723c-be04-4eac-bdad-9906050ff91a"
 					(reference "#PWR2647")
 					(unit 1)))))
+	(junction
+		(at 128.27 143.51)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0dd02f1-ede4-475c-9933-cc5d814104e9"))
 	(wire
 		(pts
 			(xy 91.44 149.86)
@@ -1111,7 +1322,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 91.44 151.94 0)
+			(at 91.44 158.54 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1133,7 +1344,7 @@
 					(reference "#PWR2648")
 					(unit 1)))))
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 133.35 138.43 0)
 		(unit 1)
 		(in_bom yes)
@@ -1141,22 +1352,24 @@
 		(dnp no)
 		(uuid "8026077e-1a63-4776-a262-f747d93879b8")
 		(property "Reference" "J221"
-			(at 133.35 129.54 0)
+			(at 135.85 130.03 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Value" "GACHETTE / 5V SIG GND"
-			(at 133.35 132.08 0)
+					(size 1 1))
+				(justify left)))
+		(property "Value" "GACHETTE / 5V SIG GND GND"
+			(at 135.85 132.23 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical"
 			(at 133.35 138.43 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "B3B-XH-A"
+		(property "MPN" "BM04B-GHS-TBT(LF)(SN)"
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -1167,7 +1380,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C161692"
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -1178,7 +1391,7 @@
 				)
 			)
 		)
-		(property "Montage" "manuel"
+		(property "Montage" ""
 			(at 133.35 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -1195,6 +1408,8 @@
 			(uuid "c1bef9c0-2923-428b-aa5c-4d11ed6ff54e"))
 		(pin "3"
 			(uuid "0ea03cff-ba27-4c47-8e68-61832f081816"))
+		(pin "4"
+			(uuid "62398453-e9e2-4c55-a27d-b3f671a0223d"))
 		(instances
 			(project "BionX_Display"
 				(path "/94c4da43-2381-429c-966f-d2b598434864/389c723c-be04-4eac-bdad-9906050ff91a"
@@ -1219,7 +1434,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "THROTTLE_5V"
-			(at 128.27 132.89 0)
+			(at 128.27 132.09 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1263,7 +1478,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 128.27 143.05 0)
+			(at 128.27 149.65 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1293,12 +1508,12 @@
 		(dnp no)
 		(uuid "f230766c-8776-41a2-9d31-5eb44b2da6d3")
 		(property "Reference" "R243"
-			(at 167.64 130.81 90)
+			(at 167.64 135.3 90)
 			(effects
 				(font
 					(size 1 1))))
 		(property "Value" "18k / 1%"
-			(at 167.64 133.35 90)
+			(at 167.64 137.4 90)
 			(effects
 				(font
 					(size 1 1))))
@@ -1381,8 +1596,8 @@
 			(width 0)
 			(type default))
 		(uuid "bbbd945f-b128-4b06-9f3f-09eb7b3dc696"))
-	(global_label "THROTTLE_ADC"
-		(shape bidirectional)
+	(hierarchical_label "THROTTLE_ADC"
+		(shape output)
 		(at 176.53 139.7 0)
 		(effects
 			(font
@@ -1398,22 +1613,24 @@
 		(dnp no)
 		(uuid "cb37bc97-6e90-454c-b96f-8d3eaa53f114")
 		(property "Reference" "R244"
-			(at 167.64 151.13 0)
+			(at 169.84 158.82 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "22k / 1%"
-			(at 167.64 153.67 0)
+			(at 169.84 161.22 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 167.64 160.02 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF2202T5E"
+		(property "MPN" "0402WGF2202TCE"
 			(at 167.64 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -1424,7 +1641,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C31850"
+		(property "LCSC" "C25768"
 			(at 167.64 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -1456,8 +1673,8 @@
 			(width 0)
 			(type default))
 		(uuid "05c56651-7a52-4e32-b00f-48d353c5c371"))
-	(global_label "THROTTLE_ADC"
-		(shape bidirectional)
+	(hierarchical_label "THROTTLE_ADC"
+		(shape output)
 		(at 172.72 156.21 0)
 		(effects
 			(font
@@ -1487,7 +1704,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 167.64 165.91 0)
+			(at 167.64 172.51 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1517,22 +1734,24 @@
 		(dnp no)
 		(uuid "7f88b0ce-651c-4544-8335-7bafe5fb3bf8")
 		(property "Reference" "C244"
-			(at 208.28 128.27 0)
+			(at 210.48 135.96 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "100n / 50V X7R"
-			(at 208.28 130.81 0)
+			(at 210.48 138.36 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 208.28 137.16 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -1543,7 +1762,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C307331"
 			(at 208.28 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -1575,8 +1794,8 @@
 			(width 0)
 			(type default))
 		(uuid "5e8470bc-ed5c-4564-9e55-383b9d11c7bd"))
-	(global_label "THROTTLE_ADC"
-		(shape bidirectional)
+	(hierarchical_label "THROTTLE_ADC"
+		(shape output)
 		(at 213.36 133.35 0)
 		(effects
 			(font
@@ -1606,7 +1825,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 208.28 143.05 0)
+			(at 208.28 149.65 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1634,7 +1853,7 @@
 				(size 1.3 1.3))
 			(justify left bottom))
 		(uuid "5a194ead-3e7e-416b-a7ed-f1a34be2ada9"))
-	(text "Gachette Hall 5 V : 5 V commute fourni par le faisceau (Power Control). Diviseur 18k/22k -> 2,75 V max a l ADC."
+	(text "Gâchette Hall 5 V : 5 V commuté fourni par le faisceau (Power Control). Diviseur 18k/22k -> 2,75 V max à l’ADC."
 		(exclude_from_sim no)
 		(at 38.1 121.92 0)
 		(effects

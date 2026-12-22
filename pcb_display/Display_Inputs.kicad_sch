@@ -5,8 +5,8 @@
 	(uuid "aa075448-d6e5-4ef6-8c5f-2fbc4e5bab61")
 	(paper "A4")
 	(title_block
-		(title "04  Boutons, encodeur et entrée limite")
-		(rev "0.2"))
+		(title "04  Encodeur, bouton et frein")
+		(rev "0.3"))
 	(lib_symbols
 		(symbol "Device:RotaryEncoder_Switch"
 			(pin_names
@@ -1203,22 +1203,22 @@
 		(dnp no)
 		(uuid "e967fe07-e13a-4bfd-8ad9-88f918486545")
 		(property "Reference" "R210"
-			(at 102.87 36.83 90)
+			(at 102.87 41.32 90)
 			(effects
 				(font
 					(size 1 1))))
 		(property "Value" "1k"
-			(at 102.87 39.37 90)
+			(at 102.87 43.42 90)
 			(effects
 				(font
 					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.87 45.72 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1229,7 +1229,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 102.87 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -1276,8 +1276,8 @@
 			(width 0)
 			(type default))
 		(uuid "37fa77c1-6947-45d8-a35f-75b3b3489aa3"))
-	(global_label "ROT_A"
-		(shape bidirectional)
+	(hierarchical_label "ROT_A"
+		(shape output)
 		(at 111.76 45.72 0)
 		(effects
 			(font
@@ -1293,22 +1293,24 @@
 		(dnp no)
 		(uuid "95ccdd74-bb89-4485-93dc-c7cef25d7ced")
 		(property "Reference" "R220"
-			(at 140.97 31.75 0)
+			(at 143.17 39.44 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "47k"
-			(at 140.97 34.29 0)
+			(at 143.17 41.84 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 140.97 40.64 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF4702T5E"
+		(property "MPN" "0402WGF4702TCE"
 			(at 140.97 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1319,7 +1321,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C25792"
 			(at 140.97 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1358,7 +1360,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_UI_3V3"
-			(at 140.97 33.83 0)
+			(at 140.97 33.03 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1387,8 +1389,8 @@
 			(width 0)
 			(type default))
 		(uuid "f3f086fc-2df0-4929-bc73-af8e099cbf56"))
-	(global_label "ROT_A"
-		(shape bidirectional)
+	(hierarchical_label "ROT_A"
+		(shape output)
 		(at 146.05 44.45 0)
 		(effects
 			(font
@@ -1404,22 +1406,24 @@
 		(dnp no)
 		(uuid "daa341f4-d5da-4a69-9b52-a06685886729")
 		(property "Reference" "C210"
-			(at 176.53 31.75 0)
+			(at 178.73 39.44 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "10n / 50V X7R"
-			(at 176.53 34.29 0)
+			(at 178.73 41.84 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 40.64 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603B103K500NT"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 176.53 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1430,7 +1434,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C15195"
 			(at 176.53 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -1462,8 +1466,8 @@
 			(width 0)
 			(type default))
 		(uuid "24c8ea69-2d57-4d9a-921b-a073502d1dc3"))
-	(global_label "ROT_A"
-		(shape bidirectional)
+	(hierarchical_label "ROT_A"
+		(shape output)
 		(at 181.61 36.83 0)
 		(effects
 			(font
@@ -1493,7 +1497,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 176.53 46.53 0)
+			(at 176.53 53.13 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1523,22 +1527,22 @@
 		(dnp no)
 		(uuid "57af1445-7cb6-4a79-9a3e-ee2b9757178c")
 		(property "Reference" "R211"
-			(at 102.87 62.230000000000004 90)
+			(at 102.87 66.72 90)
 			(effects
 				(font
 					(size 1 1))))
 		(property "Value" "1k"
-			(at 102.87 64.77000000000001 90)
+			(at 102.87 68.82 90)
 			(effects
 				(font
 					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.87 71.12 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 102.87 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1549,7 +1553,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 102.87 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -1596,8 +1600,8 @@
 			(width 0)
 			(type default))
 		(uuid "cae2435a-95b8-47d6-a165-ef56371c6d5c"))
-	(global_label "ROT_B"
-		(shape bidirectional)
+	(hierarchical_label "ROT_B"
+		(shape output)
 		(at 111.76 71.12 0)
 		(effects
 			(font
@@ -1613,22 +1617,24 @@
 		(dnp no)
 		(uuid "383a9802-157d-455b-b009-8d6d4923308e")
 		(property "Reference" "R221"
-			(at 140.97 57.150000000000006 0)
+			(at 143.17 64.84 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "47k"
-			(at 140.97 59.690000000000005 0)
+			(at 143.17 67.24 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 140.97 66.04 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF4702T5E"
+		(property "MPN" "0402WGF4702TCE"
 			(at 140.97 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1639,7 +1645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C25792"
 			(at 140.97 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1678,7 +1684,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_UI_3V3"
-			(at 140.97 59.23 0)
+			(at 140.97 58.43 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1707,8 +1713,8 @@
 			(width 0)
 			(type default))
 		(uuid "a51883a2-1912-44cd-8882-c6f13b4ce999"))
-	(global_label "ROT_B"
-		(shape bidirectional)
+	(hierarchical_label "ROT_B"
+		(shape output)
 		(at 146.05 69.85 0)
 		(effects
 			(font
@@ -1724,22 +1730,24 @@
 		(dnp no)
 		(uuid "4f087802-99f4-4990-85da-1780e6930d8c")
 		(property "Reference" "C211"
-			(at 176.53 57.150000000000006 0)
+			(at 178.73 64.84 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "10n / 50V X7R"
-			(at 176.53 59.690000000000005 0)
+			(at 178.73 67.24 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 66.04 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603B103K500NT"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 176.53 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1750,7 +1758,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C15195"
 			(at 176.53 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -1782,8 +1790,8 @@
 			(width 0)
 			(type default))
 		(uuid "f7849302-d627-4a96-aeb3-b14f0c7e74d5"))
-	(global_label "ROT_B"
-		(shape bidirectional)
+	(hierarchical_label "ROT_B"
+		(shape output)
 		(at 181.61 62.23 0)
 		(effects
 			(font
@@ -1813,7 +1821,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 176.53 71.92999999999999 0)
+			(at 176.53 78.53 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -1843,22 +1851,22 @@
 		(dnp no)
 		(uuid "c15727bb-8350-4736-8ac4-22785976c801")
 		(property "Reference" "R212"
-			(at 102.87 87.63 90)
+			(at 102.87 92.12 90)
 			(effects
 				(font
 					(size 1 1))))
 		(property "Value" "1k"
-			(at 102.87 90.17 90)
+			(at 102.87 94.22 90)
 			(effects
 				(font
 					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.87 96.52 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 102.87 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1869,7 +1877,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 102.87 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1916,8 +1924,8 @@
 			(width 0)
 			(type default))
 		(uuid "3c035686-e68a-4078-bba3-68171892d6b5"))
-	(global_label "ROT_CLICK"
-		(shape bidirectional)
+	(hierarchical_label "ROT_CLICK"
+		(shape output)
 		(at 111.76 96.52 0)
 		(effects
 			(font
@@ -1933,22 +1941,24 @@
 		(dnp no)
 		(uuid "82cdc8d6-1354-44b4-95f0-a8971168002c")
 		(property "Reference" "R222"
-			(at 140.97 82.55 0)
+			(at 143.17 90.24 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "47k"
-			(at 140.97 85.09 0)
+			(at 143.17 92.64 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 140.97 91.44 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF4702T5E"
+		(property "MPN" "0402WGF4702TCE"
 			(at 140.97 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1959,7 +1969,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C25792"
 			(at 140.97 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1998,7 +2008,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_3V3"
-			(at 140.97 84.63 0)
+			(at 140.97 83.83 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2027,8 +2037,8 @@
 			(width 0)
 			(type default))
 		(uuid "b900653d-f3bd-4115-be7e-191122d3052e"))
-	(global_label "ROT_CLICK"
-		(shape bidirectional)
+	(hierarchical_label "ROT_CLICK"
+		(shape output)
 		(at 146.05 95.25 0)
 		(effects
 			(font
@@ -2044,22 +2054,24 @@
 		(dnp no)
 		(uuid "8f64092c-c66d-452c-a4fb-20169ff9d654")
 		(property "Reference" "C212"
-			(at 176.53 82.55 0)
+			(at 178.73 90.24 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "100n / 50V X7R"
-			(at 176.53 85.09 0)
+			(at 178.73 92.64 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 91.44 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 176.53 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2070,7 +2082,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C307331"
 			(at 176.53 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -2102,8 +2114,8 @@
 			(width 0)
 			(type default))
 		(uuid "c3c4f493-b343-4f39-ab0b-8d8d50d3a573"))
-	(global_label "ROT_CLICK"
-		(shape bidirectional)
+	(hierarchical_label "ROT_CLICK"
+		(shape output)
 		(at 181.61 87.63 0)
 		(effects
 			(font
@@ -2133,7 +2145,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 176.53 97.33 0)
+			(at 176.53 103.93 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2163,22 +2175,24 @@
 		(dnp no)
 		(uuid "0f56391e-b818-4cea-82eb-9c0d8ccae593")
 		(property "Reference" "J211"
-			(at 62.23 104.14 0)
+			(at 64.73 111.83 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "BOUTON EXTERNE"
-			(at 62.23 106.68 0)
+			(at 64.73 114.43 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Connector_JST:JST_GH_BM02B-GHS-TBT_1x02-1MP_P1.25mm_Vertical"
 			(at 62.23 113.03 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "B2B-XH-A"
+		(property "MPN" "BM02B-GHS-TBT(LF)(SN)"
 			(at 62.23 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2189,7 +2203,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C161690"
 			(at 62.23 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2200,7 +2214,7 @@
 				)
 			)
 		)
-		(property "Montage" "manuel"
+		(property "Montage" ""
 			(at 62.23 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -2247,7 +2261,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 57.15 117.64999999999999 0)
+			(at 57.15 124.25 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2277,22 +2291,22 @@
 		(dnp no)
 		(uuid "5ae7737b-a365-45c4-a425-67b7bbb8d4b9")
 		(property "Reference" "R213"
-			(at 102.87 113.03 90)
+			(at 102.87 117.52 90)
 			(effects
 				(font
 					(size 1 1))))
 		(property "Value" "1k"
-			(at 102.87 115.57000000000001 90)
+			(at 102.87 119.62 90)
 			(effects
 				(font
 					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.87 121.92 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 102.87 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2303,7 +2317,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 102.87 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2350,8 +2364,8 @@
 			(width 0)
 			(type default))
 		(uuid "24d13dab-4c58-4497-9b91-f4209b3d7a14"))
-	(global_label "EXT_BUTTON"
-		(shape bidirectional)
+	(hierarchical_label "EXT_BUTTON"
+		(shape output)
 		(at 111.76 121.92 0)
 		(effects
 			(font
@@ -2382,22 +2396,24 @@
 		(dnp no)
 		(uuid "3fe92978-8a96-406c-b738-46845067a0b7")
 		(property "Reference" "R223"
-			(at 140.97 107.95 0)
+			(at 143.17 115.64 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "47k"
-			(at 140.97 110.49000000000001 0)
+			(at 143.17 118.04 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 140.97 116.84 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF4702T5E"
+		(property "MPN" "0402WGF4702TCE"
 			(at 140.97 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2408,7 +2424,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25819"
+		(property "LCSC" "C25792"
 			(at 140.97 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2447,7 +2463,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_3V3"
-			(at 140.97 110.03 0)
+			(at 140.97 109.23 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2476,8 +2492,8 @@
 			(width 0)
 			(type default))
 		(uuid "7c7506f9-88ef-405c-8e16-e2e51c7511c3"))
-	(global_label "EXT_BUTTON"
-		(shape bidirectional)
+	(hierarchical_label "EXT_BUTTON"
+		(shape output)
 		(at 146.05 120.65 0)
 		(effects
 			(font
@@ -2493,22 +2509,24 @@
 		(dnp no)
 		(uuid "2ad7c0f9-bd14-4e01-a7ae-fce4df78a5f7")
 		(property "Reference" "C213"
-			(at 176.53 107.95 0)
+			(at 178.73 115.64 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "100n / 50V X7R"
-			(at 176.53 110.49000000000001 0)
+			(at 178.73 118.04 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 116.84 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "CC0603KRX7R9BB104"
+		(property "MPN" "CL05B104KB54PNC"
 			(at 176.53 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2519,7 +2537,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C307331"
 			(at 176.53 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2551,8 +2569,8 @@
 			(width 0)
 			(type default))
 		(uuid "f75c18a4-19f9-4895-996a-36efc7108205"))
-	(global_label "EXT_BUTTON"
-		(shape bidirectional)
+	(hierarchical_label "EXT_BUTTON"
+		(shape output)
 		(at 181.61 113.03 0)
 		(effects
 			(font
@@ -2582,7 +2600,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 176.53 122.73 0)
+			(at 176.53 129.33 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2612,22 +2630,24 @@
 		(dnp no)
 		(uuid "07e0da12-0350-4597-9624-f55aea5954d4")
 		(property "Reference" "J212"
-			(at 62.23 148.58999999999997 0)
+			(at 64.73 149.08 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "FREIN : 3V3 / SIG / GND (contact NC vers GND)"
-			(at 62.23 151.13 0)
+			(at 64.73 151.28 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Connector_JST:JST_GH_BM03B-GHS-TBT_1x03-1MP_P1.25mm_Vertical"
 			(at 62.23 157.48 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "B3B-XH-A"
+		(property "MPN" "BM03B-GHS-TBT(LF)(SN)"
 			(at 62.23 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -2638,7 +2658,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C161691"
 			(at 62.23 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -2649,7 +2669,7 @@
 				)
 			)
 		)
-		(property "Montage" "manuel"
+		(property "Montage" ""
 			(at 62.23 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -2690,7 +2710,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_UI_3V3"
-			(at 57.15 151.94 0)
+			(at 57.15 151.14 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2734,7 +2754,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 57.15 162.10000000000002 0)
+			(at 57.15 168.7 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2764,22 +2784,22 @@
 		(dnp no)
 		(uuid "22f877da-b9e3-4c7f-8e4e-a5b4aeaf25be")
 		(property "Reference" "R214"
-			(at 102.87 153.67000000000002 90)
+			(at 102.87 158.16 90)
 			(effects
 				(font
 					(size 1 1))))
 		(property "Value" "1k"
-			(at 102.87 156.21 90)
+			(at 102.87 160.26 90)
 			(effects
 				(font
 					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 102.87 162.56 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0402WGF1001TCE"
 			(at 102.87 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -2790,7 +2810,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C11702"
 			(at 102.87 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -2837,8 +2857,8 @@
 			(width 0)
 			(type default))
 		(uuid "1d25d043-550b-442d-91ad-ef7651a648bf"))
-	(global_label "BRAKE_N"
-		(shape bidirectional)
+	(hierarchical_label "BRAKE_N"
+		(shape output)
 		(at 111.76 162.56 0)
 		(effects
 			(font
@@ -2869,22 +2889,24 @@
 		(dnp no)
 		(uuid "7522ee51-bfca-490a-9f69-3490ade46c09")
 		(property "Reference" "R224"
-			(at 140.97 148.58999999999997 0)
+			(at 143.17 156.28 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Value" "10k"
-			(at 140.97 151.13 0)
+					(size 1 1))
+				(justify left)))
+		(property "Value" "47k"
+			(at 143.17 158.68 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
 			(at 140.97 157.48 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603WAF1002T5E"
+		(property "MPN" "0402WGF4702TCE"
 			(at 140.97 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -2895,7 +2917,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C25792"
 			(at 140.97 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -2933,8 +2955,8 @@
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "Value" "DISP_UI_3V3"
-			(at 140.97 150.67 0)
+		(property "Value" "DISP_3V3"
+			(at 140.97 149.87 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -2963,8 +2985,8 @@
 			(width 0)
 			(type default))
 		(uuid "4b95aa61-b00b-424a-86ef-0c4737e20767"))
-	(global_label "BRAKE_N"
-		(shape bidirectional)
+	(hierarchical_label "BRAKE_N"
+		(shape output)
 		(at 146.05 161.29 0)
 		(effects
 			(font
@@ -2980,22 +3002,24 @@
 		(dnp no)
 		(uuid "03d10f5e-67cd-4c79-ac3e-d2b11e066c7c")
 		(property "Reference" "C214"
-			(at 176.53 148.58999999999997 0)
+			(at 178.73 156.28 0)
 			(effects
 				(font
-					(size 1 1))))
+					(size 1 1))
+				(justify left)))
 		(property "Value" "10n / 50V X7R"
-			(at 176.53 151.13 0)
+			(at 178.73 158.68 0)
 			(effects
 				(font
-					(size 1 1))))
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+					(size 1 1))
+				(justify left)))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 176.53 157.48 0)
 			(effects
 				(font
 					(size 1 1))
 				(hide yes)))
-		(property "MPN" "0603B103K500NT"
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 176.53 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -3006,7 +3030,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C57112"
+		(property "LCSC" "C15195"
 			(at 176.53 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -3038,8 +3062,8 @@
 			(width 0)
 			(type default))
 		(uuid "378128f7-6477-4682-ba55-6b5f1157bd7d"))
-	(global_label "BRAKE_N"
-		(shape bidirectional)
+	(hierarchical_label "BRAKE_N"
+		(shape output)
 		(at 181.61 153.67 0)
 		(effects
 			(font
@@ -3069,7 +3093,7 @@
 					(size 1 1))
 				(hide yes)))
 		(property "Value" "DISP_GND"
-			(at 176.53 163.37 0)
+			(at 176.53 169.97 0)
 			(effects
 				(font
 					(size 1 1))))
@@ -3090,14 +3114,14 @@
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/3c863a5e-9742-4d5b-8af2-c1f4a4c25bdb/47ae296c-5c04-4a76-9d58-abeb1d7bc2e5"
 					(reference "#PWR2629")
 					(unit 1)))))
-	(text "ENTRÉES / ENCODEUR, RÉVEIL ET LIMITE"
+	(text "ENTRÉES / ENCODEUR, BOUTON DE RÉVEIL ET FREIN"
 		(at 30.48 26.67 0)
 		(effects
 			(font
 				(size 1.8 1.8))
 			(justify left bottom))
 		(uuid "166431f2-3370-484b-93be-87d7d347a48a"))
-	(text "J212 : entrée ouverte = demande de limitation / inhibition. Contact NC vers GND."
+	(text "J212 : frein, contact NC vers GND. Fil coupé = frein actif. R224 sur le 3,3 V permanent : reste sûr si DISP_UI_3V3 tombe seul."
 		(at 28 185.42 0)
 		(effects
 			(font
@@ -3125,7 +3149,7 @@
 				)
 			)
 		)
-		(property "Value" "EC11E + clic"
+		(property "Value" "PEC09 + clic"
 			(at 50.8 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3135,7 +3159,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm"
+		(property "Footprint" "Rotary_Encoder:RotaryEncoder_Bourns_Horizontal_PEC09-2xxxF-Sxxxx"
 			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3168,7 +3192,7 @@
 				)
 			)
 		)
-		(property "MPN" "EC11E (Alps) ou PEC11R (Bourns)"
+		(property "MPN" "PEC09-2220F-S0012"
 			(at 50.8 58.42 0)
 			(hide yes)
 			(show_name no)
