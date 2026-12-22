@@ -1,5 +1,7 @@
 # Prompt — audit du PCB Power Control
 
+> Prompt de l'audit du 2026-11-18, réutilisable. Il décrit la carte de cette date. Pour l'état actuel, lire [HANDOFF.md](../HANDOFF.md).
+
 Copie tout ce qui suit dans une nouvelle conversation ouverte dans `BionxHw/bionxHW`.
 
 ---
@@ -41,7 +43,7 @@ Tu es relecteur senior de cartes électroniques : puissance, CEM, fabrication JL
 3. `docs/PHASE2_SCHEMAS.md` : calculs (seuils du TPS48111, précharge, TVS), GPIO, faisceau.
 4. `docs/BOM.md` et `docs/BOM_BionX_Power_Control.csv`.
 5. Les schémas `pcb_power_control/*.kicad_sch` et le PCB `pcb_power_control/BionX_Power_Control.kicad_pcb`.
-6. Le firmware de référence (clone local) : `/Users/theolacassin/Documents/GitRepos/bionx_console`, en particulier `docs/HARDWARE.md` et `docs/BENCH_FINDINGS.md`.
+6. Le firmware de référence : [BIONX_console_ESP32](https://github.com/tlacassi/BIONX_console_ESP32), en particulier `docs/HARDWARE.md` et `docs/BENCH_FINDINGS.md`.
 
 Les points R1 à R7 et les mesures B1 à B7 sont déjà connus. Ne les recopie pas comme des découvertes : dis seulement si ton analyse les confirme, les aggrave ou les infirme.
 

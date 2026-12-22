@@ -16,10 +16,14 @@ Two ESP32-S3 boards linked by the bike's CAN bus.
 
 In progress.
 
-- Power Control: routed (112 × 82 mm, 4 layers), **not manufactured yet**.
-  The [audit](docs/AUDIT_PCB_POWER_CONTROL.md) (in French) lists issues to fix before ordering.
+- Power Control: routed (100 × 88.5 mm, 4 layers), **not manufactured yet**.
+  Design review done; a few physical checks remain before ordering. See the
+  [audit log](docs/AUDIT_PCB_POWER_CONTROL.md) (in French).
 - Display: schematic only.
 
 Designed in KiCad 10. Design choices and BOM in [`docs/`](docs/).
+
+Current state, pinouts and next steps: [HANDOFF.md](HANDOFF.md). Rules for AI agents:
+[AGENTS.md](AGENTS.md). Run all checks with `tools/check_power_control.sh`.
 
 > Unvalidated prototype: do not manufacture or connect to a battery as is.

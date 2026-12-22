@@ -359,6 +359,10 @@
         "netclass": "Puissance",
         "pattern": "PACK_RAW"
       },
+        {
+        "netclass": "Puissance",
+        "pattern": "BUCK_IN"
+      },
       {
         "netclass": "Puissance",
         "pattern": "PACK_SW"
@@ -387,6 +391,14 @@
         "netclass": "Rail",
         "pattern": "PACK_5V_AUX"
       },
+        {
+        "netclass": "Rail",
+        "pattern": "MOT_12V"
+      },
+        {
+        "netclass": "Rail",
+        "pattern": "DISP_3V3"
+      },
       {
         "netclass": "Rail",
         "pattern": "USB_VBUS"
@@ -409,7 +421,7 @@
       },
       {
         "netclass": "Rail",
-        "pattern": "*/SW_5V"
+        "pattern": "*/SW_12V"
       },
       {
         "netclass": "BMS",

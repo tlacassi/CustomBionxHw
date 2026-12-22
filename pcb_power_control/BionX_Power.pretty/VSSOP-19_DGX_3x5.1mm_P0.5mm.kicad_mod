@@ -40,4 +40,9 @@
 	(pad "12" smd roundrect (at 2.2 1.75) (size 1.45 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1667) (uuid "a4cdd939-efc0-40c9-a271-319bcc18f110"))
 	(pad "11" smd roundrect (at 2.2 2.25) (size 1.45 0.3) (layers "F.Cu" "F.Mask" "F.Paste") (roundrect_rratio 0.1667) (uuid "809f864a-51bb-49cf-9772-880369b9e809"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/VSSOP-19_TPS48111LQDGXRQ1_C17558994.step"
+		(offset (xyz 0 0 0.55))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 90))
+	)
 )

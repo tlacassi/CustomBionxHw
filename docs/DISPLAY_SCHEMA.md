@@ -4,14 +4,12 @@ Le module ESP32-S3-WROOM-1-N8 et le TCAN3413DR reprennent les références de Po
 
 | Connecteur | Fonction et brochage |
 |---|---|
-| J101 | 1 = 3,3 V permanent, 2 = 12 V commuté, 3 = GND. Correspondance directe avec J10 de Power Control. |
-| J106 | 1 = CANH, 2 = CANL, 3 = GND. Correspondance avec J6 de Power Control. Fermer le cavalier J107 seulement en extrémité du bus. |
+| J101 | 1 = GND, 2 = 3,3 V permanent, 3 = 5 V commuté (gâchette), 4 = CANH, 5 = CANL, 6 = WAKE. Fermer le cavalier J107 seulement en extrémité du bus. Même brochage que J10 de Power Control : câble droit, broche 1 à broche 1. |
 | J210 | Encodeur A, B, clic, masse. Clic actif bas sur GPIO7. |
 | J211 | Bouton externe actif bas sur GPIO8 et masse. |
 | J212 | 3,3 V UI, signal et masse. Contact normalement fermé vers GND ou Hall 3,3 V à sortie compatible. Une entrée ouverte demande la limitation ou l’inhibition. |
 | J220 | 3,3 V UI, GND, SPI SCK/MOSI/CS/DC/RST, BL, I²C SDA/SCL, INT/RST tactile. |
-| J108 | Phare avant 12 V régulé, pin 1 positif et pin 2 retour commuté par AO3400A. |
-| J221 | Gâchette optionnelle, 5 V issu du 12 V, signal analogique et masse. |
+| J221 | Gâchette optionnelle, 5 V du faisceau (J101.3), signal analogique et masse. |
 
 L’écran de référence est un module rond GC9A01 + CST816S en SPI/I²C. J220 définit un faisceau interne au projet. L’ordre des fils et la fonction de BL sont à confirmer pour le module réel. U120 coupe le 3,3 V UI en veille. Les rappels I²C et des voies A/B de l’encodeur sont sur ce rail. Le firmware devra mettre les GPIO de l’écran au niveau bas ou en haute impédance avant la coupure pour éviter une alimentation par les signaux. [Module de référence Waveshare](https://www.waveshare.com/1.28inch-touch-lcd.htm) · [TI TPS22918](https://www.ti.com/lit/pdf/slvsd76)
 

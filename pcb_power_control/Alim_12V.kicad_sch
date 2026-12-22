@@ -8,6 +8,163 @@
 		(title "03  Alimentations accessoires 12 V et 5 V")
 		(rev "0.3"))
 	(lib_symbols
+		(symbol "Regulator_Linear:L78L05_SOT89"
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -3.81 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "L78L05_SOT89"
+			(at -0.635 3.175 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/15/55/e5/aa/23/5b/43/fd/CD00000446.pdf/files/CD00000446.pdf/jcr:content/translations/en.CD00000446.pdf"
+			(at 0 -1.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Positive 100mA 30V Linear Regulator, Fixed Output 5V, SOT-89"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "Voltage Regulator 100mA Positive"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?89*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "L78L05_SOT89_0_1"
+			(rectangle
+				(start -5.08 1.905)
+				(end 5.08 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "L78L05_SOT89_1_1"
+			(pin power_out line
+				(at 7.62 0 180)
+				(length 2.54)
+				(name "OUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 0 0)
+				(length 2.54)
+				(name "IN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -1144,7 +1301,7 @@
 							(font
 								(size 1.27 1.27))))))
 			(embedded_fonts no)))
-	(text "02   5 V ACCESSOIRES / COMMUTÉ DEPUIS LE PACK"
+	(text "12 V MOTEUR ET 5 V ACCESSOIRES / COMMUTÉS DEPUIS LE PACK"
 		(exclude_from_sim no)
 		(at 38.1 31.75 0)
 		(effects
@@ -1152,7 +1309,7 @@
 				(size 1.8 1.8))
 			(justify left bottom))
 		(uuid "6160d6ab-17d4-4f5b-87ef-2da3695f3b30"))
-	(text "Alimente le buzzer et la gâchette du Display (faisceau, J10.3)."
+	(text "Le 12 V alimente l'électronique du moteur (J6.4) et U6."
 		(exclude_from_sim no)
 		(at 38.1 129.54 0)
 		(effects
@@ -1160,7 +1317,7 @@
 				(size 1.8 1.8))
 			(justify left bottom))
 		(uuid "b74679fe-6a7a-4d79-9cef-2c4d251ed724"))
-	(text "Charge prévue : buzzer ≈30 mA + gâchette Hall (à mesurer, B6)."
+	(text "Charge du 5 V : buzzer ≈30 mA + gâchette Hall (à mesurer, B6), soit ≈0,3 W dans U6 (100 mA max, viser moins de 50 mA)."
 		(exclude_from_sim no)
 		(at 38.1 193.04 0)
 		(effects
@@ -1168,7 +1325,7 @@
 				(size 1.3 1.3))
 			(justify left bottom))
 		(uuid "dcf7dd7f-e9db-438f-ad2a-4cdd5d40f15a"))
-	(text "EN tiré bas par R23 : 5 V coupé au reset et en veille."
+	(text "EN tiré bas par R23 : 12 V et 5 V coupés au reset et en veille."
 		(exclude_from_sim no)
 		(at 38.1 120.65 0)
 		(effects
@@ -1579,7 +1736,7 @@
 			(effects
 				(font
 					(size 1 1))))
-		(property "Value" "82k / 1%"
+		(property "Value" "100k"
 			(at 251.46 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1608,7 +1765,7 @@
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "MPN" "0603WAF8202T5E"
+		(property "MPN" "0603WAF1003T5E"
 			(at 251.46 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1619,7 +1776,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C23254"
+		(property "LCSC" "C25803"
 			(at 251.46 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1854,7 +2011,7 @@
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "MPN" "CL21B104KCC5PNC"
+		(property "MPN" "CL21B104KCFNNNE"
 			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -1865,7 +2022,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C472809"
+		(property "LCSC" "C28233"
 			(at 73.66 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2189,7 +2346,7 @@
 			(effects
 				(font
 					(size 1 1))))
-		(property "Value" "22uH / 3A"
+		(property "Value" "47uH / 1.5A"
 			(at 160.02 64.77 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2218,7 +2375,7 @@
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "MPN" "SRG0630-220-M"
+		(property "MPN" "FXL0630-470-M"
 			(at 160.02 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2229,7 +2386,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C53462993"
+		(property "LCSC" "C475913"
 			(at 160.02 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -2353,7 +2510,7 @@
 			(effects
 				(font
 					(size 1 1))))
-		(property "Value" "20k / 1%"
+		(property "Value" "9.1k / 1%"
 			(at 251.46 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2382,7 +2539,7 @@
 			(effects
 				(font
 					(size 1.27 1.27))))
-		(property "MPN" "0603WAF2002T5E"
+		(property "MPN" "0603WAF9101T5E"
 			(at 251.46 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2393,7 +2550,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C4184"
+		(property "LCSC" "C23260"
 			(at 251.46 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -2554,7 +2711,7 @@
 			(effects
 				(font
 					(size 1 1))))
-		(property "Value" "PACK_5V_AUX"
+		(property "Value" "MOT_12V"
 			(at 251.46 56.69 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3165,7 +3322,7 @@
 			(effects
 				(font
 					(size 1 1))))
-		(property "Value" "PACK_RAW"
+		(property "Value" "BUCK_IN"
 			(at 50.8 43.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3323,7 +3480,7 @@
 				(path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e"
 					(reference "#PWR021")
 					(unit 1)))))
-	(text "Buck 5 V : Vout = 1 V x (1 + 82k/20k) = 5,10 V. Table TI 400 kHz : 22 uH, 2 x 22 uF min. Alimente buzzer et gachette (faisceau)."
+	(text "Buck 12 V : Vout = 1 V x (1 + 100k/9,1k) = 11,99 V. L2 = 47 uH (table TI) ; minimum 18,75 uH (0,625 x Vout / fsw). Moteur : 200 a 250 mA mesures (bionxdrive)."
 		(exclude_from_sim no)
 		(at 40.64 125.73 0)
 		(effects
@@ -3355,7 +3512,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_5V"
+		(property "Value" "SW_12V"
 			(at 152.73 59.43 0)
 			(hide yes)
 			(show_name no)
@@ -3417,7 +3574,7 @@
 			)
 		)
 	)
-	(label "SW_5V"
+	(label "SW_12V"
 		(at 156.21 59.69 90)
 		(effects
 			(font
@@ -3427,7 +3584,7 @@
 		)
 		(uuid "dd15885c-295c-4cac-bb6c-1d50fe800bd7")
 	)
-	(label "SW_5V"
+	(label "SW_12V"
 		(at 151.13 62.23 180)
 		(effects
 			(font
@@ -3437,6 +3594,23 @@
 		)
 		(uuid "1c1f7e15-b8dd-4d36-9267-bd435e7e17a3")
 	)
+	(symbol (lib_id "Regulator_Linear:L78L05_SOT89") (at 83.82 162.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6e389a52-b310-4477-a5e0-ce2d8558b836") (property "Reference" "U6" (at 77.82 154.36 0) (effects (font (size 1 1)) (justify left)))(property "Value" "78L05G-AB3-R" (at 77.82 156.76 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "78L05G-AB3-R" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C71136" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "f9cca582-25d0-4d1b-adda-290c91d76330")) (pin "2" (uuid "481c523e-15c8-4440-90e0-2f0b22562712")) (pin "3" (uuid "93b97915-4709-4fb5-ba2c-3b7928211cc9"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "U6") (unit 1)))))
+	(wire (pts (xy 91.44 162.56) (xy 93.98 162.56)) (stroke (width 0) (type default)) (uuid "c7b0fd2f-87a1-42e6-97d9-40fbf2cfb40d"))
+	(global_label "PACK_5V_AUX" (shape bidirectional) (at 93.98 162.56 0) (effects (font (size 1 1)) (justify left)) (uuid "24cd6f85-5ea7-4f82-a558-d80694d0b7fd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 162.56 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 83.82 170.18) (xy 83.82 172.72)) (stroke (width 0) (type default)) (uuid "3eff78b7-5c5a-4e86-8ccd-f4fd7720730d"))
+	(symbol (lib_id "power:GND") (at 83.82 172.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "1a7867db-ad89-4602-b6f0-8dadf2cdc940") (property "Reference" "#PWR148" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 83.82 176.52 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "cc5a6bef-092a-4457-833f-5b26ee8e53ce")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "#PWR148") (unit 1)))))
+	(wire (pts (xy 76.2 162.56) (xy 73.66 162.56)) (stroke (width 0) (type default)) (uuid "d98325a8-3c44-4d04-a796-663eebe0a5c7"))
+	(global_label "MOT_12V" (shape bidirectional) (at 73.66 162.56 180) (effects (font (size 1 1)) (justify right)) (uuid "c759d451-c57e-451a-b2db-be9e139ced36") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 73.66 162.56 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(symbol (lib_id "Device:C") (at 48.26 165.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "06d01818-f8d4-407e-b62a-438bd5b776cb") (property "Reference" "C46" (at 50.86 163.9 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1u / 50V X7R" (at 50.86 166.3 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 48.26 165.1 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 48.26 165.1 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 48.26 165.1 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "CL21B105KBFNNNE" (at 48.26 165.1 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C28323" (at 48.26 165.1 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "c49f77cd-927c-45f8-89e1-2c3b8e2d603d")) (pin "2" (uuid "5b1ca48f-2b53-4e18-bb8a-a476b0e55c9a"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "C46") (unit 1)))))
+	(wire (pts (xy 48.26 161.29) (xy 48.26 158.75)) (stroke (width 0) (type default)) (uuid "975610bf-8302-4eec-aaeb-b8d68098b92b"))
+	(global_label "MOT_12V" (shape bidirectional) (at 48.26 158.75 90) (effects (font (size 1 1)) (justify left)) (uuid "12da3372-9c7c-4bb9-a2a2-7fe430a7f91e") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 48.26 158.75 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 48.26 168.91) (xy 48.26 171.45)) (stroke (width 0) (type default)) (uuid "6e97b687-1e24-4cbb-9dad-311494960af5"))
+	(symbol (lib_id "power:GND") (at 48.26 171.45 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "c67f7c65-b3ad-4e74-bdfe-0f80b6fafba4") (property "Reference" "#PWR149" (at 48.26 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 48.26 175.25 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 48.26 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 48.26 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 48.26 171.45 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "2c570e7c-9cb1-4dbc-8b37-bde313326aff")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "#PWR149") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 119.38 165.1 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "4e466838-314c-4240-9539-d845d66c7689") (property "Reference" "C47" (at 121.98 163.9 0) (effects (font (size 1 1)) (justify left)))(property "Value" "1u / 50V X7R" (at 121.98 166.3 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 119.38 165.1 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 119.38 165.1 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 119.38 165.1 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "CL21B105KBFNNNE" (at 119.38 165.1 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C28323" (at 119.38 165.1 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "6b8c3911-e83b-4b1a-925f-24518066090b")) (pin "2" (uuid "bf2da450-3f32-4681-9e1d-af6a7b7e1b27"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "C47") (unit 1)))))
+	(wire (pts (xy 119.38 161.29) (xy 119.38 158.75)) (stroke (width 0) (type default)) (uuid "c86e0e2d-4dae-4f3d-95a3-1f42775c51ca"))
+	(global_label "PACK_5V_AUX" (shape bidirectional) (at 119.38 158.75 90) (effects (font (size 1 1)) (justify left)) (uuid "73d342c2-6e17-4efc-935f-92148bec6783") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 119.38 158.75 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 119.38 168.91) (xy 119.38 171.45)) (stroke (width 0) (type default)) (uuid "37840dc5-ff77-42d2-87cb-9aa9b60e308e"))
+	(symbol (lib_id "power:GND") (at 119.38 171.45 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "3d35cf36-f96b-4585-9535-475f9c176d49") (property "Reference" "#PWR150" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 119.38 175.25 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "775c33f5-0cca-4bac-869e-92b2c7ac4823")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "#PWR150") (unit 1)))))
 	(sheet_instances
 		(path "/"
 			(page "1"))))

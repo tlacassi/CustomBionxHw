@@ -20,4 +20,9 @@
 	(fp_line (start -0.5 -2.15) (end 0.5 -2.15) (stroke (width 0.15) (type solid)) (layer "F.SilkS") (uuid "1b0c3e4a-5d6f-4a1b-9c2d-3e4f5a6b7c27"))
 	(fp_rect (start -4.0 -2.25) (end 4.0 2.25) (stroke (width 0.05) (type solid)) (fill no) (layer "F.CrtYd") (uuid "1b0c3e4a-5d6f-4a1b-9c2d-3e4f5a6b7c31"))
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/3d/R2512_RLP25FEGR001_C459678.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )

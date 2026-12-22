@@ -20,7 +20,7 @@ Objectif : passer de deux schémas brouillon et deux PCB vides à un dossier de 
 - [ ] **B1 [M]** Relever la plaque du moteur. Mesurer, hors tension, la terminaison CAN (≈60 Ω si deux 120 Ω) et la tension de la ligne WAKE sur le faisceau d'origine. *Fin : valeurs consignées dans HARDWARE.md.*
 - [ ] **B2 [M]** Capacité d'entrée du contrôleur moteur : charger via une résistance connue (ex. 100 Ω) depuis une alim à limite de courant et relever τ = R·C à l'oscilloscope. *Fin : C mesurée. À défaut, hypothèse 0,5–2 mF.*
 - [ ] **B3 [M]** Rejouer les captures de démarrage : lister les messages BionX indispensables, la séquence réveil / init / maintien / arrêt, les registres batterie lus par le moteur, et si une **émulation minimale du nœud batterie** (ID 0x10 et réponses sur 0x08) est nécessaire. Fixer les limites charge/décharge du nouveau pack **à partir de la fiche EVE, sans copier les anciennes valeurs** : charge ≈ 9,3 A max (1C), décharge à déraler par rapport aux 30 A du pack. *Fin : tableau des messages et limites validé au banc.*
-- [ ] **B4 [M]** Test du réveil CAN : ESP32-S3 devkit + TCAN3413 + bus à 125 kbit/s. Critère : 20 réveils sur 20, sur un bus avec le moteur non alimenté branché. **Si échec : le pin de wake devient obligatoire dans le connecteur.**
+- [ ] **B4 [M]** (choix confirmé par Théo le 2026-12-22 : réveil par CAN depuis l'écran ; le moteur se réveille seul, pas de fil de réveil vers lui) Test du réveil CAN : ESP32-S3 devkit + TCAN3413 + bus à 125 kbit/s. Critère : 20 réveils sur 20, sur un bus avec le moteur non alimenté branché. **Si échec : le pin de wake devient obligatoire dans le connecteur.**
 - [ ] **B5 [M]** DALY : lire tension, courant signé, SOC, cellules, état des MOSFET. Vérifier le **niveau logique du port UART**, la **masse de référence (B− ou P−)** et le courant de repos réel du BMS. *Fin : décision isolation / pas d'isolation, schéma d'interface UART.*
 - [ ] **B6 [M]** Gâchette : type (Hall ratiométrique 5 V ?), plage de tension, compatibilité 3,3 V. Frein : confirmer le contact NC/NO.
 - [ ] **B7 [M]** Régénération vs coupure de charge du BMS : mesurer la montée de la tension du bus quand le DALY coupe la charge pendant une régénération (roue levée, puissance limitée). *Fin : dimensionnement de la TVS / de l'écrêtage.*
@@ -54,7 +54,7 @@ Objectif : passer de deux schémas brouillon et deux PCB vides à un dossier de 
 
 ## Phase 4 — Layout Power Control (pas de contrainte de taille)
 
-- [x] P4.1 (112 × 82 mm, 4 couches ; épaisseur de cuivre à décider en phase 6) Contour, trous de fixation, boîtier ; **empilement 4 couches** à décider ; cuivre épais pour le chemin 30 A.
+- [x] P4.1 (100 × 88,5 mm depuis le lot 15, 4 couches ; épaisseur de cuivre à décider en phase 6) Contour, trous de fixation, boîtier ; **empilement 4 couches** à décider ; cuivre épais pour le chemin 30 A.
 - [x] P4.2 (voir `PCB_POWER_CONTROL.md`) Chemin de puissance : largeur de piste ou polygone pour 30 A, via thermiques, dissipation de Q1/Q2 (≈4,3 W à 30 A d'après ta doc), distances d'isolement pour 42 V.
 - [x] P4.3 (DRC à 0 ; relecture manuelle recommandée, voir `PCB_POWER_CONTROL.md`) **Routage Kelvin du shunt**, zone sans cuivre sous l'antenne du module, paire USB 90 Ω, paire CAN, découplages au plus près.
 - [x] P4.4 (25 pastilles, table dans `PCB_POWER_CONTROL.md` ; plus sonde de température J13 et LED d'état D4) Points de test : pack, PACK_SW, 3V3, 5 V, GND, CANH/L, UART, TX/RX ESP.
@@ -75,24 +75,25 @@ Objectif : passer de deux schémas brouillon et deux PCB vides à un dossier de 
 ## Phase 7 — Réception et mise en route
 
 - [ ] P7.1 Inspection visuelle, test de continuité, aucun court-circuit pack/GND.
-- [ ] P7.2 Première mise sous tension sur alimentation à limite de courant, **sans pack ni moteur** ; vérifier 3,3 V, 5 V, CAN, UART, LED d'état, lecture de la sonde (débranchée = pleine échelle).
+- [ ] P7.1b **[M] Prise moteur** : relever au multimètre les broches de la prise HR30 et la tension de la batterie BionX d'origine avant de brancher J6. Mesurer le courant du moteur sur 12 V et l'ondulation de U5.
+- [ ] P7.2 Première mise sous tension sur alimentation à limite de courant, **sans pack ni moteur** ; vérifier 3,3 V, 12 V, 5 V, CAN, UART, LED d'état, lecture de la sonde (débranchée = pleine échelle).
 - [ ] P7.3 Mesurer la veille réelle au pack, avec et sans DALY.
 - [ ] P7.4 Test précharge et commutation sur charge résistive, puis avec le moteur roue levée, puissance limitée, arrêt physique indépendant.
 - [ ] P7.5 Valider frein, gâchette, perte de CAN et timeouts avant tout essai roulant.
 
 ## Points restants de la revue Power Control (2026-11-17)
 
-- [ ] **R1 [D] Polarité inverse à l'entrée pack.** Défaut : rien à ajouter, car le XT60 est détrompé.
+- [x] **R1 Polarité inverse à l'entrée pack.** D9 (SS110) ajoutée le 2026-12-22 (lot 18) devant U3 et U5. U1, U2 et les feux restent exposés ; le détrompage du XT60 et le fusible de 30 A restent nécessaires. Analyse d'origine :
   - [C] Q1/Q2 sont montés dos à dos (sources communes) : la sortie moteur est protégée.
   - [H] Tout ce qui est sur `PACK_RAW` voit l'inversion :
     - D2 conduit en direct et sert de court-circuit, si bien que le fusible 30 A du pack fond ;
     - les LMR36510 (U3, U5) supportent au plus −0,3 V à l'entrée et risquent d'être détruits ;
     - les feux sont aussi exposés.
   - Pour une vraie protection, il faudrait un MOSFET P ou un contrôleur de diode idéale sur l'alimentation des convertisseurs (quelques dizaines de mA) : à décider.
-- [ ] **R2 [M] Le courant de régénération n'est mesuré que par le DALY.** IMON (TPS48111) ne voit que la décharge.
+- [x] **R2 Courant de régénération.** Mesuré sur la carte par U2 (INA237, ±41 A) depuis le 2026-12-22 (lot 18). Zéro et gain à étalonner au banc. Notes d'origine :
   - B5 doit valider la cadence et la résolution du courant signé du DALY.
   - Le firmware doit prévoir un repli si l'UART du DALY se tait : limite de régénération à zéro ou faible.
-- [ ] **R3 [D] Pas de mesure de `PACK_RAW` à l'ADC.** Avant la fermeture des MOSFET, la tension pack ne vient que du DALY. Défaut : pas d'ajout. Si besoin, ajouter un diviseur 150 kΩ / 10 kΩ sur GPIO3, l'ADC1 restant libre (0 µA perdu si ramené derrière un MOSFET, sinon ≈ 0,26 mA en permanence).
+- [x] **R3 Mesure de `PACK_RAW` à l'ADC.** Ajoutée le 2026-12-22 (lot 17) : R63 1 MΩ, R64 47 kΩ, C42 100 nF, GPIO3. À étalonner en firmware au multimètre.
 - [x] **R4 [C] Rappels au reset.** Vérifié dans la netlist le 2026-11-17 : toutes les sorties de puissance sont tirées à l'état bas pendant le démarrage de l'ESP32.
   - R15, R16 et R17 (100 kΩ) sur EN, INP_G et INP du TPS48111 ;
   - R19 et R20 (1 MΩ) sur les grilles de Q1/Q2 et de Q3 ;

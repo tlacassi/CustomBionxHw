@@ -1,5 +1,7 @@
 # Prompt à donner à Claude Fable
 
+> **Périmé** : prompt de novembre 2026, avant le routage. Utiliser [PROMPT_PROJET_CLAUDE.md](PROMPT_PROJET_CLAUDE.md).
+
 Copie tout ce qui suit dans une nouvelle session ouverte dans le dossier `BionxHw/bionxHW`. Les serveurs MCP utiles : Konnect (KiCad) et le web.
 
 ---

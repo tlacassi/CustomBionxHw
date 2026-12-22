@@ -1,5 +1,7 @@
 # BionXHW — besoins et TODO matériel
 
+> **Document historique** (3 novembre 2026). Feux et buzzer sont maintenant câblés sur Power Control. Pour l'état actuel, lire [HANDOFF.md](HANDOFF.md).
+
 Ce fichier regroupe les fonctions souhaitées et les décisions matérielles restant à prendre. Une fonction notée « à définir » n'est pas encore câblée ni validée.
 
 ## Fonctions demandées

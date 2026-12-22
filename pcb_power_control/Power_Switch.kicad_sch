@@ -10,6 +10,194 @@
 		(rev "0.2")
 	)
 	(lib_symbols
+		(symbol "Device:D"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "D"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=K 2=A"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_0_1"
+				(polyline
+					(pts
+						(xy -1.27 1.27) (xy -1.27 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Transistor_BJT:Q_NPN_BEC"
 			(pin_names
 				(offset 0)
@@ -2857,7 +3045,7 @@
 		)
 		(uuid "39d4bb62-f0c6-444d-83a8-85a1cf78ea2a")
 	)
-	(text "IOC ≈ 39,7 A : RIWRN = 11,9 x 100 / (0,001 x IOC) -> 30 k. ISC ≈ 58,7 A : RISCP = ISC x RSNS / 15,6 µA - 464 -> 3,3 k."
+	(text "IOC ≈ 33 A (XT60PW : 35 A max) : RIWRN = 11,9 x 100 / (0,001 x IOC) -> 36 k. ISC ≈ 58,7 A : RISCP = ISC x RSNS / 15,6 µA - 464 -> 3,3 k."
 		(exclude_from_sim no)
 		(at 25.4 256.54 0)
 		(effects
@@ -2879,7 +3067,7 @@
 		)
 		(uuid "7e2160f3-a06f-4032-b8cd-2dfe94067952")
 	)
-	(text "Précharge : 2 x 220 Ω en parallèle = 110 Ω ; 42 V -> 0,38 A, 16 W crête ; E = ½·C·V² (≈1,76 J à 2 mF). Durée et nombre d'essais bornés en firmware."
+	(text "Précharge : 2 x 220 Ω en parallèle = 110 Ω ; 42 V -> 0,38 A, 16 W crête ; E = ½·C·V² (≈1,76 J à 2 mF). Durée bornée par C41/R62, nombre d'essais par le firmware."
 		(exclude_from_sim no)
 		(at 25.4 276.86 0)
 		(effects
@@ -2963,16 +3151,6 @@
 			(type default)
 		)
 		(uuid "0e44cf69-dde3-4229-ba45-2eca2df4990d")
-	)
-	(wire
-		(pts
-			(xy 114.3 139.7) (xy 184.15 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "13a20e93-ea8b-4aa7-87b7-2423979f5d5a")
 	)
 	(wire
 		(pts
@@ -4700,7 +4878,7 @@
 				)
 			)
 		)
-		(property "Value" "30k / 1%"
+		(property "Value" "36k / 1%"
 			(at 162.56 213.36 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4741,7 +4919,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF3002T5E"
+		(property "MPN" "0603WAF3602T5E"
 			(at 160.02 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -4752,7 +4930,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22984"
+		(property "LCSC" "C23147"
 			(at 160.02 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -4811,7 +4989,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "4.7k"
 			(at 110.49 130.7 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4852,7 +5030,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0603WAF4701T5E"
 			(at 110.49 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4863,7 +5041,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C23162"
 			(at 110.49 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4903,7 +5081,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 44.45 64.77 0)
+		(at 44.45 67.31 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4932,7 +5111,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "BionX:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal_D2.9"
 			(at 44.45 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6340,7 +6519,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B104KCC5PNC"
+		(property "MPN" "CL21B104KCFNNNE"
 			(at 345.44 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6351,7 +6530,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C472809"
+		(property "LCSC" "C28233"
 			(at 345.44 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -6856,7 +7035,8 @@
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x02")
-		(at 364.49 64.77 0)
+		(at 364.49 67.31 0)
+		(mirror x)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6885,7 +7065,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal"
+		(property "Footprint" "BionX:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal_D2.9"
 			(at 364.49 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -12104,6 +12284,620 @@
 		)
 		(uuid "d7deb20f-9d37-4328-b30c-1f55bcf6169a")
 	)
+	(global_label "PACK_RAW"
+		(shape bidirectional)
+		(at 259.08 241.3 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d6843062-a4d3-430e-9264-a04e9df52881")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 259.08 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 259.08 241.3) (xy 262.89 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0616ab5a-652d-4cb4-bfa5-76b24cb6c48c")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 266.7 241.3 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a124a61a-c7b9-4de9-aa9f-d78a53b10e21")
+		(property "Reference" "R63"
+			(at 266.7 237.49 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 266.7 238.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 266.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 266.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 266.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1004T5E"
+			(at 266.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22935"
+			(at 266.7 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43fcafb3-834f-437a-9a04-1f696ab7d88c")
+		)
+		(pin "2"
+			(uuid "78c0d817-16d9-4bb5-ad7c-1c61d2895811")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "R63")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 270.51 241.3) (xy 297.18 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f427dea-fbfd-4a6c-ab96-c2beca04f858")
+	)
+	(global_label "PACK_ADC"
+		(shape bidirectional)
+		(at 297.18 241.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "dcc24930-e881-4a33-ba32-83b651e845b0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 297.18 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 278.13 247.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e659a7c9-13b7-446e-afc6-11c334f0eaa9")
+		(property "Reference" "R64"
+			(at 280.67 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "47k / 1%"
+			(at 280.67 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 278.13 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.13 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF4702T5E"
+			(at 278.13 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25819"
+			(at 278.13 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "694228b8-0c46-4315-9635-5628f8ede9a9")
+		)
+		(pin "2"
+			(uuid "cbb239fa-43e6-468b-a2d5-90fe0bce0f22")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "R64")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 278.13 241.3) (xy 278.13 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63c556fb-d800-49d0-8772-34e65c2c69aa")
+	)
+	(junction
+		(at 278.13 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b53ce3bd-0c5c-435c-bb04-bcac28f97b25")
+	)
+	(wire
+		(pts
+			(xy 278.13 251.46) (xy 278.13 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ab38c66-6a41-42d5-a607-db4c59b4f2e1")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 278.13 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "9adfeb4f-64eb-4a52-9854-74c40f04e0ed")
+		(property "Reference" "#PWR144"
+			(at 280.67 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 278.13 257.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 278.13 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 278.13 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 278.13 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "442273b3-8ed4-4907-a714-fb80664bea52")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "#PWR144")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "#PWR144")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 289.56 247.65 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7876335a-6e90-4a6f-8b10-3e06763b80e8")
+		(property "Reference" "C42"
+			(at 292.1 246.38 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "100n / 50V X7R"
+			(at 292.1 248.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 289.56 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 289.56 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 289.56 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 289.56 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35adea73-e3c9-4ac5-8eca-6b723f6ffa22")
+		)
+		(pin "2"
+			(uuid "5739314b-eaa7-4b3a-ae16-b1246e745703")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "C42")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 289.56 241.3) (xy 289.56 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cf7db4b-996c-4a2e-a149-d9a1c803bed2")
+	)
+	(junction
+		(at 289.56 241.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "21498537-e8ed-4d23-a9c8-b17721aac64e")
+	)
+	(wire
+		(pts
+			(xy 289.56 251.46) (xy 289.56 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71bf9fe8-3f2d-41cd-846d-17a87df43ea4")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 289.56 254 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "629d1267-bf14-4f13-917d-1314bda6ed08")
+		(property "Reference" "#PWR145"
+			(at 292.1 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 289.56 257.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 289.56 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 289.56 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bdeffe2b-925b-4a00-8f44-15a68443e655")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "#PWR145")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "#PWR145")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Tension du pack : 42 V x 47k/1,047M = 1,89 V (58 V = 2,6 V). GPIO3 / ADC1_CH2. Fuite permanente : environ 40 µA."
+		(exclude_from_sim no)
+		(at 256.54 236.22 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left bottom)
+		)
+		(uuid "3e3f270a-4b43-4d3e-a405-cb4190bee28e")
+	)
 	(label "TMR"
 		(at 134.62 210.82 90)
 		(effects
@@ -13417,6 +14211,602 @@
 			(type default)
 		)
 		(uuid "0444e2d6-c5ef-41d5-a089-afe0f4d4c211")
+	)
+	(wire
+		(pts
+			(xy 114.3 139.7) (xy 127 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab0afc0e-63a9-435c-a037-66f0940d91f1")
+	)
+	(wire
+		(pts
+			(xy 134.62 139.7) (xy 184.15 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff7ceee1-24ac-4a07-9175-6af919b9cb66")
+	)
+	(label "INP_G"
+		(at 142.24 139.7 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "e4e8cee5-f3a7-4aa2-990c-c711c13954ff")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 130.81 139.7 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a32abf4-f23c-42d6-9b94-cfadc35655dc")
+		(property "Reference" "C41"
+			(at 134.62 137.16 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "22u / 25V X5R"
+			(at 134.62 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+			(at 130.81 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 130.81 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 130.81 139.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "CL31A226KAHNNNE"
+			(at 130.81 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C12891"
+			(at 130.81 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9b329d0e-bb0e-498d-a5b6-3910fc772a1b")
+		)
+		(pin "2"
+			(uuid "9cc3966c-7035-4189-8d9b-f7d30b1e15fb")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/e3518469-2023-4ad5-b1bd-81745f6fca11/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "C41")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 20.32 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "192bceef-94cb-41e6-ae50-8b87e1f0a637")
+		(property "Reference" "R62"
+			(at 22.86 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 22.86 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 20.32 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 20.32 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "0603WAF1003T5E"
+			(at 20.32 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25803"
+			(at 20.32 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e36bf233-3382-415d-8f9d-9051d51d98e6")
+		)
+		(pin "2"
+			(uuid "d6e4fc33-55c7-483d-8a1a-90904d255c90")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/e3518469-2023-4ad5-b1bd-81745f6fca11/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "R62")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:D")
+		(at 33.02 185.42 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "747447a2-1884-480d-854f-b436bbfa67b0")
+		(property "Reference" "D6"
+			(at 35.56 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "1N4148W"
+			(at 35.56 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" "Diode_SMD:D_SOD-123"
+			(at 33.02 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 185.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "1N4148W"
+			(at 33.02 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C81598"
+			(at 33.02 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "378434cb-d8c1-454d-828b-12a84a561d78")
+		)
+		(pin "2"
+			(uuid "811d9b51-c8bd-42d9-a5c5-60b4bc06f301")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/e3518469-2023-4ad5-b1bd-81745f6fca11/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 20.32 181.61) (xy 20.32 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aba2d439-8a90-43a8-b6a0-2aa2c5233e07")
+	)
+	(label "INP_G"
+		(at 20.32 177.8 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "6c2e9412-1ce8-499e-9998-53a109a1dc5d")
+	)
+	(wire
+		(pts
+			(xy 20.32 189.23) (xy 20.32 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dcffce3-8b73-48ec-a543-fcc1a3044fa7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 20.32 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f641626b-a8f7-484a-a35b-3dd25a186351")
+		(property "Reference" "#PWR140"
+			(at 24.13 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 20.32 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 20.32 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 20.32 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 20.32 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c0e046e-854f-46e5-beb8-5ff4bc3ee76d")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "#PWR140")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "#PWR140")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 33.02 181.61) (xy 33.02 177.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86930976-ecd9-4677-8592-ea8fd5b48827")
+	)
+	(label "INP_G"
+		(at 33.02 177.8 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "de900cd5-e524-4a62-a75d-898b9b837873")
+	)
+	(wire
+		(pts
+			(xy 33.02 189.23) (xy 33.02 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "429f54a0-7e04-4a11-b2b8-40995a3acedf")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 33.02 194.31 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4a29295c-4519-4ac9-b2a1-255f0f4c2c03")
+		(property "Reference" "#PWR141"
+			(at 36.83 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 33.02 190.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 33.02 194.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 33.02 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 33.02 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d97b2841-33e8-4dd4-afff-3e47991af438")
+		)
+		(instances
+			(project "bionxHW"
+				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/ed88a01a-3685-43c8-bd54-a1199b5bf152"
+					(reference "#PWR141")
+					(unit 1)
+				)
+			)
+			(project "BionX_Power_Control"
+				(path "/92d6b5ac-b145-4765-bbcf-30eb42178785"
+					(reference "#PWR141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "C41 + R62 : précharge limitée en matériel (audit passe 2). INP_G retombe seul après environ 1,5 à 3 s, même si PRECHARGE_ON reste à 1. D6 écrête l'impulsion négative. Attendre 0,5 s entre deux essais."
+		(exclude_from_sim no)
+		(at 25.4 172.72 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d24ed048-de58-4223-957e-df9be27ca6b0")
 	)
 	(sheet_instances
 		(path "/"

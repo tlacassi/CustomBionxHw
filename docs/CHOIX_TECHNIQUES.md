@@ -1,5 +1,7 @@
 # Dossier de justification des choix techniques — BionXHW
 
+> **Document historique.** Plusieurs choix ont changé depuis (INA228 → INA237, CSD19536KTT → HYG017N10NS1TA, SN65HVD230 → TCAN3413, valeurs de résistances). Pour l'état actuel, lire [HANDOFF.md](../HANDOFF.md).
+
 **État :** dossier de conception préliminaire, synchronisé avec les schémas consultés le 3 novembre 2026. Les pièces placées sont des choix de départ; aucune carte n'est encore validée pour fabrication ou raccordement au pack.
 
 ## Architecture et règles de décision
@@ -134,17 +136,17 @@ La carte puissance et la carte écran ont chacune leur microcontrôleur. U4 est 
 | TPS48111 FLT_I / FLT_T | 17 / 18 |
 | UART0 TX / RX | 43 / 44 |
 
-U7 TCAN3413DR reçoit 3,3 V sur VCC et VIO. STB haut au reset sélectionne la veille. Le signal RXD arrive sur GPIO5, compatible avec la logique RTC pour le réveil par motif CAN, à implémenter et vérifier sur le bus BionX. J6 porte CANH, CANL et GND. Installer le cavalier J7 seulement si la carte est en bout de bus. D1 PESD2CANFD24V-T protège les deux lignes contre les décharges. Le débit et la terminaison finale dépendent du faisceau réel.
+U7 TCAN3413DR reçoit 3,3 V sur VCC et VIO. STB haut au reset sélectionne la veille. Le signal RXD arrive sur GPIO5, compatible avec la logique RTC pour le réveil par motif CAN, à implémenter et vérifier sur le bus BionX. J6 porte CANH, CANL, GND et le +12 V du moteur. Installer le cavalier J7 seulement si la carte est en bout de bus. D1 PESD2CANFD24V-T protège les deux lignes contre les décharges. Le débit et la terminaison finale dépendent du faisceau réel.
 
 | Bloc | Alimentation | Dimensionnement |
 |---|---|---|
 | U3, 3,3 V permanent | Pack brut | Alimente U4, U7 et INA228. Budget de courant de pointe du module à vérifier avec les appels radio éventuels. |
-| U5, 12 V accessoires | Pack brut | LMR36510ADDAR, 47 µH, 3 × 22 µF, diviseur 100 kΩ / 9,09 kΩ selon TI. GPIO13 avec rappel bas commande EN. |
-| U6, source 5 V côté pack | 12 V commuté | L78M05ABDT-TR. À 30 mA, environ 0,21 W de dissipation de charge, plus la consommation propre du régulateur. |
+| U5, 12 V moteur | Pack brut via D9 | LMR36510ADDAR, 47 µH, 3 × 22 µF, diviseur 100 kΩ / 9,1 kΩ. GPIO13 avec rappel bas commande EN. État du lot 19 (2026-12-22). |
+| U6, source 5 V | 12 V commuté | 78L05G-AB3-R (SOT-89) depuis le lot 18. À 40 mA, environ 0,28 W. |
 | Q4, feu arrière | 12 V commuté | AO3400A en commutation côté masse. J8 pin 1 = 12 V, pin 2 = retour commuté. Charge supposée être un feu 12 V à courant régulé de 200 mA, soit 2,4 W. À 48 mΩ, perte MOSFET d'environ 1,9 mW hors commutation. Vérifier les pointes au branchement et la tension au drain avec le faisceau réel. |
 | Q5, buzzer | 5 V sélectionné entre USB et pack | AO3400A pour buzzer actif piézo 5 V, consommation de conception ≤30 mA. Référence et empreinte du buzzer à sélectionner selon la pression sonore et l'encombrement. |
 
-U4 et U7 sont listés LCSC C2913198 et C22433320. U6 est listé C58069 et l'AO3400A C20917. Les références des inductances, du buzzer et des connecteurs restent à sélectionner. Les réglages d'assemblage JLC sont à vérifier sur la BOM finale.
+U4 et U7 sont listés LCSC C2913198 et C22433320. U6 est listé C71136 et l'AO3400A C20917. Les références des inductances, du buzzer et des connecteurs restent à sélectionner. Les réglages d'assemblage JLC sont à vérifier sur la BOM finale.
 
 Sources : [Espressif ESP32-S3-WROOM](https://documentation.espressif.com/esp32-s3-wroom-1_wroom-1u_datasheet_en.pdf), [TI TCAN3413](https://www.ti.com/lit/ds/symlink/tcan3413.pdf), [TI LMR36510](https://www.ti.com/lit/ds/symlink/lmr36510.pdf), [ST L78M](https://www.st.com/en/power-management/l78m.html), [Nexperia PESD2CANFD24V-T](https://assets.nexperia.com/documents/data-sheet/PESD2CANFD24V-T.pdf), [AOS AO3400A](https://www.aosmd.com/products/mosfets/low-voltage-mosfets-12v-30v/ao3400a).
 

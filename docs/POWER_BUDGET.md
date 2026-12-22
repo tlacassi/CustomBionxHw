@@ -1,5 +1,7 @@
 # Budget de veille — BionXHW
 
+> **En partie périmé** : les lignes INA228 et SN65HVD230 décrivent d'anciens composants (aujourd'hui INA237 et TCAN3413). Pour l'état actuel, lire [HANDOFF.md](../HANDOFF.md).
+
 Objectif provisoire : ≤100 µA **mesurés au pack** en veille système. Courants ci-dessous issus des fiches techniques ou de calculs, sans mesure matérielle. Le BMS DALY, ses communications, l'écran, les fuites et les périphériques restent à comptabiliser.
 
 | Bloc | Rail | Mode veille | Courant propre |
@@ -49,8 +51,11 @@ Le calcul précédent décrivait l'ancienne architecture. Le 3,3 V de Power Cont
 |---|---|
 | U4 ESP32-S3-WROOM-1-N8 | 7–8 µA typiques sur 3,3 V en deep sleep avec fonctions RTC appropriées. |
 | U7 TCAN3413DR | 10 µA typiques, 15 µA max jusqu'à 85 °C en additionnant VCC et VIO, avec STB et TXD hauts aux conditions TI. |
+| R63 / R64 (mesure du pack, lot 17) | **≈ 40 µA à 42 V, directement sur le pack** (42 V / 1,047 MΩ), soit ≈ 0,35 Ah par an. À ajouter aux totaux ci-dessous. |
 | U5 LMR36510 12 V | EN bas. Ajouter le courant d'arrêt côté pack et les fuites des condensateurs. |
-| U6, Q4/Q5 et charges | Sur pack seul, le 12 V coupé retire l’alimentation des accessoires après décharge. Lorsque l’USB est branché, le 5 V du buzzer reste disponible. |
+| U14 SY6280AAC (lot 18) | ≈ 25 µA typiques sur 3,3 V, en permanence : le Display doit rester alimenté en veille. Soit ≈ 3 µA ramenés au pack à 36 V et 80 % de rendement. |
+| U2 INA237 (lot 18) | 5 µA max sur 3,3 V, à condition que le firmware le passe en mode SHUTDOWN avant la veille. |
+| U6 et charges (lot 18) | `ACCESSORY_EN` bas coupe le 12 V, donc le moteur, U6, le buzzer et la gâchette. En marche, l'électronique du moteur prend 200 à 250 mA sur 12 V (source : bionxdrive), soit 2,4 à 3 W, environ 0,1 A sur le pack. |
 
 Exemple pour Power Control seul à 36 V et rendement hypothétique de 80 % : 8 + 10 + 5 + 50 = 73 µA sur le 3,3 V. L'équivalent pack vaut environ 8,4 µA, soit environ 36 µA avec les courants propres typiques de U1 et U3, avant le courant d'arrêt de U5, les fuites et les tolérances. Additionner séparément les courants ramenés au pack de la carte écran et du BMS. La cible système de 100 µA reste à mesurer.
 

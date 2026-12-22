@@ -1,5 +1,7 @@
 # BionX Hardware — KiCad starter
 
+> **Historical** (November 3, 2026): the boards have changed a lot since. See [README.md](README.md) and [HANDOFF.md](HANDOFF.md).
+
 KiCad 10 project skeleton with a system-level hierarchical schematic and two independent board projects:
 
 - `bionxHW.kicad_pro` / `bionxHW.kicad_sch`: top-level architecture, with sheets for the display and power-control boards.

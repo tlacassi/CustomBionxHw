@@ -6,7 +6,7 @@
 
 | Élément | Valeur |
 |---|---|
-| Dimensions | 112 × 82 mm, 4 trous M3 |
+| Dimensions | 100 × 88,5 mm (lot 15), 4 trous M3 et 1 trou M2,5 |
 | Couches | 4 : F.Cu (signaux + puissance), In1 (masse), In2 (alimentations + masse), B.Cu (signaux + masse) |
 | Empreintes | 117 + 4 trous de fixation |
 | Pistes | 1385 segments (1020 face avant, 365 face arrière), aucune sur les couches internes |
@@ -15,10 +15,10 @@
 
 ## Chemin 30 A
 
-- En ligne droite en haut de carte : J2 (pack) → R1 (shunt) → Q1 → Q2 → J3 (moteur), les deux broches + alignées.
+- En haut de carte : J2 (pack) → R1 (shunt) → Q1 → Q2 → J3 (moteur). Depuis le lot 15, R1 est collé à la broche + de J2, un peu plus haut que Q1.
 - Polygones pleins sur F.Cu, doublés sur In2 par des vias de couture : `PACK_RAW`, `SENSE`, `FET_SRC`, `PACK_SW`. Largeur 12 à 15 mm.
 - Retour de masse par deux plans complets (In1 et B.Cu) entre les broches − de J2 et J3.
-- [H] Avec du cuivre 35 µm dehors et 17 µm dedans, ces largeurs conviennent pour 30 A en pointe ; la marge en continu est faible. L'option cuivre 70 µm externe est à chiffrer en phase 6.
+- [H] Avec du cuivre 35 µm dehors et 17 µm dedans, ces largeurs conviennent pour 30 A en pointe ; la marge en continu est faible. Le 35 µm (1 oz) est retenu pour le coût, en supposant moins de 20 A en continu (à mesurer) ; au-delà, passer en 70 µm.
 
 ## Méthode
 
@@ -118,7 +118,7 @@ Ce sont 25 pastilles cuivre rondes de 1,5 mm (`TestPoint_Pad_D1.5mm`). Elles ne 
 | TP4 | IMON_ADC | arrière | 48,0 | 39,8 | Entrée ADC courant (GPIO2) |
 | TP3 | VSW_ADC | avant | 78,6 | 38,5 | Entrée ADC tension de sortie (GPIO7) |
 | TP1 | PWR_3V3 | arrière | 90,0 | 51,0 | Rail logique |
-| TP25 | PACK_5V_AUX | avant | 42,3 | 54,3 | Buck 5 V (faisceau, buzzer) |
+| TP25 | PACK_5V_AUX | avant | 42,3 | 54,3 | Sortie de U6, 5 V (faisceau, buzzer) |
 | TP2 | USB_VBUS | avant | 53,4 | 74,5 | Présence USB |
 | TP7 | CAN_TX | arrière | 89,4 | 33,3 | GPIO4 → TCAN3413 |
 | TP8 | CAN_RX | arrière | 90,4 | 37,7 | TCAN3413 → GPIO5 |
@@ -164,7 +164,7 @@ Ce sont 25 pastilles cuivre rondes de 1,5 mm (`TestPoint_Pad_D1.5mm`). Elles ne 
 
 ### Affectation des GPIO libres
 
-Les GPIO 8, 9 et 16 sont maintenant utilisés. Il reste **GPIO3** (ADC1, broche de configuration JTAG, utilisable en entrée), GPIO21, GPIO35 à 37, GPIO39 à 42 et GPIO45/46 (configuration).
+Les GPIO 8, 9 et 16 sont maintenant utilisés. GPIO3 mesure la tension du pack depuis le lot 17. GPIO39 et 40 portent l'I²C de l'INA237 depuis le lot 18. Il reste GPIO21, GPIO35 à 37, GPIO41, 42 et GPIO45/46 (configuration).
 
 ## Plans internes et rapprochement du CAN (2026-11-18)
 
@@ -184,7 +184,7 @@ Les GPIO 8, 9 et 16 sont maintenant utilisés. Il reste **GPIO3** (ADC1, broche 
 ### J10 (faisceau Display) déplacé près du transceiver
 
 - **Avant.** J10 était en bas à gauche. La paire CAN traversait toute la carte (147 et 150 mm en face arrière) jusqu'à J6.
-- **Maintenant.** J10 est **au bord supérieur, entre les trous de fixation H4 et H1**, tourné de 180°, broche 1 (GND) à droite, à (100,5 ; 4,3) mm. C'était le seul emplacement libre pour un 6 points près de U7. Le brochage du faisceau ne change pas.
+- **Maintenant.** J10 est **près du bord supérieur, entre les trous de fixation H4 et H1**, tourné de 180°, broche 1 (GND) à droite, à (88,5 ; 10,8) mm du coin haut gauche. C'était le seul emplacement libre pour un 6 points près de U7. Le brochage du faisceau ne change pas.
 - **Paire CAN** : en face arrière, sans via, de J10 directement à J6, par la bande de masse à droite du XT60 moteur (sous son boîtier, x ≈ 108 mm). Elle a la masse comme référence sur toute sa longueur.
   - Longueur totale du réseau CAN, tronçons locaux U7/D1/R29/J7 compris : **72 mm (CANH) et 75 mm (CANL)**, contre 173 et 164 mm auparavant.
   - La paire est routée J10 → J6 → U7 : le transceiver est sur un court tronçon de dérivation, comme sur un bus.

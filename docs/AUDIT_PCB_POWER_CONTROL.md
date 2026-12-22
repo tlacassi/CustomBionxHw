@@ -13,10 +13,10 @@ Statuts : **Fait** (corrigé dans le schéma et/ou le PCB, vérifié par ERC, DR
 
 | Point | Gravité | Sujet | Statut |
 |---:|---|---|---|
-| 1 | Bloquant | Repères + / − des XT60 | Partiel : sérigraphie corrigée ; polarité moulée du XT60 à vérifier sur la pièce |
+| 1 | Bloquant | Repères + / − des XT60 | Fait (lot 11) : broches permutées, broche 1 = « − » ; dernier contrôle à faire sur une vraie pièce |
 | 2 | Bloquant | Fusibles des feux | Fait |
 | 3 | Important | Découplage ESP32, RC d'EN | Partiel : C35 et C36 ajoutés ; RC d'EN laissé en place (pas de place près de la broche 3) |
-| 4 | Important | Boucles des bucks | Partiel : bootstrap, VCC et vias thermiques faits ; C12 (entrée de U5) laissé en place |
+| 4 | Important | Boucles des bucks | Fait (lot 12) : C12, C13 et ponts de rétroaction ramenés contre U5 et U3 |
 | 5 | Important | Kelvin du shunt, C_ISCP | Fait (boucle ≈13 mm² au lieu de ≈153) |
 | 6 | Important | Rayons thermiques GND des XT60 | Fait |
 | 7 | Important | Condensateur tampon PACK_RAW | Fait (C37) ; marge des TVS à confirmer au banc |
@@ -25,28 +25,28 @@ Statuts : **Fait** (corrigé dans le schéma et/ou le PCB, vérifié par ERC, DR
 | 10 | Important | Trous de fixation, CAN sous H1 | Fait |
 | 11 | Important | Protection thermique matérielle (DIODE) | Fait |
 | 12 | Mineur | Vias « buried » | Fait |
-| 13 | Mineur | Empilement non défini | Fait (2 oz extérieur : choix au devis) |
+| 13 | Mineur | Empilement non défini | Fait : empilement JLC défini, 1 oz extérieur (lot 14, remplace le 2 oz du lot 12) |
 | 14 | Mineur | AMS1117 et céramique | Fait (C28 tantale 10 µF) |
 | 15 | Mineur | Classe de nets HV | Fait (règle à 0,3 mm, voir journal) |
-| 16 | Mineur | Bootstrap et grilles du TPS48111 | Partiel : R61 (0 Ω) sur la grille de Q1 ; C10 laissé en place (pas de place près de U1) |
-| 17 | Mineur | Sérigraphie | Partiel : textes ajoutés, traits à 0,15 mm, références déplacées ; hauteur laissée à 0,8 mm |
+| 16 | Mineur | Bootstrap et grilles du TPS48111 | Fait (lot 12) : C10, C11 et R11 à moins de 3 mm de U1 |
+| 17 | Mineur | Sérigraphie | Partiel : textes ajoutés, 12 textes parasites masqués (lot 10), traits à 0,15 mm, références déplacées ; hauteur laissée à 0,8 mm |
 | 18 | Mineur | UART DALY : vitesse, veille | Banc / Firmware |
 | 19 | Mineur | Retour du 3,3 V en USB seul | Banc |
 | 20 | Mineur | Annotation, nom de feuille | Fait |
 | 21 | Mineur | Divers (H1/J10, prix, cavalier J7) | Fait (documentation : `BOM.md`, rondelle DIN 433 en H1) |
-| 22 à 28 | Suggestion | Diode série bucks, surtension VSW, faisceau, terminaison, mécanique, thermique Q1, chien de garde | 25, 26 (trou H5 M2,5) et 27 faits ; 22, 23 et 28 écartés (voir lot 9) ; 24 en attente d'une mesure [M] |
+| 22 à 28 | Suggestion | Diode série bucks, surtension VSW, faisceau, terminaison, mécanique, thermique Q1, chien de garde | 22 et 24 faits (lot 18) ; 25, 26 (trou H5 M2,5) et 27 faits ; 23 et 28 écartés (voir lot 9) |
 | 29 | Important | Empreinte du shunt | Fait ; résistance effective à mesurer au banc |
 | 30 | Important | Pastille thermique LMR36510 | Fait |
 | 31 | Mineur | Vias dans les pastilles | Fait, sauf R46.2 (via en bord de pastille, zone saturée, via bouché) |
 | 32 | Mineur | Notes du schéma périmées | Fait (note des feux à finir avec le point 2) |
 | 33 | Mineur | BOM et placement JLC (BZ1) | Fait |
-| 34 | Mineur | Modèles 3D | À faire : téléchargement des STEP à valider |
+| 34 | Mineur | Modèles 3D | Fait (6 STEP EasyEDA dans `pcb_power_control/3d/`, 9 composants) |
 | 35 | Suggestion | Diviseur de retour du buck 3,3 V | Écarté (gain ≈ 5 µA, voir lot 9) |
 | 36 | Mineur | Impulsions des GPIO au démarrage | Fait : R58 / R59 sur FLT, filtre RC R60 / C40 sur STB (brochage du firmware inchangé) |
 | 37 | Important | Court-circuit franc en sortie | Fait (C37) ; à valider au banc avec alimentation limitée |
 | 38 | Mineur | Mesures ADC | Firmware |
 | 39 | Mineur | Job Gerber, contour | Fait |
-| 40, 41 | Suggestion | Détection de coupure, GPIO libres | 40 : couvert par VSW_ADC + C37 (firmware) ; 41 : fait (JTAG sur TP31 à TP34) |
+| 40, 41 | Suggestion | Détection de coupure, GPIO libres | 40 : couvert par VSW_ADC + C37 (firmware) ; 41 : fait (TP31 à TP34 ; GPIO39 et 40 pris par l'I²C au lot 18) |
 | 42 | Mineur | Empreinte SOP-4 des EL357N | Fait |
 | 43 | Mineur | Cuivre de l'AMS1117 | Fait |
 | 44 | Suggestion | Points de test | Fait (TP26 à TP29) |
@@ -79,7 +79,7 @@ Statuts : **Fait** (corrigé dans le schéma et/ou le PCB, vérifié par ERC, DR
 | Shunt R1 (Kelvin) | Netlist + empreinte | Polarité conforme (KP côté PACK_RAW, KN côté SENSE) ; **dimensions non conformes : voir point 29** |
 | LMR36510 (pastille thermique) | Dessin TI DDA0008B | **Non conforme : voir point 30** |
 | USB-C TYPE-C-31-M-12 | Empreinte KiCad (fiche en image) | CC1/CC2 à 5,1 kΩ, D+/D− sur les deux rangées ; non vérifié contre la fiche |
-| XT60PW-M | Empreinte KiCad de série | **Non conforme : voir point 1** |
+| XT60PW-M | Empreinte KiCad de série | **Non conforme : voir point 1** (corrigé au lot 11, polarité et perçages) |
 
 ---
 
@@ -725,9 +725,9 @@ Vérification après le lot : ERC 0, DRC 0 (règles BMS et HV comprises), 0 él�
   - C10 reste en place (voir lot 7).
 - **Suggestion 26** : trou de fixation **H5, M2,5** (perçage 2,7 mm), en (145,25 ; 94,5), entre U7 et J4, avec des zones `FIXATION_H5` sans cuivre (rayon 2,8 mm, F.Cu et B.Cu). C'est le seul disque libre de la moitié droite. Il ne passe pas en M3 : la tête de vis fait 5,5 mm, et il ne resterait que 0,05 mm de marge. Le boîtier doit prévoir un plot M2,5.
   - Restent hors carte : serre-câbles des XT60, guide de lumière de D4, accès à SW1, SW2 et l'USB.
-- **Suggestion 22, écartée** : D2 (SMCJ48A, unidirectionnelle) est directement en travers du pack. Si le pack était branché à l'envers, elle conduirait en direct et le court-circuiterait avant toute autre chose. Une diode série sur les bucks ne protège donc de rien tant que D2 est là. C'est le détrompage du XT60 qui protège contre l'inversion. Quant aux transitoires, D2 et D3 les écrêtent déjà.
+- **Suggestion 22, écartée** (décision annulée au lot 18 : D2 limite l'inversion à environ −1 V, ce qui dépasse déjà les −0,3 V admis par les LMR36510) : D2 (SMCJ48A, unidirectionnelle) est directement en travers du pack. Si le pack était branché à l'envers, elle conduirait en direct et le court-circuiterait avant toute autre chose. Une diode série sur les bucks ne protège donc de rien tant que D2 est là. C'est le détrompage du XT60 qui protège contre l'inversion. Quant aux transitoires, D2 et D3 les écrêtent déjà.
 - **Suggestion 23, écartée** : le TPS48111 n'a pas d'entrée de surtension. Surtout, ouvrir Q1 / Q2 sur une surtension de VSW déconnecterait le pack, c'est-à-dire la seule charge capable d'absorber l'énergie, en pleine régénération du moteur. La tension côté moteur monterait encore plus vite, et D3 devrait tout absorber seule. La limite de régénération relève du contrôleur moteur et du firmware (lecture de VSW_ADC).
-- **Suggestion 24, en attente** : il faut le courant actif de la carte Display sur J10.2 (3,3 V) et J10.3 (5 V) [M], absent de `POWER_BUDGET.md`. Une PTC ne protège pas : elle déclenche en secondes, alors que l'ESP32 maître décroche en millisecondes quand U3 entre en limitation. La bonne correction est un interrupteur à limitation de courant (famille TPS2553 / TPS25200), réglé d'après cette mesure. Le 5 V est déjà protégé par la limitation de courant de U5.
+- **Suggestion 24, en attente** (faite au lot 18) : il faut le courant actif de la carte Display sur J10.2 (3,3 V) et J10.3 (5 V) [M], absent de `POWER_BUDGET.md`. Une PTC ne protège pas : elle déclenche en secondes, alors que l'ESP32 maître décroche en millisecondes quand U3 entre en limitation. La bonne correction est un interrupteur à limitation de courant (famille TPS2553 / TPS25200), réglé d'après cette mesure. Le 5 V est déjà protégé par la limitation de courant de U5.
 - **Suggestion 28, écartée** : quand l'ESP32 redémarre (chien de garde interne ou brown-out), ses broches passent en haute impédance, et R15 à R17 ramènent POWER_ENABLE, PRECHARGE_ON et MAIN_ON à l'état bas : Q1 et Q2 s'ouvrent. Un chien de garde externe n'ajouterait que le cas d'un ESP32 bloqué sans redémarrage, déjà couvert par le chien de garde interne.
 - **Suggestion 35, écartée** : environ 5 µA de gain côté pack. Avec un diviseur de 1 MΩ, le nœud FB devient sensible au bruit, et TI recommande alors un condensateur d'avance de phase à dimensionner. Pas rentable.
 - `BOM_BionX_Power_Control.csv` réexporté (R60, R61, C40) et `BOM.md` mis à jour.
@@ -738,3 +738,231 @@ Vérification après le lot : ERC 0, DRC 0 (règles BMS et HV comprises), 0 él�
 - points 3 et 4 (RC d'EN, C12) et C10 (point 16) : faute de place ;
 - point 31 : exception de R46.2 (via en bord de pastille).
 
+### 2026-12-21 — lot 10 (point 34, complément au point 17)
+
+Vérification après le lot : ERC 0, DRC 0 (règles BMS et HV comprises), 0 élément non connecté, 0 écart de parité.
+
+- **Point 34** : six fichiers STEP téléchargés chez EasyEDA (environ 10 Mo) dans `pcb_power_control/3d/`, liés par `${KIPRJMOD}/3d/`. Le nom de chaque fichier finit par le code LCSC.
+
+| Composant | Fichier | Décalage (mm) | Rotation Z |
+|---|---|---|---:|
+| J2, J3 | `XT60PW-M_C98732.step` | 3,6 ; 7,1 ; 0 | 90° |
+| J9 | `USB-C_TYPE-C-31-M-12_C165948.step` | 0 ; −1,16 ; 0 | 180° |
+| SW1, SW2 | `SW_TS-1187A-B-A-B_C318884.step` | 0 ; 0 ; 0,04 | 0° |
+| F1, F2 | `Fuse_0451001.MRL_C3099.step` | 0 ; 0 ; 1,3 | 0° |
+| R1 | `R2512_RLP25FEGR001_C459678.step` | 0 | 0° |
+| U1 | `VSSOP-19_TPS48111LQDGXRQ1_C17558994.step` | 0 ; 0 ; 0,55 | 90° |
+
+  - Calage fait sur la géométrie des STEP (broches et dessous des boîtiers), puis contrôlé sur le rendu. Pour U1, l'emplacement vide de la broche 16 tombe bien entre les pastilles 15 et 17.
+  - Les modèles de U1 et R1 sont aussi ajoutés aux empreintes de `BionX_Power.pretty`. Pour les autres (empreintes KiCad standard), ils ne sont que dans le PCB : « Mettre à jour les empreintes depuis la bibliothèque » avec l'option des modèles 3D les effacerait.
+  - Ce sont des modèles EasyEDA, pas ceux des fabricants : à recouper avec les fiches techniques avant de figer un boîtier au dixième.
+  - Mesure sur le modèle : la face avant des XT60 (J2, J3) était à environ 2,85 mm **en retrait** du bord de la carte (corrigé ci-dessous).
+- **XT60 en saillie** (demande du 2026-12-21) : J2 décalé de 3,35 mm vers la gauche (broche 1 en 75,65 ; 67,4) et J3 de 3,35 mm vers la droite (broche 1 en 156,35 ; 67,4). Leur face avant dépasse du bord d'environ 0,5 mm d'après le modèle STEP, 0,75 mm d'après le contour de l'empreinte KiCad.
+  - Plans PACK_RAW et PACK_SW (F.Cu et In2) prolongés jusqu'à x = 72 et x = 160 : les broches de puissance restent entourées de cuivre sur 360°.
+  - Piste PACK_RAW vers les feux raccordée à la nouvelle position ; 9 vias de couture GND retirés (dans les nouvelles pastilles ou trop près).
+  - Textes BATTERY et MOTOR déplacés côté intérieur, car ils seraient tombés hors de la carte.
+  - Le boîtier doit prévoir une ouverture en face de chaque XT60.
+- **Point 17** : le rendu a révélé 12 textes parasites sur la sérigraphie (MPN et LCSC de R1, U3, U5, U12, U13 ; nom du générateur KiCad sur F1, F2), en 1,27 mm par-dessus les composants. Ils existaient avant ce lot et le DRC ne les signalait pas, ses contrôles de sérigraphie étant ignorés. Ils sont masqués ; les champs restent présents pour la BOM.
+
+**Reste à traiter après le lot 10** :
+- suggestion 24 : mesure du courant du Display, puis choix de l'interrupteur limiteur ;
+- points 3 et 4 (RC d'EN, C12) et C10 (point 16) : faute de place ;
+- point 31 : exception de R46.2 (via en bord de pastille).
+
+### 2026-12-21 — lot 11 (point 1 : polarité et perçages des XT60)
+
+Vérification après le lot : ERC 0, DRC 0 (règles BMS et HV comprises), 0 élément non connecté, 0 écart de parité. Dans la netlist, seules les 4 broches de J2 et J3 changent.
+
+- **Polarité.** La 2e passe d'audit a montré que le schéma, et pas la sérigraphie, était faux. Trois sources placent le « − » sur la broche 1 : l'empreinte KiCad, le symbole EasyEDA de C98732 et le pan coupé du modèle 3D. La correction de sérigraphie du 2026-11-26 masquait donc le défaut.
+
+| Connecteur | Broche 1 (« − », pan coupé) | Broche 2 (« + ») |
+|---|---|---|
+| J2 (pack) | GND, en (75,65 ; 67,4) | PACK_RAW, en (75,65 ; 60,2) |
+| J3 (moteur) | GND, en (156,35 ; 67,4) | PACK_SW, en (156,35 ; 74,6) |
+
+- **Perçages.** Nouvelle empreinte `BionX:AMASS_XT60PW-M_1x02_P7.20mm_Horizontal_D2.9`, aux cotes de la fiche Amass 2025V0 (p. 2) : trous de 2,90 mm (avant : 2,70) et fentes de 0,80 × 1,90 mm (avant : 0,60 × 1,70). Pastilles des fentes portées à 1,3 × 2,4 mm.
+- **Cuivre.** Les connecteurs n'ont pas bougé. Les plans PACK_RAW et PACK_SW (F.Cu et In2) sont redessinés autour des broches 2. Les broches 1 rejoignent la masse sur les 4 couches, sans rayons thermiques. 11 vias GND ajoutés, 1 retiré. La liaison PACK_RAW vers les feux part maintenant d'un via en (79,3 ; 73,6).
+- **[M] Avant de commander** : sur un XT60PW-M réel, vérifier que le « − » moulé est du côté du pan coupé, et que les pattes entrent dans des fentes de 0,80 × 1,90 mm. Le modèle EasyEDA leur donne 1,96 mm de large, un peu plus que la fente recommandée par Amass.
+
+### 2026-12-21 — lot 12 (suite de la 2e passe d'audit)
+
+Vérification après le lot : ERC 0, DRC 0 (règles BMS et HV comprises), 0 élément non connecté, 0 écart de parité.
+
+**Schéma**
+
+| Sujet | Correction |
+|---|---|
+| Retour de tension vers l'USB | D5 (B5819W) entre USB_VBUS et l'entrée de U9 (net USB_LDO_IN) ; R53 et R54 passent de 100k à 4,7k |
+| Précharge sans limite matérielle | C41 (22 µF) en série dans la commande INP_G, R62 (100k) et D6 (1N4148W) vers GND : la précharge se coupe seule, même si le firmware reste bloqué |
+| Seuil de surintensité | R11 passe de 30k à 36k : environ **33 A** au lieu de 39,7 A, sous les 35 A du XT60PW et au-dessus du fusible pack de 30 A. Cette valeur remplace celle des lots précédents ; le seuil de court-circuit (58,7 A) ne change pas |
+| WAKE_RAW | R46 passe de 1k à 22k : 42 V sur la broche WAKE donne environ 1,8 mA |
+
+**Placement** (distances entre centres de pastilles)
+
+| Liaison | Avant | Après |
+|---|---:|---:|
+| U5 VIN – C13 (100 nF) | 6,7 mm | 2,3 mm |
+| U5 VIN – C12 (2,2 µF) | 18,4 mm | 5,3 mm |
+| U9 entrée – C27 | 20,9 mm | 2,3 mm |
+| U1 BST – C10 | 8,3 mm | 3,0 mm |
+| U1 TMR – C11 | 14,5 mm | 2,8 mm |
+| U1 IWRN – R11 | 18,3 mm | 2,1 mm |
+
+- Ponts R2/R3 et R24/R25 placés contre la broche FB de U3 et de U5. C7 déplacé en sortie de L1.
+- Bord haut du plan PACK_SW (In2) reculé de 59,2 à 61,2 mm pour x > 147 : la masse passe sous CANH et CANL.
+
+**Cuivre 2 oz** (épaisseur annulée par le lot 14 ; les adaptations de géométrie sont conservées)
+- F.Cu et B.Cu à 0,070 mm dans l'empilement. Il faut aussi choisir 2 oz extérieur au devis.
+- Pistes USB_DP de 0,15 mm élargies à 0,20 mm.
+- Couronne minimale JLC en 2 oz : 0,254 mm. Pattes des XT60 portées à 1,4 × 2,5 mm. J9 utilise la nouvelle empreinte `BionX:USB_C_Receptacle_HRO_TYPE-C-31-M-12_2oz` (couronne de 0,26 mm au lieu de 0,20).
+- Reste à 0,20 mm : les 12 vias thermiques sous U4, qui viennent de l'empreinte KiCad. À signaler si JLC pose la question.
+
+**Sérigraphie**
+- Q1, Q9 et R1 étiquetés à côté du bon composant. Références uniformisées à 0,8 mm, trait de 0,12 mm.
+- Ajouts : « CAN H L GND » (J6), « TERM CAN » (J7), « TEMP 10k » (J13), « 42V MAX » près de J2 et de J3.
+- Points de test : les 33 affichent le nom du signal (champ Valeur, identique au schéma) à la place de « TPxx ». Le numéro TP reste sur la couche Fab et dans le schéma.
+- 25 références masquées faute de place : R11, R14, R16, R21, R29, R46, R47, R48, R52, R55, R56, R58, R59, R60, C3, C4, C14, C15, C31, C34, C35, C36, C40, D4, Q8. Elles étaient plus proches d'un autre composant que du leur (R29 : place laissée à « CANH ») ; elles restent sur la couche F.Fab.
+
+**À mesurer au banc [M]**
+- Durée réelle de la précharge : 1,5 à 3 s estimées, la résistance interne de INP_G n'étant pas publiée. Le firmware doit fermer Q1/Q2 avant cette coupure. Un nouvel essai demande d'abord de remettre la commande à 0 pour décharger C41.
+- Seuil de 33 A, avec un courant connu.
+- Réveil du Display à travers les 22 kΩ de R46.
+- Alimentation par l'USB seul : tension éventuelle remontant dans la sortie de U3.
+
+### Lot 13 : réduction du coût d'assemblage (2026-12-21)
+
+Chaque ligne « Extended » coûte 3,07 USD de chargement en assemblage Economic. Le nombre passe de **16 à 13**.
+
+| Avant (Extended) | Après (sans frais) | Vérification |
+|---|---|---|
+| C2, C9, C13 : CL21B104KCC5PNC | CL21B104KCFNNNE, C28233, Basic | Même valeur (100 nF, 100 V, X7R) et même boîtier 0805 |
+| U12, U13 : EL357N(C)(TA)-G | LTV-217-B-G, C115450, Basic | Même brochage ; CTR de 130 à 260 % à 5 mA ; boîtier au pas de 1,27 mm, empreinte `SOP-4_4.4x2.6mm_P1.27mm` |
+| U8 : USBLC6-2SC6 | D7, D8 : H5VUD5BB, C20615820, Preferred | 0,3 pF. Écrêtage moins bon (25 V à 5 A) et VBUS n'a plus de protection ESD dédiée |
+
+- **Non remplacés** : pas d'équivalent sans frais trouvé pour C1/C12, C37, F1/F2, J9, L1/L2, Q1/Q2, Q3/Q4/Q6, R1, R18/R39, U1, U3/U5, U4.
+- **U7 conservé** : le SN65HVD230 (Preferred) a une sortie de référence sur la broche 5, reliée ici au 3,3 V, et tient moins bien les défauts du bus.
+- Les mentions de l'EL357N et de l'USBLC6 dans les lots précédents sont remplacées par ce lot.
+
+### Lot 14 : retour au cuivre extérieur 1 oz (2026-12-22)
+
+Choix de coût : environ 34 CHF de moins pour 5 PCB (estimation, pas un devis JLC).
+
+- F.Cu et B.Cu à 0,035 mm dans l'empilement. Cuivre intérieur inchangé (0,0175 mm).
+- Pistes, couronnes et empreintes agrandies pour le 2 oz conservées : elles conviennent aussi au 1 oz. L'empreinte de J9 garde son nom en `_2oz`.
+- Échauffement estimé au plus étroit, près du connecteur (IPC-2221 simplifié) :
+
+  | Courant continu | 1 oz (retenu) | 2 oz |
+  |---:|---:|---:|
+  | 15 A | +16 °C | +6 °C |
+  | 20 A | +31 °C | +12 °C |
+  | 30 A | +79 °C | +31 °C |
+
+- **[M]** Le 1 oz est retenu en supposant moins de 20 A en continu. Ce courant n'est pas mesuré. La coupure de U1 vers 33 A ne protège pas contre un échauffement prolongé entre 20 et 33 A.
+
+### Lot 15 : carte réduite à 100 mm de large (2026-12-22)
+
+Contour : **100 × 88,5 mm** (avant : 112 × 82 mm). La carte passe sous la limite de 100 × 100 mm de l'offre spéciale JLC. Prix lu sur le site pour 5 PCB, 4 couches, 1 oz : 8,00 USD en HASL au plomb, 13,20 USD en HASL sans plomb (35,90 USD avant, sans plomb).
+
+- Bord gauche rentré de 12 mm, bord haut remonté de 6,5 mm. Schéma et BOM inchangés.
+- 17 éléments déplacés : J2, R1, R18, C37, TP15, F1, F2, J8, J11, Q4, Q6, R30, R31, R40, R41, H2, H3. Le reste n'a pas bougé.
+- **Chemin 30 A** : R1 est maintenant contre la broche + de J2, ce qui raccourcit PACK_RAW de 10 mm (4,7 mm au lieu de 14,7). Le côté J3 est inchangé, donc le point le plus étroit et l'échauffement estimé au lot 14 restent valables.
+- Pistes Kelvin du shunt : toujours côte à côte, environ 5 mm plus longues.
+- PACK_RAW vers D2, les fusibles et les convertisseurs : piste F.Cu de 0,8 à 1 mm, à la place de 0,6 mm en passant par B.Cu.
+- Trous de fixation, depuis le coin haut gauche : H2 (4,5 ; 4,8), H3 (27,5 ; 84,1), H4 (60 ; 11,5), H1 (95 ; 11,5), H5 (73,25 ; 51). **H2 et H3 ont changé de place : à reporter dans le boîtier.** Il n'y a pas de trou au coin bas gauche, occupé par J12 et les optocoupleurs.
+- Les coordonnées citées dans les lots précédents pour ces 17 éléments ne sont plus valables.
+- Contrôles : DRC 0, 0 non connecté, parité 0, nets des pastilles identiques.
+
+## Audit final, avis go / no go (2026-12-22, après le lot 15)
+
+**Verdict au moment de l'audit : NO GO.** Conception sans erreur bloquante trouvée ; un défaut de fabrication à corriger (point 46, **corrigé depuis, voir lot 16**) et trois conditions à lever avant de commander (points 1, 2-3 et 5 de la liste finale). Aucun fichier de conception modifié pendant cette passe.
+
+**Contrôlé** : ERC 0, DRC 0 (0 aussi pour le chevauchement de sérigraphie, contrôle réactivé), parité 0 ; netlist complète relue broche par broche ; seuils recalculés (surintensité 33 A, court-circuit ≈ 59 A, 3,35 V, 5,1 V, VSW 2,63 V à 42 V) ; plans GND In1 et In2 d'un seul tenant entre J2 et J3 ; BOM identique au schéma ; 126 composants CMS assemblés, tous présents dans le fichier de placement et tous sur le dessus ; Gerbers et perçages exportés à blanc (4 couches, 1,6 mm, 35 / 17,5 µm).
+
+### 46. Bloquant (prix) — 24 trous de 0,2 mm — Fait (lot 16)
+- [C] 12 vias GND de 0,45 / 0,2 mm (8 sous U3 et U5, plus (103,6 ; 102,3), (103,6 ; 116,3), (106,35 ; 124,5), (110,9 ; 90,9)) et 12 trous thermiques dans l'empreinte de U4.
+- [C] Prix JLC lu pour 5 PCB en 1 oz sans plomb : 13,20 USD avec des trous de 0,3 mm, **51,50 USD** avec des trous de 0,2 mm.
+- **Correction** : percer à 0,3 mm. Essayé sur une copie : DRC sans erreur, sauf l'écart d'empreinte de U4 avec la bibliothèque, à régler par une empreinte locale.
+
+### 47. Mineur — Six vias mordent sur une pastille — Fait sauf R46.2 (lot 16)
+- [C] J9.A1, R43.2, R59.1, C16.2, C31.2, R46.2 : un peu de soudure peut partir dans le trou. À déplacer en même temps que le point 46, sauf R46.2 (zone saturée).
+
+### 48. Mineur — Résistances de précharge si la sortie est en court-circuit
+- R18 et R39 reçoivent ≈ 8 W chacune à 42 V. Fiche Yageo : essai de surcharge à 2,5 fois la tension nominale (≈ 37 V) pendant 5 s. La coupure de C41 arrive en 1,5 à 3 s [H] : marge faible, mais pas de défaut attendu. Le firmware doit couper dès que VSW ne monte pas.
+
+### Stock au 2026-12-22
+- Aucune pièce Extended en rupture d'après les chiffres disponibles. Les plus bas : LMR36510 (≈ 330 chez JLC), ESP32-S3-WROOM-1-N8 (≈ 970, relevé du 21). Pour beaucoup de lignes, seul le stock LCSC est connu. C49678 (Basic) est à 0 chez LCSC : à vérifier chez JLC.
+
+### Lot 16 : trous de 0,3 mm minimum (2026-12-22)
+
+- **Point 46** : 12 vias GND passés de 0,45 / 0,2 à 0,5 / 0,3 mm. Les 12 trous thermiques de U4 passent à 0,3 mm (pastille de 0,6 mm) avec l'empreinte locale `BionX:ESP32-S3-WROOM-1_via0.3mm` (schéma, PCB et BOM). Plus petit perçage de la carte : 0,3 mm.
+- **Point 47** : vias de R43.2, R59.1 et C31.2 déplacés à côté de leur pastille ; vias GND de J9.A1 et C16.2 supprimés (J9.A1 rejoint la masse par la coque du connecteur, C16.2 par deux vias voisins). R46.2 inchangé.
+- Contrôles : ERC 0, DRC 0, 0 non connecté, parité 0.
+
+### Lot 17 : mesure de la tension du pack (2026-12-22)
+
+- **Ajout** : R63 (1 MΩ) et R64 (47 kΩ) près de R8, C42 (100 nF) près de l'ESP32. Net `PACK_ADC` sur **GPIO3** (ADC1_CH2). 42 V donnent 1,89 V, 58 V donnent 2,6 V. Remplace la décision du point 40.
+- Trois composants Basic déjà dans la BOM : aucune nouvelle référence. Fuite permanente d'environ 40 µA à 42 V.
+- GPIO3 est une broche de configuration (source du JTAG), ignorée tant que l'eFuse correspondant n'est pas programmé : ne pas programmer `STRAP_JTAG_SEL`.
+- **Réveil du moteur** : d'après Théo, le moteur se réveille seul. Aucune sortie de réveil vers J6. L'écran réveille la carte par CAN, avec WAKE de J10 en secours (test B4).
+- Contrôles : ERC 0, DRC 0, 0 non connecté, parité 0. Aucune piste existante modifiée.
+
+### Lot 18 : 12 V moteur, mesure de courant, limiteur Display, diode anti-inversion (2026-12-22)
+
+**12 V du moteur**
+- L'électronique du moteur demande une alimentation séparée de **+12 V**, sur la même prise que le CAN. Sources : [BionXtool](https://github.com/buxtronix/BionXtool), [bionxdrive](https://github.com/aut0mat3d/bionxdrive), [ESP32-C3_Bionx_Motor](https://github.com/KaiZwoDrei/ESP32-C3_Bionx_Motor). Le moteur consomme 200 à 250 mA d'après bionxdrive. Une affirmation antérieure de cet audit (aucune basse tension nécessaire) était fausse.
+- U5 passe de 5 à 12 V : R24 100 kΩ, R25 9,1 kΩ (11,99 V). Net `MOT_12V`, coupé par `ACCESSORY_EN` (GPIO13).
+- L2 était restée à 22 µH : erreur, corrigée au lot 19.
+- U6 (78L05G, SOT-89), C46 et C47 refont le 5 V du buzzer et de la gâchette. 100 mA max ; viser moins de 50 mA pour l'échauffement (≈ 0,3 W à 40 mA).
+- **Le 12 V et le 5 V se commutent ensemble** : couper le moteur coupe aussi la gâchette et le buzzer.
+- **J6 passe à 4 points** (B4B-XH-A) :
+
+| J6 | Signal | Prise moteur Hirose HR30 (d'après BionXtool) |
+|---|---|---|
+| 1 | CANH | 6 |
+| 2 | CANL | 2 |
+| 3 | GND | 3 et 4 |
+| 4 | +12 V | 1 |
+
+**Mesure de courant**
+- U2 (INA237) mesure le courant de R1 **dans les deux sens** : décharge et régénération, ±41 A (plage ±40,96 mV), et la tension du pack. I²C sur GPIO39 (SDA) et GPIO40 (SCL), adresse 0x40.
+- R68, R69, C48 filtrent l'entrée ; R70 protège VBUS ; R66, R67 sont les rappels I²C ; C45 découple.
+- Le JTAG par broches n'est plus disponible ; celui de l'USB reste.
+- L'INA237 mesure, il ne coupe rien. La protection de surintensité reste au TPS48111.
+
+**Limiteur du Display**
+- U14 (SY6280AAC) entre `PWR_3V3` et J10.2, R65 = 13 kΩ : environ 0,52 A (passé à 10 kΩ au lot 19). C43 et C44 de 10 µF.
+
+**Diode anti-inversion**
+- D9 (SS110, 100 V, 1 A) entre `PACK_RAW` et le nouveau net `BUCK_IN` (entrées de U3 et U5).
+- Protège U3, U5 et tout le 3,3 V. Ne protège pas U1, U2 ni les feux. D2 met toujours le pack en court-circuit : le fusible de 30 A reste indispensable.
+
+**Placement**
+- Premier essai (U2 et U6 en haut de la carte) abandonné : les pistes coupaient le plan de masse arrière entre les deux XT60, chemin du courant de retour du moteur. U2 est maintenant sous Q2, U6 à côté de J6.
+- R27 déplacé de 0,9 mm. Classes de nets et règle HV complétées (`BUCK_IN`, `INA_*`, `MOT_12V`, `DISP_3V3`). L'isolement est de 0,2 mm autour de U2, à cause du pas de 0,5 mm de son boîtier.
+- Contrôles : ERC 0, DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0, perçage minimal 0,3 mm.
+
+### Audit du lot 18 et lot 19 : corrections (2026-12-22)
+
+Audit du lot 18 : NO GO à cause des points 49 et 50. Corrigés au lot 19.
+
+- **Point 49, bloquant — L2 trop faible à 12 V.** 22 µH ±20 % donne 17,6 µH au pire, sous le minimum TI de 18,75 µH (LMIN = 0,625 × Vout / fsw). L2 passe à **47 µH, FXL0630-470-M (C475913)**, valeur de la table TI. Saturation 2 A, au-dessus de la limite basse de courant de U5 (1,6 A max). Même empreinte. L1 reste à 22 µH.
+- **Point 50, important — Vias ouverts dans des pastilles.** 5 sous U6 et 1 sous Q5, posés au lot 18 : retirés et remplacés par 6 vias GND à côté de la languette de U6 et 1 à côté de Q5. Un via GND ajouté près de C45 et un près de C47.
+- **Point 51, mineur — Limite du Display trop basse.** R65 passe de 13 à **10 kΩ** : 0,68 A (0,51 à 0,85 A).
+- **Vérifié** : brochages de U2, U6 et U14 aux fiches ; prise moteur conforme au schéma BionXtool, et 11,26 V relus par un moteur dans son journal `bike-on-off.txt` ; résistance du retour de masse entre J3 et J2 simulée à 0,66 mΩ (0,65 avant le lot 18) ; pistes 42 V à 0,3 mm au moins de la basse tension.
+- **Limites connues** : U6 est à sa limite de 350 mW si le buzzer sonne en continu ; un redémarrage de l'ESP32 coupe le 12 V du moteur ; U1, U2 et les feux ne sont pas protégés contre l'inversion.
+- Contrôles : ERC 0, DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0, perçage minimal 0,3 mm.
+
+### Dernier contrôle : sérigraphie (2026-12-22)
+
+- **Point 52, mineur — Textes de J10 et J6 trompeurs.** Le texte de J10 se lisait à l'envers des broches et celui de J6 était décalé de 3 mm. Chaque nom est maintenant imprimé en face de sa broche. Cuivre inchangé.
+- `DISPLAY_SCHEMA.md` : brochage de J101 mis à jour (6 points, identique à J10).
+- Contrôles : DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0. BOM, schéma et PCB identiques ; les 62 références JLC sont en stock.
+
+## Reste à faire avant commande (état au 2026-12-22)
+
+1. **XT60PW-M réel [M]** : « − » moulé du côté du pan coupé, et pattes entrant dans des fentes de 0,80 × 1,90 mm.
+2. **Fichiers de fabrication** : Gerbers, perçages et fichier de placement (CPL) à générer depuis la version finale, puis à relire.
+3. **Devis JLC** : cuivre extérieur 1 oz ; stock des composants ; rotations dans l'aperçu d'assemblage ; D1 non monté ; composants au ras du bord (point 45).
+4. **Courant du Display [M]** : U14 limite son 3,3 V à environ 0,68 A (0,51 à 0,85 A). À mesurer ; si le Display demande plus, baisser R65.
+5. **Prise basse tension du moteur [M]** : avant de brancher J6, vérifier au multimètre l'ordre des broches de la prise HR30 et la tension fournie par la batterie BionX d'origine.
+6. **Courant continu du moteur [M]** : à mesurer avant commande si possible. Au-delà de 20 A en continu, repasser en 2 oz (lot 14).

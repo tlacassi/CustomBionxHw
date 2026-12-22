@@ -9,6 +9,223 @@
 		(rev "0.3")
 	)
 	(lib_symbols
+		(symbol "BionX:SY6280AAC" (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "U" (at 0 8.89 0) (effects (font (size 1.27 1.27))))(property "Value" "SY6280AAC" (at 0 6.35 0) (effects (font (size 1.27 1.27))))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Datasheet" "" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(property "Description" "Interrupteur limiteur de courant 2,4 a 5,5 V, Ilim = 6800 / RSET" (at 0 0 0) (hide yes) (effects (font (size 1.27 1.27))))(symbol "SY6280AAC_0_1" (rectangle (start -7.62 5.08) (end 7.62 -5.08) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "SY6280AAC_1_1" (pin power_out line (at 10.16 2.54 180) (length 2.54) (name "OUT" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27)))))(pin power_in line (at 0 -7.62 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))(pin passive line (at 10.16 -2.54 180) (length 2.54) (name "ISET" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))(pin input line (at -10.16 -2.54 0) (length 2.54) (name "EN" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27)))))(pin power_in line (at -10.16 2.54 0) (length 2.54) (name "IN" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+		(symbol "Connector_Generic:Conn_01x04"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "J"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x04"
+			(at 0 -7.62 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Conn_01x04_1_1"
+			(rectangle
+				(start -1.27 3.81)
+				(end 1.27 -6.35)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 2.667)
+				(end 0 2.413)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -4.953)
+				(end 0 -5.207)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 2.54 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -5.08 0)
+				(length 3.81)
+				(name "Pin_4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -1839,16 +2056,7 @@
 		)
 		(uuid "b4f9cfb8-f8d0-4cec-97fe-cf043e519def")
 	)
-	(wire
-		(pts
-			(xy 134.62 119.38) (xy 134.62 124.46)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d4bc2905-a68c-4d1a-af42-bd0481f73b44")
-	)
+	
 	(wire
 		(pts
 			(xy 87.63 114.3) (xy 134.62 114.3)
@@ -2028,7 +2236,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
+		(lib_id "Connector_Generic:Conn_01x04")
 		(at 139.7 116.84 0)
 		(unit 1)
 		(body_style 1)
@@ -2048,7 +2256,7 @@
 				)
 			)
 		)
-		(property "Value" "CANH / CANL / GND"
+		(property "Value" "MOTEUR / CANH CANL GND 12V"
 			(at 139.7 121.92 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2058,7 +2266,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_JST:JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical"
+		(property "Footprint" "Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical"
 			(at 139.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2089,7 +2297,7 @@
 				)
 			)
 		)
-		(property "MPN" "B3B-XH-A"
+		(property "MPN" "B4B-XH-A"
 			(at 139.7 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -2131,6 +2339,7 @@
 		(pin "3"
 			(uuid "dbc044ee-6ff6-4237-b749-5d85d6f7a809")
 		)
+		(pin "4" (uuid "3579f84d-538b-4574-ace5-bc3b6d19c778"))
 		(instances
 			(project "bionxHW"
 				(path "/00b756a7-975b-4f5a-95d6-4519feedeb50/1099941e-a455-4ae0-a26b-55d7edd7db02/eff855db-d146-4176-bf78-2d134189630f"
@@ -2229,7 +2438,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 134.62 124.46 0)
+		(at 129.54 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2250,7 +2459,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 134.62 121.46 0)
+			(at 129.54 121.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2260,7 +2469,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 134.62 124.46 0)
+			(at 129.54 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2271,7 +2480,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 134.62 124.46 0)
+			(at 129.54 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2281,7 +2490,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 134.62 124.46 0)
+			(at 129.54 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4026,7 +4235,7 @@
 		)
 		(uuid "49209f64-fbac-4ab3-bc2d-6dfef628e7c2")
 	)
-	(global_label "PWR_3V3"
+	(global_label "DISP_3V3"
 		(shape bidirectional)
 		(at 129.54 172.72 180)
 		(effects
@@ -4161,7 +4370,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "22k"
 			(at 60.96 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4204,7 +4413,7 @@
 				)
 			)
 		)
-		(property "MPN" "0603WAF1001T5E"
+		(property "MPN" "0603WAF2202T5E"
 			(at 60.96 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -4215,7 +4424,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C21190"
+		(property "LCSC" "C31850"
 			(at 60.96 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -5252,6 +5461,49 @@
 		)
 		(uuid "1fbb527c-37cb-4c89-a3e2-cd3e9c1f4b7f")
 	)
+	(text "R46 = 22k : 42 V sur WAKE n'injecte que 1,8 mA dans l'ESP32 (38 mA avec 1k). Niveau bas : 0,6 V avec R47 = 100k."
+		(exclude_from_sim no)
+		(at 35.56 190.5 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left bottom)
+		)
+		(uuid "d2ba6e7d-2422-4af0-ba3d-09a864aeae38")
+	)
+	(wire (pts (xy 134.62 119.38) (xy 129.54 119.38)) (stroke (width 0) (type default)) (uuid "36df9012-7301-49f0-b36e-9b1aa661ce50"))
+	(wire (pts (xy 129.54 119.38) (xy 129.54 124.46)) (stroke (width 0) (type default)) (uuid "40638f11-99e9-408e-be5e-7ac288bdaddd"))
+	(wire (pts (xy 134.62 121.92) (xy 134.62 127)) (stroke (width 0) (type default)) (uuid "8221e622-5a54-4874-aa2b-517b124cdf38"))
+	(global_label "MOT_12V" (shape bidirectional) (at 134.62 127 270) (effects (font (size 1 1)) (justify right)) (uuid "d527b58c-81b8-44b9-89ad-e4db96658f07") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 127 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(symbol (lib_id "BionX:SY6280AAC") (at 203.2 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5e53cce5-af73-4677-9c18-63ec7fd2795e") (property "Reference" "U14" (at 197.2 77.16 0) (effects (font (size 1 1)) (justify left)))(property "Value" "SY6280AAC" (at 197.2 79.56 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "SY6280AAC" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C55136" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "5436d505-bd90-494b-95a1-698db4c87c03")) (pin "2" (uuid "916bf1fc-93ff-4788-b848-7bd4e09297ea")) (pin "3" (uuid "a53d8392-ba45-4b0c-b473-2c0d723aa11c")) (pin "4" (uuid "6e2cbf88-bde6-4a86-b421-86b23018bc48")) (pin "5" (uuid "03391c7b-3d70-4283-82a4-355203be4e3f"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "U14") (unit 1)))))
+	(wire (pts (xy 213.36 83.82) (xy 215.9 83.82)) (stroke (width 0) (type default)) (uuid "bec76498-f98b-401e-b8b2-32a02150ef17"))
+	(global_label "DISP_3V3" (shape bidirectional) (at 215.9 83.82 0) (effects (font (size 1 1)) (justify left)) (uuid "d8f3ca57-97f1-43d0-8eb5-5221e3f3f733") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 215.9 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 203.2 93.98) (xy 203.2 96.52)) (stroke (width 0) (type default)) (uuid "71f20eb9-2a30-4593-a0b9-6c9c203fbd3b"))
+	(symbol (lib_id "power:GND") (at 203.2 96.52 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "06b5e6f9-aa8c-4835-bf4a-f8aeeb3ad31a") (property "Reference" "#PWR151" (at 203.2 96.52 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 203.2 100.32 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 203.2 96.52 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 203.2 96.52 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 203.2 96.52 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "30b6f940-26a8-4ae8-b7be-833c7ff53367")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "#PWR151") (unit 1)))))
+	(wire (pts (xy 213.36 88.9) (xy 215.9 88.9)) (stroke (width 0) (type default)) (uuid "e101fbce-10f9-413f-81de-f4e49e75a011"))
+	(global_label "DISP_ISET" (shape bidirectional) (at 215.9 88.9 0) (effects (font (size 1 1)) (justify left)) (uuid "8b267e16-1b53-4315-837d-7444ec7872c1") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 215.9 88.9 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 193.04 88.9) (xy 190.5 88.9)) (stroke (width 0) (type default)) (uuid "3ce32dda-5e5d-4a3d-a909-253b16f0bc13"))
+	(global_label "PWR_3V3" (shape bidirectional) (at 190.5 88.9 180) (effects (font (size 1 1)) (justify right)) (uuid "d0ffeda4-4b3f-44d7-a58d-9a266f07a60d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 88.9 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 193.04 83.82) (xy 190.5 83.82)) (stroke (width 0) (type default)) (uuid "b37ffa03-d3eb-4b6a-beef-8f02012802ca"))
+	(global_label "PWR_3V3" (shape bidirectional) (at 190.5 83.82 180) (effects (font (size 1 1)) (justify right)) (uuid "a094b846-73b3-4ef3-8baf-09045c41590b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(symbol (lib_id "Device:C") (at 172.72 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9013bb58-35a3-4205-9096-30bd16b93105") (property "Reference" "C43" (at 175.32 85.16 0) (effects (font (size 1 1)) (justify left)))(property "Value" "10u / 25V X5R" (at 175.32 87.56 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "CL21A106KAYNNNE" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C15850" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "66962792-5128-4a85-bc95-a15ff305ef18")) (pin "2" (uuid "004b2cc0-edf5-4eb4-9be3-ccff5bbbae24"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "C43") (unit 1)))))
+	(wire (pts (xy 172.72 82.55) (xy 172.72 80.01)) (stroke (width 0) (type default)) (uuid "1a9755c3-2692-4aeb-8a29-197209a7d514"))
+	(global_label "PWR_3V3" (shape bidirectional) (at 172.72 80.01 90) (effects (font (size 1 1)) (justify left)) (uuid "ebe9e089-5074-402c-a6a2-c0dd7e6611a5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 80.01 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 172.72 90.17) (xy 172.72 92.71)) (stroke (width 0) (type default)) (uuid "a6fe8ae5-1075-4546-9d0b-23d490e18849"))
+	(symbol (lib_id "power:GND") (at 172.72 92.71 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "a73c1f41-f7e1-49e4-94a3-6ce3ecd3db28") (property "Reference" "#PWR152" (at 172.72 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 172.72 96.51 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 172.72 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 172.72 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 172.72 92.71 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "456bd91c-1302-4fcb-b35c-28d650ba51ac")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "#PWR152") (unit 1)))))
+	(symbol (lib_id "Device:C") (at 238.76 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "21b8c539-acd2-4e6b-bb01-2d350d3e9a6e") (property "Reference" "C44" (at 241.36 85.16 0) (effects (font (size 1 1)) (justify left)))(property "Value" "10u / 25V X5R" (at 241.36 87.56 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 238.76 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 238.76 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 238.76 86.36 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "CL21A106KAYNNNE" (at 238.76 86.36 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C15850" (at 238.76 86.36 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "acb9d787-7409-4cd2-b315-2581a4ac039e")) (pin "2" (uuid "a5b6181c-3360-49f6-8d86-bbe2b6666b40"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "C44") (unit 1)))))
+	(wire (pts (xy 238.76 82.55) (xy 238.76 80.01)) (stroke (width 0) (type default)) (uuid "67fee08d-1df1-4d03-95c4-a424eb2419eb"))
+	(global_label "DISP_3V3" (shape bidirectional) (at 238.76 80.01 90) (effects (font (size 1 1)) (justify left)) (uuid "a3cd7287-bc1c-4a5e-9366-aa77200d9e98") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 238.76 80.01 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 238.76 90.17) (xy 238.76 92.71)) (stroke (width 0) (type default)) (uuid "99538e55-f376-4bc8-8e72-d49ba2812b41"))
+	(symbol (lib_id "power:GND") (at 238.76 92.71 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "3c750eba-b39d-4b17-a964-5f0155371df9") (property "Reference" "#PWR153" (at 238.76 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 238.76 96.51 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 238.76 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 238.76 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 238.76 92.71 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "6eecb9ac-44dd-4a36-9f60-00c02d42a5f0")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "#PWR153") (unit 1)))))
+	(symbol (lib_id "Device:R") (at 256.54 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "7d808bb9-cda1-4ab6-adf7-f88ca627f9d1") (property "Reference" "R65" (at 259.14 85.16 0) (effects (font (size 1 1)) (justify left)))(property "Value" "10k / 1%" (at 259.14 87.56 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 256.54 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 256.54 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 256.54 86.36 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "0603WAF1002T5E" (at 256.54 86.36 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C25804" (at 256.54 86.36 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "66992ddb-d074-487d-878a-ec089a344964")) (pin "2" (uuid "f19566c7-0514-47fa-8218-57392fb069f3"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "R65") (unit 1)))))
+	(wire (pts (xy 256.54 82.55) (xy 256.54 80.01)) (stroke (width 0) (type default)) (uuid "c7964143-196c-430e-ae9d-855a4269c7b9"))
+	(global_label "DISP_ISET" (shape bidirectional) (at 256.54 80.01 90) (effects (font (size 1 1)) (justify left)) (uuid "c0588825-2b12-427b-ae61-2143f145a8c4") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 256.54 80.01 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 256.54 90.17) (xy 256.54 92.71)) (stroke (width 0) (type default)) (uuid "d3e0c2fe-8f62-49f9-a5c0-9391559afe6b"))
+	(symbol (lib_id "power:GND") (at 256.54 92.71 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "923d9c4d-8c42-46d8-8f62-4104072a2b1f") (property "Reference" "#PWR154" (at 256.54 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 256.54 96.51 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 256.54 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 256.54 92.71 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 256.54 92.71 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "7fb99bb8-66e9-4968-bbf4-d1cb36fff3a2")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "#PWR154") (unit 1)))))
+	(text "U14 : limite le 3,3 V du Display. Ilim = 6800 / 10k = 0,68 A (0,51 a 0,85 A),\nrepli de 50 % en court-circuit. A revoir selon le courant mesure." (exclude_from_sim no) (at 165.1 66 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "4772d8ce-50fe-41c2-9e8b-e51734bc1ce0"))
+	(text "J6 vers prise moteur HR30 : 1 CANH -> 6, 2 CANL -> 2, 3 GND -> 3 et 4, 4 +12V -> 1\n(source : BionXtool, a verifier au multimetre)." (exclude_from_sim no) (at 165.1 110 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "b8dd99a3-8811-4e92-a7c9-9a9d54f0f8a4"))
 	(sheet_instances
 		(path "/"
 			(page "1")

@@ -22,7 +22,7 @@ Ces valeurs remplacent celles de `PHASE2_SCHEMAS.md`.
 | R11 (surintensité) | 31,6 kΩ | **30 kΩ** | `11,9 × 100 / (30 000 × 0,001)` = **39,7 A** |
 | R10 (court-circuit) | 3,4 kΩ | **3,3 kΩ** | `(3300 + 464) × 15,6 µA / 1 mΩ` = **58,7 A** |
 | R2 / R3 (buck 3,3 V) | 46,4 kΩ / 20 kΩ | **47 kΩ / 20 kΩ** | 3,35 V |
-| R24 / R25 (buck 5 V) | 100 kΩ / 24,9 kΩ | **82 kΩ / 20 kΩ** | 5,10 V |
+| R24 / R25 (buck U5) | 100 kΩ / 24,9 kΩ, puis 82 kΩ / 20 kΩ (5,10 V) | **100 kΩ / 9,1 kΩ** (lot 18) | 11,99 V pour le moteur |
 | C2, C13 (entrée des bucks) | 220 nF / 100 V | **100 nF / 100 V** | même pièce que C9 ; [H] découplage HF suffisant avec les 2,2 µF |
 
 ## Changements de composants
@@ -34,7 +34,7 @@ Ces valeurs remplacent celles de `PHASE2_SCHEMAS.md`.
 | D2, D3 | **SMCJ48A** | C19077611 | 5445 | La SMCJ43A n'est pas au catalogue JLCPCB. Veille 48 V, écrêtage max 77,4 V à 19,4 A. |
 | Q3, Q4, Q6 | 5N10-MS (100 V, 5 A, SOT-23) | C5140036 | 195 740 | Précharge (0,4 A) et feux en tension pack. Q3 passe du TO-263 au SOT-23. |
 | U12, U13 | EL357N(C)(TA)-G | C42379244 | 172 725 | Optocoupleurs de l'UART DALY, boîtier SOP-4 au pas de 2,54 mm. |
-| L1, L2 | SRG0630-220-M (22 µH, 3 A) | C53462993 | 3435 | Une seule référence pour les deux bucks. |
+| L1 (et L2 jusqu'au lot 18) | SRG0630-220-M (22 µH, 3 A) | C53462993 | 3435 | Une seule référence pour les deux bucks. |
 | R1 | RLP25FEGR001 (1 mΩ, 3 W, 1 %, ±50 ppm) | C459678 | 18 160 | Shunt 2512 à deux bornes sur l'empreinte projet `R_Shunt_2512_Kelvin` (prises de mesure séparées). |
 | R18, R39 | RC2512JK-07220RL (220 Ω, 1 W) | C137008 | 2810 | Voir la réserve ci-dessous. |
 | F1, F2 | SMD1812P050TF/60 | C462518 | 8950 | Fusibles réarmables des feux. |
@@ -73,8 +73,9 @@ Cette section remplace les lignes correspondantes ci-dessus. Power Control passe
 | Sujet | Avant | Maintenant |
 |---|---|---|
 | MOSFET principaux Q1, Q2 | CSD19536KTT, TO-263, 2,4 mΩ max, 4,68 USD, 253 en stock | **HYG017N10NS1TA** (C5205219), boîtier TOLL, 100 V, 1,6 mΩ typ / 1,95 mΩ max, 1,25 USD, 5153 en stock. Pertes à 30 A : `2 × 30² × 1,95 mΩ` = 3,5 W au lieu de 4,3 W. |
-| Mesure de courant | INA237 sur I²C | **Supprimée.** Le courant de décharge sort de la broche IMON du TPS48111 vers l'ADC (GPIO2). Le SOC et le courant signé viennent du DALY. |
+| Mesure de courant | INA237 sur I²C | Supprimée ici, **remise au lot 18** (voir la fin du document). IMON du TPS48111 vers l'ADC (GPIO2) reste en place. |
 | Tension de sortie | INA237 (VBUS) | Diviseur 150 kΩ / 10 kΩ sur `PACK_SW` vers l'ADC (GPIO7) : 42 V → 2,63 V. Sert à vérifier la précharge. Aucun courant en veille. |
+| Tension du pack | DALY seulement | Diviseur R63 / R64 (1 MΩ / 47 kΩ) et C42 (100 nF) sur `PACK_RAW` vers l'ADC (GPIO3) : 42 V → 1,89 V. Fuite permanente d'environ 40 µA. |
 | Alimentation par USB | AP2112K + TPS2116 (2 lignes Extended) | **AMS1117-3.3 + AO3401A + AO3400A + 3 résistances**, toutes Basic. |
 | C11 (temporisation) | 68 nF Extended | 100 nF Basic : délai de surintensité 1,58 ms. |
 
@@ -139,3 +140,18 @@ Autres corrections (point 21 de l'audit) :
 - **Prix de Q1 et Q2** : l'index JLC donne 2,07 USD pièce, pas 1,25 USD. Le total de la révision du 2026-11-16 est donc sous-estimé d'environ 1,6 USD par carte.
 - **Cavalier de J7** : la barrette est dans la BOM, mais pas le cavalier lui-même (cavalier 2,54 mm, à acheter à part). Power Control étant au milieu du bus CAN (Display — Power Control — moteur), **J7 reste ouvert** ; la terminaison se fait au Display et au moteur (audit, point 25).
 - **Vis de H1** : la rondelle d'une vis M3 standard (Ø 7 mm) arrive au ras du boîtier de J10. Utiliser une rondelle étroite DIN 433 (Ø 6 mm) ou une rondelle nylon.
+
+## Révision du 2026-12-22 (lot 18) — 12 V moteur, courant signé, limiteur, diode
+
+| Réf. | Rôle | Pièce | LCSC | Type | Prix JLC (USD) |
+|---|---|---|---|---|---:|
+| D9 | Anti-inversion des bucks | SS110, SMA | C18199178 | Preferred | 0,026 |
+| U2 | Courant signé et tension du pack | INA237AIDGSR | C2864837 | Extended | 1,846 |
+| U6 | 5 V du buzzer et de la gâchette | 78L05G-AB3-R, SOT-89 | C71136 | Basic | |
+| U14 | Limiteur du 3,3 V Display | SY6280AAC | C55136 | Extended | 0,086 |
+| R25 | Retour de U5 | 9,1 kΩ 1 % | C23260 | Basic | |
+| R65 | Réglage de U14 | 10 kΩ 1 % | C25804 | Basic | |
+| L2 | Buck 12 V (lot 19) | FXL0630-470-M, 47 µH | C475913 | Extended | |
+| J6 | Moteur, 4 points | B4B-XH-A | | à la main | |
+
+R24, R66 à R70, C43 à C48 utilisent des références déjà présentes. R24 82 kΩ disparaît de la BOM. Trois lignes Extended de plus (U2, U14, L2), soit environ 9 USD de frais par commande ; surcoût total estimé à 13 USD pour 2 cartes assemblées (estimation, pas un devis JLC).

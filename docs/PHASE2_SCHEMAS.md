@@ -1,5 +1,7 @@
 # Phase 2 — modifications des schémas (2026-11-16)
 
+> GPIO et faisceau à jour. Certaines valeurs ont changé depuis : R11 = 36 kΩ (33 A), R10 = 3,3 kΩ (58,7 A), C11 = 100 nF (≈ 1,6 ms), D2/D3 = SMCJ48A, F1/F2 = fusibles 1 A, INA237 au lieu d'INA228. Pour l'état actuel, lire [HANDOFF.md](../HANDOFF.md).
+
 > Révisions ultérieures (INA supprimé, MOSFET TOLL, USB simplifié, valeurs Basic) : voir `BOM.md`.
 
 État : ERC à 0 sur `BionX_Power_Control`, `BionX_Display` et le projet racine. PCB toujours vides. Ce document prime sur `CHOIX_TECHNIQUES.md`, `POWER_BUDGET.md` et `DISPLAY_SCHEMA.md` tant qu'ils ne sont pas réécrits (P6.4).
@@ -19,8 +21,8 @@ Légende : **[C]** confirmé (datasheet ou netlist), **[H]** hypothèse, **[M]**
 | Pin | Signal | Remarque |
 |---|---|---|
 | 1 | GND | |
-| 2 | 3,3 V permanent | Après le sélecteur U10 : l'USB de Power Control alimente aussi le Display au banc. |
-| 3 | 5 V commuté | Sortie du buck 5 V (U5), présent seulement si `ACCESSORY_EN` est actif. Alimente la gâchette. |
+| 2 | 3,3 V permanent | Limité à ≈ 0,68 A par U14 (lot 18). L'USB de Power Control alimente aussi le Display au banc. |
+| 3 | 5 V commuté | Sortie de U6 (78L05), elle-même alimentée par le 12 V de U5 : présent seulement si `ACCESSORY_EN` est actif. Alimente la gâchette. |
 | 4 | CANH | Même bus que le moteur (J6). |
 | 5 | CANL | |
 | 6 | WAKE secours | Actif bas. Display : GPIO40 via 1 kΩ. Power Control : 1 kΩ, rappel 100 kΩ, 100 nF, GPIO1 (RTC). Inutilisé si le test B4 réussit. |
@@ -65,7 +67,7 @@ Légende : **[C]** confirmé (datasheet ou netlist), **[H]** hypothèse, **[M]**
 - **Feux en tension pack** (décision de Théo) : J8 (arrière) et J11 (avant) ont leur + sur `PACK_RAW` à travers un fusible réarmable (F1, F2 : 0,5 A / 60 V, boîtier 1812) et sont commutés côté masse par Q4 et Q6 (GPIO14 et GPIO38). Les feux fonctionnent moteur coupé.
 - Q4 et Q6 doivent être des MOSFET N **100 V à seuil logique** (commande 3,3 V) : référence à fixer en phase 3. L'AO3400A (30 V) ne convient plus pour ces deux canaux ; il reste pour le buzzer (Q5).
 - Le + des connecteurs de feu reste à la tension du pack feu éteint. Choisir des feux acceptant au moins 42 V (plage 12–60 V).
-- **Le second buck (U5) sort maintenant 5 V** : R25 = 24,9 kΩ avec R24 = 100 kΩ donne 5,02 V ; L2 = 22 µH (table TI à 400 kHz). Le L78M05 (U6) et ses condensateurs sont supprimés. Il n'y a plus de rail 12 V.
+- **Le second buck (U5) sort 12 V depuis le lot 18** (2026-12-22) : R24 = 100 kΩ, R25 = 9,1 kΩ, L2 = 47 µH. Il alimente l'électronique du moteur (J6.4) et U6 (78L05), qui fait le 5 V du buzzer et de la gâchette. Entre-temps, U5 avait fourni directement 5 V.
 - USB : U11 (sélecteur 5 V) et C30 retirés. Le buzzer et le faisceau prennent le 5 V du buck. U9 + U10 conservés : la carte se programme sur USB seul, sans pack sur l'établi.
 - Ancien J10 (3,3 V / 12 V / GND) retiré, remplacé par le J10 6 points de la feuille CAN.
 
@@ -76,10 +78,12 @@ Légende : **[C]** confirmé (datasheet ou netlist), **[H]** hypothèse, **[M]**
 | WAKE secours | 1 |
 | CAN TX / RX / STB | 4 / 5 / 6 |
 | Tension de sortie (ADC) | 7 |
+| Tension du pack (ADC1_CH2) | 3 (ajout du 2026-12-22) |
 | Courant IMON (ADC) | 2 |
 | Sonde de température (ADC1_CH7) / alimentation du pont / LED d'état | 8 / 16 / 9 (ajout du 2026-11-17) |
 | TPS48111 EN / précharge / principal | 10 / 11 / 12 |
-| 5 V enable / feu arrière / buzzer | 13 / 14 / 15 |
+| 12 V moteur et 5 V enable / feu arrière / buzzer | 13 / 14 / 15 |
+| I²C SDA / SCL (INA237, adresse 0x40) | 39 / 40 (ajout du 2026-12-22) |
 | TPS48111 FLT_I / FLT_T | 17 / 18 |
 | USB D− / D+ | 19 / 20 |
 | Feu avant | 38 |

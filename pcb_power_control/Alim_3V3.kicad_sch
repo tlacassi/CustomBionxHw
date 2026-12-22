@@ -9,6 +9,172 @@
 		(rev "0.3")
 	)
 	(lib_symbols
+		(symbol "Device:D_Schottky"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_1_1"
+				(pin passive line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:TestPoint"
 			(pin_numbers
 				(hide yes)
@@ -1905,7 +2071,7 @@
 				)
 			)
 		)
-		(property "Value" "PACK_RAW"
+		(property "Value" "BUCK_IN"
 			(at 99.06 54.15 0)
 			(hide yes)
 			(show_name no)
@@ -2213,7 +2379,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL21B104KCC5PNC"
+		(property "MPN" "CL21B104KCFNNNE"
 			(at 72.39 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2224,7 +2390,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C472809"
+		(property "LCSC" "C28233"
 			(at 72.39 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -2883,7 +3049,7 @@
 				)
 			)
 		)
-		(property "Value" "PACK_RAW"
+		(property "Value" "BUCK_IN"
 			(at 99.06 59.23 0)
 			(hide yes)
 			(show_name no)
@@ -3418,7 +3584,7 @@
 				)
 			)
 		)
-		(property "Value" "PACK_RAW"
+		(property "Value" "BUCK_IN"
 			(at 48.26 43.99 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4467,16 +4633,7 @@
 			)
 		)
 	)
-	(wire
-		(pts
-			(xy 35.56 46.99) (xy 48.26 46.99)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "45f0fc15-8036-46c5-a3af-48531e37d4ac")
-	)
+	
 	(wire
 		(pts
 			(xy 35.56 46.99) (xy 35.56 54.61)
@@ -4611,6 +4768,16 @@
 		)
 		(uuid "75fdaf79-f8f3-44e8-a16d-a2b0353470b5")
 	)
+	(symbol (lib_id "power:VDD") (at 35.56 46.99 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "8acee7a8-a6a3-43c3-81cf-467b98392002") (property "Reference" "#PWR146" (at 35.56 46.99 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "PACK_RAW" (at 35.56 43.19 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 35.56 46.99 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 35.56 46.99 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 35.56 46.99 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "4c26d9c1-5777-4866-bc6b-bf9638f88b06")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/6e8c1b22-feeb-4e9d-a8c4-16e33254b928" (reference "#PWR146") (unit 1)))))
+	(symbol (lib_id "Device:D_Schottky") (at 81.28 152.4 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "11b51569-d3dc-41fb-9f6b-d940b9bdd352") (property "Reference" "D9" (at 78.78 146.2 0) (effects (font (size 1 1)) (justify left)))(property "Value" "SS110" (at 78.78 148.6 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Diode_SMD:D_SMA" (at 81.28 152.4 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 81.28 152.4 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 81.28 152.4 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "SS110" (at 81.28 152.4 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C18199178" (at 81.28 152.4 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "7c5b868c-a024-466f-9ddc-60b3b94c1553")) (pin "2" (uuid "01766a40-3a0b-4f74-bfaa-2443ee5bd23e"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/6e8c1b22-feeb-4e9d-a8c4-16e33254b928" (reference "D9") (unit 1)))))
+	(wire (pts (xy 77.47 152.4) (xy 74.93 152.4)) (stroke (width 0) (type default)) (uuid "79238177-55c1-4873-b913-e7f75bc0854c"))
+	(global_label "BUCK_IN" (shape bidirectional) (at 74.93 152.4 180) (effects (font (size 1 1)) (justify right)) (uuid "09194865-cd5b-46ce-947e-d6c793d4ff96") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 74.93 152.4 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 85.09 152.4) (xy 87.63 152.4)) (stroke (width 0) (type default)) (uuid "bb99e7a7-8f3a-4cce-9329-725c1c2d7d11"))
+	(global_label "PACK_RAW" (shape bidirectional) (at 87.63 152.4 0) (effects (font (size 1 1)) (justify left)) (uuid "3489542a-87d5-4902-a51a-55ff0af006dc") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 87.63 152.4 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(wire (pts (xy 111.76 149.86) (xy 111.76 152.4)) (stroke (width 0) (type default)) (uuid "5ce84eda-4f0f-43f9-ad3f-16e16cd277c0"))
+	(symbol (lib_id "power:PWR_FLAG") (at 111.76 149.86 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "5804161f-d336-4251-b0d4-7c7bb6ea3ce8") (property "Reference" "#PWR147" (at 111.76 149.86 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "PWR_FLAG" (at 111.76 146.06 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 111.76 149.86 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 111.76 149.86 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 111.76 149.86 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "b33a1963-ba46-47c8-882f-a269a898365b")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/6e8c1b22-feeb-4e9d-a8c4-16e33254b928" (reference "#PWR147") (unit 1)))))
+	(global_label "BUCK_IN" (shape bidirectional) (at 111.76 152.4 270) (effects (font (size 1 1)) (justify right)) (uuid "a7b076d7-f376-4bb7-b8df-e70bc3b7d941") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 111.76 152.4 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(text "D9 : pack branché à l'envers, U3 et U5 (et tout le 3,3 V) sont protégés. D2 met alors le pack en court-circuit : fusible 30 A ou DALY." (exclude_from_sim no) (at 40.64 142.24 0) (effects (font (size 1.1 1.1)) (justify left bottom)) (uuid "668fa40a-6315-43ab-b78a-76687f3b2ff3"))
 	(sheet_instances
 		(path "/"
 			(page "1")
