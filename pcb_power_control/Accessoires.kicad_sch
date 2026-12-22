@@ -1928,7 +1928,7 @@
 	)
 	(global_label "REAR_LED_EN"
 		(shape bidirectional)
-		(at 60.96 99.06 0)
+		(at 60.96 99.06 90)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -1948,9 +1948,20 @@
 			)
 		)
 	)
+	(hierarchical_label "REAR_LED_EN"
+		(shape input)
+		(at 60.96 99.06 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify right)
+		)
+		(uuid "1449923b-5d22-5bb4-945c-874da01bd670")
+	)
 	(global_label "BUZZER_EN"
 		(shape bidirectional)
-		(at 165.1 99.06 0)
+		(at 165.1 99.06 90)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -1969,6 +1980,17 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "BUZZER_EN"
+		(shape input)
+		(at 165.1 99.06 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify right)
+		)
+		(uuid "b3839f25-e9b1-54d4-8af1-d3c40d685ae9")
 	)
 	(symbol
 		(lib_id "Transistor_FET:Q_NMOS_GSD")
@@ -3718,7 +3740,7 @@
 	)
 	(global_label "FRONT_LED_EN"
 		(shape bidirectional)
-		(at 60.96 154.94 180)
+		(at 60.96 154.94 270)
 		(effects
 			(font
 				(size 1 1)
@@ -3737,6 +3759,17 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "FRONT_LED_EN"
+		(shape input)
+		(at 60.96 154.94 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "d0cb30fa-fbfd-553c-81e0-870e5920794e")
 	)
 	(wire
 		(pts
@@ -4364,8 +4397,8 @@
 		)
 		(uuid "aa2ea5a7-0b0b-4ddb-bcf5-7b31af9defc5")
 	)
-	(global_label "DALY_RX"
-		(shape bidirectional)
+	(hierarchical_label "DALY_RX"
+		(shape output)
 		(at 213.36 149.86 0)
 		(effects
 			(font
@@ -4373,18 +4406,7 @@
 			)
 			(justify left)
 		)
-		(uuid "e2e0d114-f9eb-4755-9034-cc2ed71f6ed4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 213.36 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "ec2b1596-48a5-5d96-9169-30a96204f217")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -4509,8 +4531,8 @@
 		(color 0 0 0 0)
 		(uuid "2307df2e-796c-49c9-bf2e-9512219b29d4")
 	)
-	(global_label "PWR_3V3"
-		(shape bidirectional)
+	(hierarchical_label "PWR_3V3"
+		(shape input)
 		(at 205.74 139.7 90)
 		(effects
 			(font
@@ -4518,18 +4540,7 @@
 			)
 			(justify left)
 		)
-		(uuid "555e6ee3-37f3-428a-a0ff-04f4ac029480")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 205.74 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "bfdb6e73-98e6-5ba2-b9c6-ba8786a7a18d")
 	)
 	(wire
 		(pts
@@ -4783,8 +4794,8 @@
 		)
 		(uuid "8b6515a4-b040-4c13-9cc7-0f38abaa1893")
 	)
-	(global_label "DALY_TX"
-		(shape bidirectional)
+	(hierarchical_label "DALY_TX"
+		(shape input)
 		(at 204.47 180.34 0)
 		(effects
 			(font
@@ -4792,18 +4803,7 @@
 			)
 			(justify left)
 		)
-		(uuid "a909f839-8f48-4f2f-bd98-511d036886e9")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 204.47 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "552b6b35-2084-50dd-8973-3f743b1a35a4")
 	)
 	(wire
 		(pts
@@ -5310,8 +5310,8 @@
 		)
 		(uuid "b3ec4fcc-017f-4751-9e9b-aeaa15c3dc56")
 	)
-	(global_label "PACK_RAW"
-		(shape bidirectional)
+	(hierarchical_label "PACK_RAW"
+		(shape input)
 		(at 88.9 68.58 180)
 		(effects
 			(font
@@ -5319,18 +5319,7 @@
 			)
 			(justify right)
 		)
-		(uuid "d5f6f1ae-dca2-4b14-9682-00e03f9d6367")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 88.9 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "1114de9c-2f4f-52c1-a5da-89ea8fd405b4")
 	)
 	(symbol
 		(lib_id "Device:Fuse")
@@ -5491,6 +5480,17 @@
 			(justify left bottom)
 		)
 		(uuid "617cb2d4-8b68-44dd-9380-99ad96d7afac")
+	)
+	(hierarchical_label "PACK_5V_AUX"
+		(shape input)
+		(at 213.36 66.04 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify right)
+		)
+		(uuid "28a19b78-b3bc-5703-a831-ca631aa0b60a")
 	)
 	(sheet_instances
 		(path "/"

@@ -44,7 +44,7 @@ Les vieux passages ne sont pas réécrits : l'audit est un journal. Une valeur l
 | Document | Contenu | État |
 |---|---|---|
 | `HANDOFF.md` | État, brochages, réglages, suite | À jour |
-| `docs/AUDIT_PCB_POWER_CONTROL.md` | Journal des 52 points et des 19 lots | À jour, ordre chronologique |
+| `docs/AUDIT_PCB_POWER_CONTROL.md` | Journal des points et des lots jusqu’au 22 | À jour, ordre chronologique |
 | `docs/TODO_PRODUCTION.md` | Décisions, mesures au banc, mise en route | À jour pour les mesures B1 à B7 et la phase 7 |
 | `docs/PHASE2_SCHEMAS.md` | GPIO des deux cartes, faisceau J10/J101 | GPIO et faisceau à jour, certaines valeurs de composants périmées |
 | `docs/BOM.md` | Choix de composants, coûts, pièces à souder à la main | À jour pour les lots récents |

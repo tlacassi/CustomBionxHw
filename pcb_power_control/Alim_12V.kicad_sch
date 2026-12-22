@@ -1702,22 +1702,17 @@
 			(effects
 				(font
 					(size 1.27 1.27)))))
-	(global_label "ACCESSORY_EN"
-		(shape bidirectional)
-		(at 96.52 62.23 0)
+	(hierarchical_label "ACCESSORY_EN"
+		(shape input)
+		(at 96.52 62.23 180)
 		(effects
 			(font
-				(size 0.95 0.95))
-			(justify left))
-		(uuid "b862442d-0e23-4b43-9f21-8bbd287a33ab")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)))))
+				(size 0.95 0.95)
+			)
+			(justify right)
+		)
+		(uuid "0bf042f2-ba99-53ae-8eef-be66f619e99f")
+	)
 	(symbol
 		(lib_id "Device:R")
 		(at 251.46 74.93 0)
@@ -3596,7 +3591,17 @@
 	)
 	(symbol (lib_id "Regulator_Linear:L78L05_SOT89") (at 83.82 162.56 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "6e389a52-b310-4477-a5e0-ce2d8558b836") (property "Reference" "U6" (at 77.82 154.36 0) (effects (font (size 1 1)) (justify left)))(property "Value" "78L05G-AB3-R" (at 77.82 156.76 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-89-3" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "78L05G-AB3-R" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C71136" (at 83.82 162.56 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "f9cca582-25d0-4d1b-adda-290c91d76330")) (pin "2" (uuid "481c523e-15c8-4440-90e0-2f0b22562712")) (pin "3" (uuid "93b97915-4709-4fb5-ba2c-3b7928211cc9"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "U6") (unit 1)))))
 	(wire (pts (xy 91.44 162.56) (xy 93.98 162.56)) (stroke (width 0) (type default)) (uuid "c7b0fd2f-87a1-42e6-97d9-40fbf2cfb40d"))
-	(global_label "PACK_5V_AUX" (shape bidirectional) (at 93.98 162.56 0) (effects (font (size 1 1)) (justify left)) (uuid "24cd6f85-5ea7-4f82-a558-d80694d0b7fd") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 93.98 162.56 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(hierarchical_label "PACK_5V_AUX"
+		(shape output)
+		(at 93.98 162.56 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "d67411b9-fd46-5a01-9b85-7ba99825c9bb")
+	)
 	(wire (pts (xy 83.82 170.18) (xy 83.82 172.72)) (stroke (width 0) (type default)) (uuid "3eff78b7-5c5a-4e86-8ccd-f4fd7720730d"))
 	(symbol (lib_id "power:GND") (at 83.82 172.72 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "1a7867db-ad89-4602-b6f0-8dadf2cdc940") (property "Reference" "#PWR148" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 83.82 176.52 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 83.82 172.72 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "cc5a6bef-092a-4457-833f-5b26ee8e53ce")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "#PWR148") (unit 1)))))
 	(wire (pts (xy 76.2 162.56) (xy 73.66 162.56)) (stroke (width 0) (type default)) (uuid "d98325a8-3c44-4d04-a796-663eebe0a5c7"))
@@ -3611,6 +3616,28 @@
 	(global_label "PACK_5V_AUX" (shape bidirectional) (at 119.38 158.75 90) (effects (font (size 1 1)) (justify left)) (uuid "73d342c2-6e17-4efc-935f-92148bec6783") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 119.38 158.75 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(wire (pts (xy 119.38 168.91) (xy 119.38 171.45)) (stroke (width 0) (type default)) (uuid "37840dc5-ff77-42d2-87cb-9aa9b60e308e"))
 	(symbol (lib_id "power:GND") (at 119.38 171.45 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board no) (in_pos_files yes) (dnp no) (uuid "3d35cf36-f96b-4585-9535-475f9c176d49") (property "Reference" "#PWR150" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Value" "GND" (at 119.38 175.25 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Datasheet" "" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (property "Description" "" (at 119.38 171.45 0) (hide yes) (effects (font (size 1 1)))) (pin "1" (uuid "775c33f5-0cca-4bac-869e-92b2c7ac4823")) (instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/a182a68b-9941-493d-93e8-692444cf910e" (reference "#PWR150") (unit 1)))))
+	(hierarchical_label "BUCK_IN"
+		(shape input)
+		(at 50.8 46.99 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify right)
+		)
+		(uuid "82c80240-594b-5d3c-9fd6-b4c1312b39f5")
+	)
+	(hierarchical_label "MOT_12V"
+		(shape output)
+		(at 251.46 59.69 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "316918dd-eda3-5f9a-b39a-097f876c0624")
+	)
 	(sheet_instances
 		(path "/"
 			(page "1"))))

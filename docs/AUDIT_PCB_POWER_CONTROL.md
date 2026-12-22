@@ -990,6 +990,17 @@ Audit de la v0.3 : NO GO, sans erreur de câblage. Trois corrections :
 - **Non retenu** : R246 en 22 Ω pour éviter une référence Extended. L'écran serait moins lumineux, ce qui compte en plein jour.
 - **Contrôles** : une seule broche change de net (R224.1) ; ERC 0, DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0, rendu relu.
 
+### Lot 22 : feuille principale de Power Control reliée (2026-12-22)
+
+Changement de présentation du schéma. Le PCB n'est pas modifié.
+
+- **Feuille principale** en A3 : les 25 signaux et les 5 rails d'alimentation qui passent d'une feuille à l'autre ont une broche de feuille et un fil. Rails en couleur, GND non dessiné.
+- **Signaux** : le fil de la feuille principale fait la liaison. Sans lui, la connexion est coupée.
+- **Noms de nets inchangés** : pour chaque signal, une étiquette globale reste dans une seule des deux feuilles (point de test, rappel ou connecteur). Ne pas la supprimer, sinon KiCad renomme le net en `/NOM` et la parité avec le PCB échoue.
+- **Rails, `SHUNT_KP`, `SHUNT_KN` et `USB_VBUS`** : le nom du net vient d'un symbole d'alimentation. Quand une feuille contient aussi ce symbole ou une étiquette globale du même nom, elle est déjà reliée et le fil sert à la lecture.
+- Noms des feuilles 03 et 06 gardés, bien qu'incomplets : ils font partie des noms de nets du PCB. Le contenu réel est écrit dans chaque bloc.
+- **Contrôles** : netlist identique avant et après (115 nets, mêmes noms et mêmes broches), aussi depuis `bionxHW.kicad_sch` (173 nets) ; BOM identique ; ERC 0, DRC 0 (avec et sans recalcul des zones), 0 non connecté, parité 0.
+
 ## Reste à faire avant commande (état au 2026-12-22)
 
 1. **XT60PW-M réel [M]** : « − » moulé du côté du pan coupé, et pattes entrant dans des fentes de 0,80 × 1,90 mm.

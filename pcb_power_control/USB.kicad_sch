@@ -4212,7 +4212,7 @@
 	)
 	(global_label "USB_DM_MCU"
 		(shape bidirectional)
-		(at 138.43 63.5 0)
+		(at 138.43 63.5 90)
 		(effects
 			(font
 				(size 0.95 0.95)
@@ -4232,14 +4232,25 @@
 			)
 		)
 	)
-	(global_label "USB_DP_MCU"
+	(hierarchical_label "USB_DM_MCU"
 		(shape bidirectional)
-		(at 138.43 76.2 0)
+		(at 138.43 63.5 0)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
 			(justify left)
+		)
+		(uuid "e5361d73-5eed-5e2e-a6c5-8874bd009ecf")
+	)
+	(global_label "USB_DP_MCU"
+		(shape bidirectional)
+		(at 138.43 76.2 270)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify right)
 		)
 		(uuid "3ff13d96-6cb6-4552-b75e-f307111ee433")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -4254,49 +4265,38 @@
 			)
 		)
 	)
-	(global_label "MCU_EN"
+	(hierarchical_label "USB_DP_MCU"
 		(shape bidirectional)
-		(at 111.76 176.53 0)
+		(at 138.43 76.2 0)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
 			(justify left)
 		)
-		(uuid "f69e7590-07fa-4d4c-adde-36c75a8db970")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 111.76 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "4fe61912-f1d8-5fbb-85b4-dc0f49c03f5a")
 	)
-	(global_label "MCU_BOOT"
-		(shape bidirectional)
-		(at 74.93 176.53 0)
+	(hierarchical_label "MCU_EN"
+		(shape output)
+		(at 111.76 176.53 180)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "fe95cb08-f11d-4029-860a-4dd62097fc3e")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.93 176.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "601d86a3-bb1a-52b5-b842-f09d728f870f")
+	)
+	(hierarchical_label "MCU_BOOT"
+		(shape output)
+		(at 74.93 176.53 180)
+		(effects
+			(font
+				(size 0.95 0.95)
 			)
+			(justify right)
 		)
+		(uuid "310196d7-60e4-5ee1-9ccc-4b1af5d3333a")
 	)
 	(symbol
 		(lib_id "Switch:SW_Push")
@@ -7219,8 +7219,8 @@
 		)
 		(uuid "16b1e24a-1013-485a-a63e-b6aff18002f5")
 	)
-	(global_label "PWR_3V3"
-		(shape bidirectional)
+	(hierarchical_label "PWR_3V3"
+		(shape output)
 		(at 233.68 63.5 0)
 		(effects
 			(font
@@ -7228,18 +7228,7 @@
 			)
 			(justify left)
 		)
-		(uuid "4a29ef5a-4c5e-48d7-b83a-0044d15c4c10")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 233.68 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "5ff48035-e564-5f92-a970-763671477a15")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -7636,8 +7625,8 @@
 		)
 		(uuid "267f7326-9a09-48b8-bdb5-9646377e4b32")
 	)
-	(global_label "USB_VBUS"
-		(shape bidirectional)
+	(hierarchical_label "USB_VBUS"
+		(shape output)
 		(at 203.2 81.28 90)
 		(effects
 			(font
@@ -7645,18 +7634,7 @@
 			)
 			(justify left)
 		)
-		(uuid "fb2c886a-0bdc-4123-9962-2859b36620be")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 203.2 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "c667396f-b2e6-5fb5-95b7-07cf2bf6c29f")
 	)
 	(symbol
 		(lib_id "Device:R")

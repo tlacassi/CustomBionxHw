@@ -3926,27 +3926,16 @@
 			)
 		)
 	)
-	(global_label "MAIN_ON"
-		(shape bidirectional)
-		(at 115.57 144.78 0)
+	(hierarchical_label "MAIN_ON"
+		(shape input)
+		(at 115.57 144.78 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "28a6331b-9f6e-454d-9b1a-000d643f4691")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 115.57 144.78 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "6e8e9ad4-470e-5ceb-a2ee-af5495cb14b7")
 	)
 	(global_label "MAIN_ON"
 		(shape bidirectional)
@@ -3970,49 +3959,27 @@
 			)
 		)
 	)
-	(global_label "PRECHARGE_ON"
-		(shape bidirectional)
-		(at 95.25 139.7 0)
+	(hierarchical_label "PRECHARGE_ON"
+		(shape input)
+		(at 95.25 139.7 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "436e8ac9-c1d2-4740-9580-7c4ea68bd820")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.25 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "b0446d32-1372-58ab-a7c3-b077cad41ef3")
 	)
-	(global_label "POWER_ENABLE"
-		(shape bidirectional)
-		(at 74.93 134.62 0)
+	(hierarchical_label "POWER_ENABLE"
+		(shape input)
+		(at 74.93 134.62 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "45cee2fd-b6de-498c-91cb-d87225abee95")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 74.93 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "82e07720-149e-5a24-81b0-77b7c5e5ac23")
 	)
 	(global_label "POWER_FLT_I"
 		(shape bidirectional)
@@ -4058,27 +4025,16 @@
 			)
 		)
 	)
-	(global_label "POWER_FLT_T"
-		(shape bidirectional)
-		(at 175.26 149.86 0)
+	(hierarchical_label "POWER_FLT_T"
+		(shape output)
+		(at 175.26 149.86 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "744d3a1f-f14f-4cd9-a350-6d39dbddac83")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 149.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "59f7918e-e5bc-5339-8f34-064b6c6419c0")
 	)
 	(global_label "POWER_ENABLE"
 		(shape bidirectional)
@@ -4124,27 +4080,16 @@
 			)
 		)
 	)
-	(global_label "POWER_FLT_I"
-		(shape bidirectional)
-		(at 175.26 154.94 0)
+	(hierarchical_label "POWER_FLT_I"
+		(shape output)
+		(at 175.26 154.94 180)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "9878c8a5-0ee1-49c9-a790-47403036af85")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 175.26 154.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "b6ed8e07-5c3e-5b12-bf65-52ae61a4fb50")
 	)
 	(global_label "PRECHARGE_ON"
 		(shape bidirectional)
@@ -10618,8 +10563,8 @@
 		)
 		(uuid "1572d8be-fdc6-464d-9414-da170295a545")
 	)
-	(global_label "PACK_RAW"
-		(shape bidirectional)
+	(hierarchical_label "PACK_RAW"
+		(shape output)
 		(at 60.96 97.79 90)
 		(effects
 			(font
@@ -10627,18 +10572,7 @@
 			)
 			(justify left)
 		)
-		(uuid "04cac0a5-8fe1-413a-866f-70e0d329fe11")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 60.96 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "5e81b6f6-6b88-515e-bd99-7497f8f935c9")
 	)
 	(wire
 		(pts
@@ -11421,8 +11355,8 @@
 		)
 		(uuid "784ed678-6246-445d-815b-ce3783149deb")
 	)
-	(global_label "IMON_ADC"
-		(shape bidirectional)
+	(hierarchical_label "IMON_ADC"
+		(shape output)
 		(at 297.18 215.9 0)
 		(effects
 			(font
@@ -11430,18 +11364,7 @@
 			)
 			(justify left)
 		)
-		(uuid "18a1300a-583a-4324-a80f-b7d8dbf13980")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 297.18 215.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "2f9282ea-73ce-57a7-9d05-b96c4f2d12db")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -11819,8 +11742,8 @@
 		)
 		(uuid "094f0f6b-c92b-42f1-933d-a83a69863b2f")
 	)
-	(global_label "VSW_ADC"
-		(shape bidirectional)
+	(hierarchical_label "VSW_ADC"
+		(shape output)
 		(at 297.18 180.34 0)
 		(effects
 			(font
@@ -11828,18 +11751,7 @@
 			)
 			(justify left)
 		)
-		(uuid "b5b656ef-4531-4737-be9c-c61d0a1f8bb8")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 297.18 180.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "086e3adc-ecc3-5577-9306-8d823794c83c")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -12435,12 +12347,12 @@
 	)
 	(global_label "PACK_ADC"
 		(shape bidirectional)
-		(at 297.18 241.3 0)
+		(at 297.18 241.3 270)
 		(effects
 			(font
 				(size 1 1)
 			)
-			(justify left)
+			(justify right)
 		)
 		(uuid "dcc24930-e881-4a33-ba32-83b651e845b0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
@@ -12454,6 +12366,17 @@
 				)
 			)
 		)
+	)
+	(hierarchical_label "PACK_ADC"
+		(shape output)
+		(at 297.18 241.3 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left)
+		)
+		(uuid "9d5d503d-184a-5c20-8b33-f0997c06daf9")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -14807,6 +14730,39 @@
 			(justify left bottom)
 		)
 		(uuid "d24ed048-de58-4223-957e-df9be27ca6b0")
+	)
+	(hierarchical_label "SHUNT_KP"
+		(shape output)
+		(at 304.8 139.7 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "306e5b29-e1f8-5490-b14d-64ba9e4acf20")
+	)
+	(hierarchical_label "SHUNT_KN"
+		(shape output)
+		(at 250.19 144.78 0)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify left)
+		)
+		(uuid "8dfce7ca-294b-54a8-be7c-ac8be56f429c")
+	)
+	(hierarchical_label "PWR_3V3"
+		(shape input)
+		(at 44.45 226.06 180)
+		(effects
+			(font
+				(size 0.95 0.95)
+			)
+			(justify right)
+		)
+		(uuid "76db925d-4a24-5ca3-958d-f4bb4ce15fc5")
 	)
 	(sheet_instances
 		(path "/"

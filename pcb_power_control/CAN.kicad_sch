@@ -2147,71 +2147,38 @@
 		)
 		(uuid "fed0ac17-4f18-44a5-ba41-fe837641763c")
 	)
-	(global_label "CAN_RX"
-		(shape bidirectional)
-		(at 54.61 116.84 0)
+	(hierarchical_label "CAN_RX"
+		(shape output)
+		(at 54.61 116.84 180)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "10a73fb0-60f5-4e63-8efe-4e888643a61c")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "0b73d158-15b5-5047-bc0b-8cbef91878ab")
 	)
-	(global_label "CAN_STB"
-		(shape bidirectional)
-		(at 54.61 121.92 0)
+	(hierarchical_label "CAN_STB"
+		(shape input)
+		(at 54.61 121.92 180)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "5f9a087f-97e9-4d9c-b193-428d62526f89")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "c97baaca-ef9e-5ee0-a4e5-b5f4d0d5ed4c")
 	)
-	(global_label "CAN_TX"
-		(shape bidirectional)
-		(at 54.61 111.76 0)
+	(hierarchical_label "CAN_TX"
+		(shape input)
+		(at 54.61 111.76 180)
 		(effects
 			(font
 				(size 0.95 0.95)
 			)
-			(justify left)
+			(justify right)
 		)
-		(uuid "aa01c5d7-1238-4bb2-a477-039e36468301")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "07468238-2f59-5fe5-8916-e78f24c8e84b")
 	)
 	(global_label "CAN_STB"
 		(shape bidirectional)
@@ -4267,8 +4234,8 @@
 		)
 		(uuid "e380cbc1-0a76-41a2-8d6d-0132868c19e6")
 	)
-	(global_label "PACK_5V_AUX"
-		(shape bidirectional)
+	(hierarchical_label "PACK_5V_AUX"
+		(shape input)
 		(at 129.54 175.26 180)
 		(effects
 			(font
@@ -4276,18 +4243,7 @@
 			)
 			(justify right)
 		)
-		(uuid "882ea5b0-d40d-4bdd-a8a8-743a173616a4")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 175.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "b35b5832-8e44-5ace-a608-70c06c7535d4")
 	)
 	(wire
 		(pts
@@ -4486,8 +4442,8 @@
 		)
 		(uuid "9ade59d2-7a41-453a-afb2-99b19ad054b7")
 	)
-	(global_label "WAKE_SPARE"
-		(shape bidirectional)
+	(hierarchical_label "WAKE_SPARE"
+		(shape output)
 		(at 43.18 177.8 180)
 		(effects
 			(font
@@ -4495,18 +4451,7 @@
 			)
 			(justify right)
 		)
-		(uuid "55c99155-9649-4d83-b34f-ad466e16d7ce")
-		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 43.18 177.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
+		(uuid "8a5a674d-7654-544a-b4c5-06bb4c2c035c")
 	)
 	(symbol
 		(lib_id "Device:R")
@@ -5475,7 +5420,17 @@
 	(wire (pts (xy 134.62 119.38) (xy 129.54 119.38)) (stroke (width 0) (type default)) (uuid "36df9012-7301-49f0-b36e-9b1aa661ce50"))
 	(wire (pts (xy 129.54 119.38) (xy 129.54 124.46)) (stroke (width 0) (type default)) (uuid "40638f11-99e9-408e-be5e-7ac288bdaddd"))
 	(wire (pts (xy 134.62 121.92) (xy 134.62 127)) (stroke (width 0) (type default)) (uuid "8221e622-5a54-4874-aa2b-517b124cdf38"))
-	(global_label "MOT_12V" (shape bidirectional) (at 134.62 127 270) (effects (font (size 1 1)) (justify right)) (uuid "d527b58c-81b8-44b9-89ad-e4db96658f07") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 134.62 127 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(hierarchical_label "MOT_12V"
+		(shape input)
+		(at 134.62 127 270)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "f7d8a087-e23f-5739-96c6-cbb09f42e3e8")
+	)
 	(symbol (lib_id "BionX:SY6280AAC") (at 203.2 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5e53cce5-af73-4677-9c18-63ec7fd2795e") (property "Reference" "U14" (at 197.2 77.16 0) (effects (font (size 1 1)) (justify left)))(property "Value" "SY6280AAC" (at 197.2 79.56 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "SY6280AAC" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C55136" (at 203.2 86.36 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "5436d505-bd90-494b-95a1-698db4c87c03")) (pin "2" (uuid "916bf1fc-93ff-4788-b848-7bd4e09297ea")) (pin "3" (uuid "a53d8392-ba45-4b0c-b473-2c0d723aa11c")) (pin "4" (uuid "6e2cbf88-bde6-4a86-b421-86b23018bc48")) (pin "5" (uuid "03391c7b-3d70-4283-82a4-355203be4e3f"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "U14") (unit 1)))))
 	(wire (pts (xy 213.36 83.82) (xy 215.9 83.82)) (stroke (width 0) (type default)) (uuid "bec76498-f98b-401e-b8b2-32a02150ef17"))
 	(global_label "DISP_3V3" (shape bidirectional) (at 215.9 83.82 0) (effects (font (size 1 1)) (justify left)) (uuid "d8f3ca57-97f1-43d0-8eb5-5221e3f3f733") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 215.9 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
@@ -5486,7 +5441,17 @@
 	(wire (pts (xy 193.04 88.9) (xy 190.5 88.9)) (stroke (width 0) (type default)) (uuid "3ce32dda-5e5d-4a3d-a909-253b16f0bc13"))
 	(global_label "PWR_3V3" (shape bidirectional) (at 190.5 88.9 180) (effects (font (size 1 1)) (justify right)) (uuid "d0ffeda4-4b3f-44d7-a58d-9a266f07a60d") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 88.9 0) (hide yes) (effects (font (size 1.27 1.27)))))
 	(wire (pts (xy 193.04 83.82) (xy 190.5 83.82)) (stroke (width 0) (type default)) (uuid "b37ffa03-d3eb-4b6a-beef-8f02012802ca"))
-	(global_label "PWR_3V3" (shape bidirectional) (at 190.5 83.82 180) (effects (font (size 1 1)) (justify right)) (uuid "a094b846-73b3-4ef3-8baf-09045c41590b") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 190.5 83.82 0) (hide yes) (effects (font (size 1.27 1.27)))))
+	(hierarchical_label "PWR_3V3"
+		(shape input)
+		(at 190.5 83.82 180)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify right)
+		)
+		(uuid "9bb8f241-c57a-5569-b69a-d0ff80b9da8d")
+	)
 	(symbol (lib_id "Device:C") (at 172.72 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9013bb58-35a3-4205-9096-30bd16b93105") (property "Reference" "C43" (at 175.32 85.16 0) (effects (font (size 1 1)) (justify left)))(property "Value" "10u / 25V X5R" (at 175.32 87.56 0) (effects (font (size 1 1)) (justify left)))(property "Footprint" "Capacitor_SMD:C_0805_2012Metric" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Datasheet" "" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "Description" "" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "MPN" "CL21A106KAYNNNE" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(property "LCSC" "C15850" (at 172.72 86.36 0) (hide yes) (effects (font (size 1 1))))(pin "1" (uuid "66962792-5128-4a85-bc95-a15ff305ef18")) (pin "2" (uuid "004b2cc0-edf5-4eb4-9be3-ccff5bbbae24"))(instances (project "BionX_Power_Control" (path "/e3518469-2023-4ad5-b1bd-81745f6fca11/eff855db-d146-4176-bf78-2d134189630f" (reference "C43") (unit 1)))))
 	(wire (pts (xy 172.72 82.55) (xy 172.72 80.01)) (stroke (width 0) (type default)) (uuid "1a9755c3-2692-4aeb-8a29-197209a7d514"))
 	(global_label "PWR_3V3" (shape bidirectional) (at 172.72 80.01 90) (effects (font (size 1 1)) (justify left)) (uuid "ebe9e089-5074-402c-a6a2-c0dd7e6611a5") (property "Intersheetrefs" "${INTERSHEET_REFS}" (at 172.72 80.01 0) (hide yes) (effects (font (size 1.27 1.27)))))

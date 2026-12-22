@@ -44,6 +44,8 @@ Pack (J2) ─ R1 shunt 1 mΩ ─ Q1/Q2 ─ Moteur (J3)        U1 TPS48111 : comm
 BMS DALY (J12) ─ optocoupleurs U12/U13 ─ UART de l'ESP32
 ```
 
+La feuille principale du schéma montre les liens entre feuilles (lot 22). Une étiquette globale par signal fixe le nom du net du PCB : ne pas la supprimer.
+
 | Réglage | Valeur calculée | Composants |
 |---|---|---|
 | Surintensité | ≈ 33 A, verrouillée après ≈ 1,6 ms | R11 36 kΩ, C11 100 nF, R38 100 kΩ |
